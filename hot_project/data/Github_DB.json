@@ -4485,24 +4485,6 @@
       "gh_desc": "The first open-source Artificial Narrow Intelligence generalist agentic framework Computer-Using-Agent that fully operates graphical-user-interfaces (GUIs) by using only natural language. Uses Visualization-of-Thought and Chain-of-Thought reasoning to elicit spatial reasoning and perception, emulates, plans and simulates synthetic HID interactions.",
       "id": 737696911
     },
-    "InternScience/InternAgent": {
-      "star": 1388,
-      "created_at": "2025-05-16T09:31:16Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "agentic-framework",
-        "ai-scientists",
-        "automatic-paper-survey",
-        "automatic-scientific-discovery",
-        "coding-agents",
-        "hypothesis-generation",
-        "llm-coder",
-        "multi-agent-systems"
-      ],
-      "gh_desc": "InternAgent-1.5: A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery",
-      "id": 984654077
-    },
     "CommandCodeAI/BaseAI": {
       "star": 1266,
       "created_at": "2024-09-29T22:05:49Z",
@@ -12473,24 +12455,6 @@
       "gh_desc": "🔥 Visual workflow builder for AI agents powered by Firecrawl - drag-and-drop web scraping pipelines with real-time execution",
       "id": 1077683961
     },
-    "AnotiaWang/deep-research-web-ui": {
-      "star": 2199,
-      "created_at": "2025-02-10T05:56:43Z",
-      "desc": "",
-      "language": "TypeScript",
-      "topics": [
-        "agent",
-        "ai",
-        "free",
-        "gpt",
-        "nuxt",
-        "openai",
-        "research",
-        "web"
-      ],
-      "gh_desc": "(Supports DeepSeek R1) An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.",
-      "id": 930132430
-    },
     "coleam00/mcp-crawl4ai-rag": {
       "star": 2225,
       "created_at": "2025-05-03T14:52:57Z",
@@ -18062,28 +18026,6 @@
       ],
       "gh_desc": "[Legacy] Data & AI Notebook templates catalog organized by tools, following the IMO (input, model, output) framework for easy usage and discovery..",
       "id": 299951448
-    },
-    "alvinreal/awesome-opensource-ai": {
-      "star": 4355,
-      "created_at": "2026-03-24T15:58:22Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "agents",
-        "ai",
-        "artificial-intelligence",
-        "awesome",
-        "awesome-list",
-        "generative-ai",
-        "llm",
-        "machine-learning",
-        "mlops",
-        "open-source",
-        "open-source-ai",
-        "rag"
-      ],
-      "gh_desc": "Curated list of the best truly open-source AI projects, models, tools, and infrastructure.",
-      "id": 1190778303
     },
     "decolua/9router": {
       "star": 23968,
@@ -26362,15 +26304,6 @@
       ],
       "gh_desc": "Customize your Zotero workflow.",
       "id": 320139914
-    },
-    "tradesdontlie/tradingview-mcp": {
-      "star": 5321,
-      "created_at": "2026-03-29T14:39:25Z",
-      "desc": "",
-      "language": "JavaScript",
-      "topics": [],
-      "gh_desc": "AI-assisted TradingView chart analysis — connect Claude Code to your TradingView Desktop for personal workflow automation",
-      "id": 1195329660
     },
     "blackholll/loonflow": {
       "star": 2088,
@@ -377048,34 +376981,6 @@
       "gh_desc": "Official ProtonVPN Windows app",
       "id": 232854155
     },
-    "EMI-Group/evox": {
-      "star": 2551,
-      "created_at": "2022-07-27T03:11:41Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "black-box-optimization",
-        "brax",
-        "derivative-free-optimization",
-        "evolutionary-algorithms",
-        "evolutionary-computation",
-        "evolutionary-optimization",
-        "evolutionary-reinforcement-learinig",
-        "evolutionary-strategies",
-        "gpu-acceleration",
-        "gradient-free-optimization",
-        "gym",
-        "jax",
-        "metaheuristics",
-        "multi-objective-optimization",
-        "neuroevolution",
-        "population-based-optimization",
-        "pytorch",
-        "ray"
-      ],
-      "gh_desc": "Distributed GPU-Accelerated Framework for Evolutionary Computation. Comprehensive Library of Evolutionary Algorithms & Benchmark Problems.",
-      "id": 518292119
-    },
     "buqiyuan/nest-admin": {
       "star": 2260,
       "created_at": "2020-12-02T10:38:05Z",
@@ -563036,20 +562941,6 @@
       "gh_desc": "Generates x86, x64, or AMD64+x86 position-independent shellcode that loads .NET Assemblies, PE files, and other Windows payloads from memory and runs them with parameters",
       "id": 178089499
     },
-    "elunez/eladmin-web": {
-      "star": 4628,
-      "created_at": "2018-12-22T10:45:33Z",
-      "desc": "",
-      "language": "Vue",
-      "topics": [
-        "admin",
-        "eladmin",
-        "element-ui",
-        "vue"
-      ],
-      "gh_desc": "eladmin jpa版本：前端源码，项目基于 Spring Boot 2.7.18 、 Spring Boot Jpa、 Spring Security、Redis、Vue的前后端分离后台管理系统",
-      "id": 162803156
-    },
     "STVIR/pysot": {
       "star": 4604,
       "created_at": "2019-05-07T12:37:56Z",
@@ -709951,14 +709842,6 @@
       "gh_desc": "🌈 slog.Handler that writes tinted (colorized) logs",
       "id": 616184794
     },
-    "BillHuang2001/evogit": {
-      "star": 1409,
-      "created_at": "2024-05-21T06:28:45Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [],
-      "id": 803656038
-    },
     "qmuntal/stateless": {
       "star": 1373,
       "created_at": "2019-09-11T08:19:18Z",
@@ -788206,11 +788089,6 @@
       "star": 888,
       "created_at": "2025-02-04T01:00:49Z",
       "id": 926853438
-    },
-    "mlightcad/cad-viewer": {
-      "star": 870,
-      "created_at": "2025-10-10T12:46:34Z",
-      "id": 1073664185
     },
     "zachwinter/kaleidosync": {
       "star": 869,
@@ -997654,11 +997532,6 @@
       "created_at": "2016-11-03T05:44:56Z",
       "id": 72712725
     },
-    "InternScience/Agents-A1": {
-      "star": 527,
-      "created_at": "2026-06-23T00:48:51Z",
-      "id": 1277510172
-    },
     "HeyPuter/Oops.js": {
       "star": 563,
       "created_at": "2024-08-05T23:43:43Z",
@@ -1040509,11 +1040382,6 @@
       "created_at": "2023-01-28T11:44:03Z",
       "id": 594385573
     },
-    "rsaryev/talk-codebase": {
-      "star": 511,
-      "created_at": "2023-05-25T20:02:59Z",
-      "id": 645504035
-    },
     "gansidui/gotcp": {
       "star": 511,
       "created_at": "2014-04-13T14:54:01Z",
@@ -1051333,11 +1051201,6 @@
       "star": 650,
       "created_at": "2020-09-02T10:24:17Z",
       "id": 292251400
-    },
-    "djdembeck/Audnexus.bundle": {
-      "star": 650,
-      "created_at": "2021-09-27T03:42:18Z",
-      "id": 410732328
     },
     "ai-forever/Real-ESRGAN": {
       "star": 650,
@@ -1073798,11 +1073661,6 @@
       "star": 593,
       "created_at": "2013-09-07T17:35:10Z",
       "id": 12668735
-    },
-    "5ky1ar/Awesome-Onion-Links": {
-      "star": 593,
-      "created_at": "2020-04-28T18:20:42Z",
-      "id": 259717513
     },
     "lijiejie/IIS_shortname_Scanner": {
       "star": 593,
@@ -1117443,11 +1117301,6 @@
       "created_at": "2016-09-03T20:11:00Z",
       "id": 67309601
     },
-    "devopsprodigy/kubegraf": {
-      "star": 402,
-      "created_at": "2019-08-14T14:36:04Z",
-      "id": 202368474
-    },
     "grafana-cold-storage/kubernetes-app": {
       "star": 402,
       "created_at": "2018-01-23T22:14:20Z",
@@ -1120242,11 +1120095,6 @@
       "created_at": "2017-04-17T11:02:55Z",
       "id": 88500089
     },
-    "bleakgrey/tootle": {
-      "star": 400,
-      "created_at": "2018-04-14T12:05:33Z",
-      "id": 129513283
-    },
     "jatinkrmalik/LLMFeeder": {
       "star": 446,
       "created_at": "2025-05-29T04:53:42Z",
@@ -1120391,11 +1120239,6 @@
       "star": 406,
       "created_at": "2015-03-18T10:11:09Z",
       "id": 32451593
-    },
-    "zxdxjtu/claudecode-rule2hook": {
-      "star": 403,
-      "created_at": "2025-07-01T13:18:41Z",
-      "id": 1011876511
     },
     "cryzed/Selenium-Requests": {
       "star": 494,
@@ -1137418,11 +1137261,6 @@
       "star": 407,
       "created_at": "2016-04-26T03:06:02Z",
       "id": 57093461
-    },
-    "aurelia/cli": {
-      "star": 405,
-      "created_at": "2015-03-11T15:06:23Z",
-      "id": 32024077
     },
     "thevinter/styli.sh": {
       "star": 404,
@@ -1169856,11 +1169694,6 @@
       "created_at": "2019-05-07T17:04:37Z",
       "id": 185445157
     },
-    "GeekGhc/zhihu-app": {
-      "star": 401,
-      "created_at": "2017-03-30T12:18:19Z",
-      "id": 86699124
-    },
     "dwg255/landlord": {
       "star": 401,
       "created_at": "2018-11-15T13:30:07Z",
@@ -1174430,11 +1174263,6 @@
       "star": 414,
       "created_at": "2025-03-28T21:28:27Z",
       "id": 956786441
-    },
-    "MikaStiebitz/Git-Mastery": {
-      "star": 414,
-      "created_at": "2024-09-21T17:20:42Z",
-      "id": 860981714
     },
     "yiom/sketchpad": {
       "star": 414,
@@ -1181605,11 +1181433,6 @@
       "star": 401,
       "created_at": "2017-11-14T22:47:39Z",
       "id": 110753909
-    },
-    "jsxtools/cqfill": {
-      "star": 401,
-      "created_at": "2021-04-26T03:26:31Z",
-      "id": 361605093
     },
     "microblink/blinkid-ios": {
       "star": 401,
@@ -1212096,11 +1211919,6 @@
       "created_at": "2019-11-14T13:15:37Z",
       "id": 221701623
     },
-    "wangshub/romantic_page": {
-      "star": 402,
-      "created_at": "2018-01-23T11:55:55Z",
-      "id": 118604053
-    },
     "epfl-lara/stainless": {
       "star": 402,
       "created_at": "2016-08-17T14:08:38Z",
@@ -1228136,11 +1227954,6 @@
       "created_at": "2016-08-20T03:04:43Z",
       "id": 66125248
     },
-    "zhuorantan/LocationPicker": {
-      "star": 402,
-      "created_at": "2016-03-28T10:14:20Z",
-      "id": 54884094
-    },
     "lfv89/vim-interestingwords": {
       "star": 402,
       "created_at": "2014-09-05T21:27:32Z",
@@ -1236500,11 +1236313,6 @@
       "star": 404,
       "created_at": "2013-08-06T20:12:10Z",
       "id": 11933517
-    },
-    "apt-oss/libro": {
-      "star": 404,
-      "created_at": "2023-09-14T07:40:42Z",
-      "id": 691446741
     },
     "ZEPL/zeppelin": {
       "star": 404,
@@ -1245491,11 +1245299,6 @@
       "created_at": "2024-08-24T15:26:47Z",
       "id": 847006902
     },
-    "SlickAmogus/silent-hill-decomp": {
-      "star": 453,
-      "created_at": "2026-03-06T02:58:47Z",
-      "id": 1174059600
-    },
     "NaGaa95/sphaira": {
       "star": 712,
       "created_at": "2024-12-16T20:51:30Z",
@@ -1248399,11 +1248202,6 @@
       "created_at": "2026-01-29T14:50:17Z",
       "id": 1145199131
     },
-    "miumiupy98-art/miuread-koreader": {
-      "star": 405,
-      "created_at": "2026-07-18T15:24:14Z",
-      "id": 1305010867
-    },
     "DevCoreXOfficial/core-termux": {
       "star": 400,
       "created_at": "2023-12-06T19:55:00Z",
@@ -1248483,11 +1248281,6 @@
       "star": 845,
       "created_at": "2026-03-08T06:38:47Z",
       "id": 1175778477
-    },
-    "sal063/AC6_recomp": {
-      "star": 405,
-      "created_at": "2026-03-31T08:14:35Z",
-      "id": 1196983549
     },
     "droid-dataset/droid": {
       "star": 410,
@@ -1252423,11 +1252216,6 @@
       "created_at": "2020-09-03T02:42:58Z",
       "id": 292448191
     },
-    "babygoton/WorkDaddy": {
-      "star": 417,
-      "created_at": "2026-08-18T14:59:27Z",
-      "id": 1338532566
-    },
     "ClanGenOfficial/clangen": {
       "star": 401,
       "created_at": "2022-06-29T21:15:11Z",
@@ -1255491,11 +1255279,6 @@
       "created_at": "2026-07-14T03:12:28Z",
       "id": 1299952233
     },
-    "Masriyan/Claude-Code-CyberSecurity-Skill": {
-      "star": 400,
-      "created_at": "2026-02-27T17:59:14Z",
-      "id": 1168714080
-    },
     "james-see/ltx-video-mac": {
       "star": 400,
       "created_at": "2026-01-09T07:27:26Z",
@@ -1256920,11 +1256703,6 @@
       ],
       "gh_desc": "Infrastructure that's powering E2B Cloud.",
       "id": 677083126
-    },
-    "EMI-Group/tensorneat": {
-      "star": 400,
-      "created_at": "2024-03-25T07:13:52Z",
-      "id": 777089205
     },
     "docsy/docsy": {
       "star": 2953,
@@ -1264660,11 +1264438,6 @@
       "id": 1388867993,
       "desc": "项目定位与用途:\n本项目是一个专为Claude及其他支持Agent Skills的AI代理设计的标志设计技能包。其核心定位是将AI转化为具备严谨流程的视觉识别设计师，引导用户从需求简报出发，逐步完成概念构思、几何构建、光学修正、色彩排版到最终交付，全程输出可直接投入生产的SVG矢量文件与品牌规范指南。\n\n解决的问题:\n传统AI设计工具往往缺乏系统性的设计方法论与严格的品控流程，容易导致产出物缺乏专业度。该项目通过内置标准化的设计原则与分阶段工作流，强制AI在关键节点暂停并等待人工确认，有效避免了盲目生成。同时，内置的案例库可帮助设计师规避视觉雷同，确保方案符合行业惯例与专业标准。\n\n使用场景:\n适用于需要快速生成高质量品牌标识的独立开发者、初创团队及数字营销人员。典型场景包括：根据简短的业务描述快速产出多版标志概念；进行标志的缩小至十六像素、单色反转、镜像及竞品货架测试；制作包含行业特定样机的客户提案板；以及一键导出适配多端的图标集与网页清单。\n\n技术架构与特性:\n项目采用无依赖的Python工具链构建，深度集成于Claude Code插件市场及本地技能目录。架构上遵循简报至交付的线性工作流，并在检查点强制中断以获取用户指令。核心特性包括：基于命令行可检索的SVG案例库、自动化SVG设计原则审计、多维度测试图表生成、动态提案板渲染以及多格式图标批量导出功能。",
       "desc_updated_at": "2026-10-07"
-    },
-    "QwenLM/Qwen3.8-Flash-Next": {
-      "star": 401,
-      "created_at": "2026-08-24T02:50:39Z",
-      "id": 1344453575
     },
     "NVIDIA/cuda-rust": {
       "star": 2991,
@@ -1277914,11 +1277687,6 @@
       "created_at": "2019-11-21T05:18:13Z",
       "id": 223094122
     },
-    "Ekspym/Tekken6-native-online": {
-      "star": 411,
-      "created_at": "2026-10-11T20:42:37Z",
-      "id": 1414754969
-    },
     "GVCoder09/NoDPI4Android": {
       "star": 404,
       "created_at": "2025-06-28T18:58:07Z",
@@ -1278677,11 +1278445,6 @@
       "star": 403,
       "created_at": "2026-10-20T09:16:37Z",
       "id": 1426784358
-    },
-    "bagrat/vim-buffet": {
-      "star": 400,
-      "created_at": "2017-05-12T05:41:48Z",
-      "id": 91055437
     },
     "KindleTweaks/Awesome-Kindle": {
       "star": 400,
@@ -1283784,11 +1283547,6 @@
       "created_at": "2026-04-22T11:47:08Z",
       "id": 1217957852
     },
-    "UX-Decoder/LLaVA-Grounding": {
-      "star": 400,
-      "created_at": "2023-12-04T10:59:21Z",
-      "id": 727183038
-    },
     "lvgl/lv_drivers": {
       "star": 400,
       "created_at": "2017-11-26T11:19:49Z",
@@ -1283992,11 +1283750,6 @@
       "star": 483,
       "created_at": "2026-11-05T22:37:07Z",
       "id": 1447586025
-    },
-    "artcraft-android/procraft": {
-      "star": 420,
-      "created_at": "2026-10-23T21:52:24Z",
-      "id": 1431583874
     },
     "WANGXIN-567/weread-book-exporter": {
       "star": 417,
@@ -1284255,11 +1284008,6 @@
       "created_at": "2026-09-23T12:27:45Z",
       "id": 1383404287
     },
-    "EMI-Group/genesis": {
-      "star": 547,
-      "created_at": "2025-07-17T05:33:52Z",
-      "id": 1021239490
-    },
     "samueljcook/osh": {
       "star": 472,
       "created_at": "2023-09-20T00:11:53Z",
@@ -1284503,11 +1284251,6 @@
       "star": 493,
       "created_at": "2026-09-27T10:48:40Z",
       "id": 1390650682
-    },
-    "shhivv/third-hand": {
-      "star": 400,
-      "created_at": "2026-09-19T13:29:41Z",
-      "id": 1377189665
     },
     "dirkhh/adsb-feeder-image": {
       "star": 400,
@@ -1285736,11 +1285479,6 @@
       "star": 400,
       "created_at": "2022-08-23T17:27:04Z",
       "id": 528095822
-    },
-    "Banan1cee/whale_girl": {
-      "star": 429,
-      "created_at": "2026-10-26T09:17:35Z",
-      "id": 1434153775
     },
     "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction": {
       "star": 402,
@@ -1288959,11 +1288697,6 @@
       "created_at": "2026-07-12T08:27:49Z",
       "id": 1298110150
     },
-    "artcraft-android/pdfcraft-android": {
-      "star": 405,
-      "created_at": "2026-10-13T13:18:08Z",
-      "id": 1417097325
-    },
     "basetenlabs/deepseek-ultrafast": {
       "star": 421,
       "created_at": "2026-10-27T06:10:13Z",
@@ -1290872,11 +1290605,6 @@
       "created_at": "2026-10-28T14:31:38Z",
       "id": 1437201883
     },
-    "luovicter-collab/bilibinggo": {
-      "star": 400,
-      "created_at": "2026-07-12T18:08:11Z",
-      "id": 1298513757
-    },
     "everyinfra/seo-skills": {
       "star": 421,
       "created_at": "2026-09-28T20:56:51Z",
@@ -1291839,11 +1291567,6 @@
       "created_at": "2026-05-25T18:53:15Z",
       "id": 1249488202
     },
-    "vivy-company/vvterm": {
-      "star": 400,
-      "created_at": "2026-01-07T10:28:34Z",
-      "id": 1129609284
-    },
     "W17ant/Claude-Office": {
       "star": 404,
       "created_at": "2026-03-17T21:26:27Z",
@@ -1292374,11 +1292097,6 @@
       "star": 914,
       "created_at": "2023-12-14T14:16:20Z",
       "id": 731633016
-    },
-    "R0Y00/Xbox2Windows": {
-      "star": 1365,
-      "created_at": "2026-11-20T17:43:52Z",
-      "id": 1465728637
     },
     "Romeroc751700/chatgpt-plus-pro-codex-cn-guide": {
       "star": 408,
@@ -1293150,11 +1292868,6 @@
       "created_at": "2026-05-27T12:26:15Z",
       "id": 1251280424
     },
-    "celalceken/DatabaseManagementSystems": {
-      "star": 400,
-      "created_at": "2016-10-25T20:42:18Z",
-      "id": 71937273
-    },
     "Evil0ctal/WeChat-Channels-Video-File-Decryption": {
       "star": 402,
       "created_at": "2025-10-15T08:40:08Z",
@@ -1293209,13 +1292922,6 @@
       "star": 423,
       "created_at": "2026-08-22T15:40:51Z",
       "id": 1342943152
-    },
-    "xcl-dev/xcl": {
-      "star": 2133,
-      "created_at": "2026-11-20T20:03:21Z",
-      "id": 1465852099,
-      "desc": "项目定位与用途:\nXCL是一个面向Windows平台的兼容层项目，旨在将用户已拥有的Xbox Series X|S游戏原生运行于Windows 10/11 x64系统上。其核心定位类似于Wine或Proton，专注于主机游戏向PC的移植。项目不依赖CPU模拟，通过独立编写的系统库实现来桥接主机与PC环境，使用户能够在个人电脑上体验原本仅限主机平台的游戏内容。\n\n解决的问题:\n该项目主要解决主机游戏无法直接在PC上运行的生态壁垒问题。传统方案往往依赖昂贵的硬件模拟或复杂的指令集转换，导致性能损耗严重。XCL通过放弃CPU模拟，让游戏原有的x64代码在PC上直接执行，同时针对主机特有的系统库和GPU着色器提供替代方案，从而在保障运行效率的同时，降低PC玩家体验主机游戏的门槛。\n\n使用场景:\n典型应用场景为拥有正版Xbox Series X|S游戏文件的PC玩家，希望在不购买额外主机硬件的前提下，于Windows电脑上直接游玩这些游戏。目标用户包括主机游戏爱好者、PC端玩家以及希望测试GDK游戏在PC环境下兼容性的开发者。项目明确仅支持用户自行解包的游戏文件，适用于本地已获取资源的个人娱乐环境。\n\n技术架构与特性:\n项目采用Rust语言开发，基于Windows 10/11 x64环境，支持Direct3D 12与Shader Model 6.6。架构核心在于无CPU模拟的x64原生执行，并独立实现了kernelx.dll、XGameRuntime等主机系统库。GPU层面通过编译器将RDNA2机器码重编译为HLSL并输出为DXIL格式。近期提交显示项目持续优化重编译器、PC调用逻辑及测试套件，整体遵循GPL-2.0-only开源协议。",
-      "desc_updated_at": "2026-11-25"
     },
     "wcampbell0x2a/heretek": {
       "star": 400,
@@ -1293592,13 +1293298,6 @@
       "created_at": "2026-10-12T02:03:22Z",
       "id": 1414946106
     },
-    "renzyxx/WacOS": {
-      "star": 438,
-      "created_at": "2026-11-17T02:40:56Z",
-      "id": 1460827744,
-      "desc": "项目定位与用途:\nWacOS是一款运行于Windows 11之上的桌面界面替换工具，旨在为Windows系统提供完整的macOS视觉与交互体验。该项目通过覆盖原生Windows的菜单栏、Dock栏、访达、聚焦搜索、控制中心等核心组件，并内置多款系统应用，使用户能够在不改变底层系统架构的前提下，直接获得类macOS的桌面环境。项目支持多种主题风格切换，包括最新的macOS 27 Golden Gate、Tahoe Liquid Glass、Sequoia以及经典的Mac OS X Leopard Aqua外观，满足用户对不同时代macOS界面的偏好。\n\n解决的问题:\n该项目主要解决Windows用户在保留原有系统生态与硬件驱动的同时，渴望获得macOS界面美学与操作习惯的痛点。传统界面美化方案多依赖网页技术或重量级框架，往往导致资源占用过高、兼容性差或更新滞后。WacOS通过原生开发替代了这些方案，避免了虚拟机或双系统带来的性能损耗与配置复杂性，为追求高效、统一桌面体验的用户提供了一种轻量、稳定且高度可定制的替代路径，同时解决了跨平台工作流切换时的视觉割裂问题。\n\n使用场景:\n该项目适用于希望在不重装系统或配置双环境的情况下，将Windows 11桌面转换为macOS风格的用户群体。典型场景包括设计师与开发者在Windows平台上使用类macOS的Dock与聚焦搜索提升效率，内容创作者偏好macOS视觉规范进行界面定制，以及企业或个人用户希望统一多设备桌面交互逻辑。此外，项目也适合对系统资源敏感、需要低开销运行界面替换工具的技术爱好者，以及希望体验不同历史版本macOS外观的怀旧用户。\n\n技术架构与特性:\n项目核心采用原生Rust语言编写，底层调用Win32 API、Direct2D与DirectComposition实现高性能图形渲染与窗口管理，彻底摒弃Electron与Web视图技术。架构上保持与Windows内核、驱动及应用完全兼容，运行时内存占用约750MB，CPU使用率低于1%。核心特性包括多主题无缝切换且不覆盖用户壁纸、内置Quick Look等原生应用、集成Siri AI功能，以及通过持续构建同步修复兼容性问题。整体设计强调低资源消耗、高响应速度与系统级稳定性。",
-      "desc_updated_at": "2026-12-03"
-    },
     "Stormlyd/PodTide": {
       "star": 413,
       "created_at": "2026-10-27T07:18:31Z",
@@ -1293719,11 +1293418,6 @@
       "star": 634,
       "created_at": "2026-11-09T05:56:04Z",
       "id": 1450989954
-    },
-    "zFitness/nx2androidX": {
-      "star": 423,
-      "created_at": "2026-11-09T00:00:09Z",
-      "id": 1450766338
     },
     "Everless321/dYm": {
       "star": 412,
@@ -1294637,11 +1294331,6 @@
       "created_at": "2025-03-22T06:06:19Z",
       "id": 952911647
     },
-    "2hjaito/davish": {
-      "star": 453,
-      "created_at": "2026-10-26T16:57:09Z",
-      "id": 1434676402
-    },
     "im-xiangda-li/ProxmoxMCP-Plus": {
       "star": 400,
       "created_at": "2025-05-23T07:19:12Z",
@@ -1294676,11 +1294365,6 @@
       "star": 410,
       "created_at": "2026-09-15T11:03:31Z",
       "id": 1371309863
-    },
-    "DoubleGhosty/cool_fox": {
-      "star": 769,
-      "created_at": "2026-11-26T08:48:31Z",
-      "id": 1472898329
     },
     "linjiejim/ohmwork": {
       "star": 433,
@@ -1294992,13 +1294676,6 @@
       "created_at": "2026-10-26T10:15:49Z",
       "id": 1434215397
     },
-    "ProjectLeonida/mandy": {
-      "star": 2058,
-      "created_at": "2026-11-23T23:54:39Z",
-      "id": 1469441675,
-      "desc": "项目定位与用途:\n本项目是一个名为“Leonida Continued”的静态重编译开源项目，旨在将Xbox Series版本的《侠盗猎车手VI》在Windows及Linux平台上原生运行。其核心用途是允许玩家利用自己拥有的游戏副本，在个人PC上构建并启动该游戏，实现从启动画面、首次运行引导到剧情加载阶段的完整流程，属于游戏模拟与平台移植性质的底层工程。\n\n解决的问题:\n该项目主要解决主机独占游戏在PC端原生运行的技术壁垒问题。由于Xbox Series主机采用与PC相似的x86-64架构，项目通过重新实现主机系统软件并转换图形代码，打破了平台限制。同时项目明确不携带任何游戏文件与密钥，也不涉及破解机制，强调完全依赖用户自有且已解压的游戏文件进行本地构建，保障了技术透明度与合规性。\n\n使用场景:\n目标用户主要为具备一定技术能力的PC玩家、游戏开发者及逆向工程爱好者。典型应用场景包括在Windows或Linux环境下测试主机版游戏的PC适配可行性、验证静态重编译技术的实际运行效果，以及参与图形着色器转换与系统软件模拟的开源协作开发。目前项目处于早期阶段，适用于关注游戏移植技术进展、愿意参与测试与代码贡献的社区成员。\n\n技术架构与特性:\n项目采用静态重编译架构，利用主机CPU的x86-64特性实现代码原生执行，并完整重写了主机系统软件。图形方面，将RDNA2 GPU预编译程序翻译为SPIR-V格式以适配Vulkan API，目前已完成全部26503个着色器的提取、反汇编与转换，并建立管线创建元数据索引。项目支持通过环境变量配置运行时参数，整体处于早期开发状态，尚未实现可游玩内容。",
-      "desc_updated_at": "2026-11-25"
-    },
     "UnrealSalty/Strike": {
       "star": 568,
       "created_at": "2026-09-07T17:18:25Z",
@@ -1295083,11 +1294760,6 @@
       "created_at": "2026-11-25T20:14:03Z",
       "id": 1472292229
     },
-    "stellarr-studio/kelvaroq": {
-      "star": 521,
-      "created_at": "2026-11-24T22:58:04Z",
-      "id": 1470960216
-    },
     "EL4CTEO/shrink-anything": {
       "star": 407,
       "created_at": "2026-11-23T15:55:48Z",
@@ -1295137,11 +1294809,6 @@
       "star": 400,
       "created_at": "2020-07-16T07:06:23Z",
       "id": 280080269
-    },
-    "brcly/TuxBox": {
-      "star": 400,
-      "created_at": "2026-11-21T12:07:28Z",
-      "id": 1466504257
     },
     "hechtcarmel/jetbrains-index-mcp-plugin": {
       "star": 403,
@@ -1295284,30 +1294951,10 @@
       "created_at": "2026-10-13T07:54:59Z",
       "id": 1416666910
     },
-    "minielderassess/telestream-vantage": {
-      "star": 429,
-      "created_at": "2026-06-26T22:23:38Z",
-      "id": 1281755879
-    },
-    "UrbanWizardFind/drastic-net-x-convert": {
-      "star": 429,
-      "created_at": "2026-06-26T22:23:02Z",
-      "id": 1281755606
-    },
     "Orkas-AI/Orkas-VideoStudio": {
       "star": 407,
       "created_at": "2026-06-30T14:34:58Z",
       "id": 1285161033
-    },
-    "Logobreembroider/ateme-titan": {
-      "star": 429,
-      "created_at": "2026-06-26T22:23:48Z",
-      "id": 1281755947
-    },
-    "PhantomHealerConsole/telestream-switch-pro": {
-      "star": 429,
-      "created_at": "2026-06-26T20:11:02Z",
-      "id": 1281682721
     },
     "sol1560/Captae": {
       "star": 860,
@@ -1295324,25 +1294971,10 @@
       "created_at": "2026-09-29T23:06:00Z",
       "id": 1396688303
     },
-    "bodycabinetmakerplug/revision-effects-twixtor-pro": {
-      "star": 418,
-      "created_at": "2026-06-26T22:24:47Z",
-      "id": 1281756403
-    },
     "Luciferbobo/KiT": {
       "star": 402,
       "created_at": "2026-09-28T05:18:31Z",
       "id": 1391864494
-    },
-    "DoorCaptainAdapter/opusclip-business": {
-      "star": 429,
-      "created_at": "2026-06-26T22:23:59Z",
-      "id": 1281756041
-    },
-    "JackdawMesmerize/pixotope-full-version": {
-      "star": 429,
-      "created_at": "2026-06-26T22:23:10Z",
-      "id": 1281755665
     },
     "Fzkuji/OpenProgram": {
       "star": 403,
@@ -1295452,11 +1295084,6 @@
       "created_at": "2026-02-20T15:21:50Z",
       "id": 1162692076
     },
-    "artcraft-android/capcraft-android": {
-      "star": 401,
-      "created_at": "2026-10-18T12:28:53Z",
-      "id": 1424348362
-    },
     "lemonadesaltbagel/airlock": {
       "star": 408,
       "created_at": "2026-10-24T23:31:51Z",
@@ -1295481,11 +1295108,6 @@
       "star": 401,
       "created_at": "2026-11-13T09:20:32Z",
       "id": 1456397040
-    },
-    "NailFormTreat/grass-valley-edius-workgroup-11": {
-      "star": 419,
-      "created_at": "2026-06-26T22:24:10Z",
-      "id": 1281756121
     },
     "govijr/terminal-phone": {
       "star": 405,
@@ -1295546,11 +1295168,6 @@
       "star": 400,
       "created_at": "2015-06-12T05:22:23Z",
       "id": 37303571
-    },
-    "xixu-me/xget-now": {
-      "star": 400,
-      "created_at": "2025-07-09T09:59:28Z",
-      "id": 1016639935
     },
     "LyraVoid/FinaSU": {
       "star": 400,
@@ -1295627,26 +1295244,6 @@
       "created_at": "2026-06-26T10:33:30Z",
       "id": 1281217063
     },
-    "portlegislatoradze/singular-live-pro": {
-      "star": 429,
-      "created_at": "2026-06-26T22:22:46Z",
-      "id": 1281755497
-    },
-    "NoonJackdaw61/colourlab-ai-suite": {
-      "star": 429,
-      "created_at": "2026-06-26T20:10:44Z",
-      "id": 1281682539
-    },
-    "pelthelmsmanscrew/revision-effects-effections-plus": {
-      "star": 429,
-      "created_at": "2026-06-26T22:19:08Z",
-      "id": 1281753763
-    },
-    "Purpledelsheave/newblue-captivate-broadcast": {
-      "star": 429,
-      "created_at": "2026-06-26T22:23:01Z",
-      "id": 1281755601
-    },
     "Rich-Nelson/voron-stealthchanger-cmyk": {
       "star": 400,
       "created_at": "2026-07-10T07:30:51Z",
@@ -1295677,40 +1295274,10 @@
       "created_at": "2026-05-31T17:38:22Z",
       "id": 1255328803
     },
-    "BoundaryLouseDisplay/avid-media-composer-enterprise": {
-      "star": 429,
-      "created_at": "2026-06-26T20:09:26Z",
-      "id": 1281681742
-    },
-    "TalonInfiltratorGrab/assimilate-scratch-full-version": {
-      "star": 429,
-      "created_at": "2026-06-26T20:08:41Z",
-      "id": 1281681251
-    },
-    "Tiledelrevolution/topaz-video-pro": {
-      "star": 429,
-      "created_at": "2026-06-26T20:10:25Z",
-      "id": 1281682332
-    },
-    "tailnovicedone/filmworkz-phoenix-ultimate": {
-      "star": 429,
-      "created_at": "2026-06-26T20:10:29Z",
-      "id": 1281682370
-    },
-    "WishAdvocate/vmix-pro-full-version": {
-      "star": 429,
-      "created_at": "2026-06-26T20:10:45Z",
-      "id": 1281682547
-    },
     "MZULALI/xj-scanner": {
       "star": 409,
       "created_at": "2026-11-10T17:03:05Z",
       "id": 1452950496
-    },
-    "WinnerPantherTally/grabyo-studio-always-on": {
-      "star": 415,
-      "created_at": "2026-06-26T22:24:09Z",
-      "id": 1281756116
     },
     "leafjing/fairlendkit": {
       "star": 415,
@@ -1295721,11 +1295288,6 @@
       "star": 409,
       "created_at": "2026-10-15T09:11:05Z",
       "id": 1420450452
-    },
-    "Hurricaneaistar/disguise-designer-pro": {
-      "star": 429,
-      "created_at": "2026-06-26T22:23:10Z",
-      "id": 1281755666
     },
     "Anil-matcha/Seedance-3-API": {
       "star": 1958,
@@ -1296264,11 +1295826,6 @@
       "created_at": "2021-02-07T07:06:51Z",
       "id": 336724491
     },
-    "arturoherrero/command-line-one-liners": {
-      "star": 400,
-      "created_at": "2013-11-29T10:57:33Z",
-      "id": 14799121
-    },
     "teorth/optimizationproblems": {
       "star": 400,
       "created_at": "2026-01-23T01:54:27Z",
@@ -1296585,13 +1296142,6 @@
       "created_at": "2018-08-16T08:22:36Z",
       "id": 144959084
     },
-    "QuixiAI/nvdriver": {
-      "star": 1942,
-      "created_at": "2026-11-27T20:42:34Z",
-      "id": 1474889702,
-      "desc": "项目定位与用途:\n该项目是一个基于Rust语言编写的开源Linux内核驱动（nvidia_rs.ko），专为NVIDIA GPU设计。其核心定位是作为NVIDIA官方闭源驱动的精简替代方案，旨在为用户提供对硬件的完全控制权。项目通过兼容未修改的NVIDIA用户态组件与配套模块，实现即插即用，同时移除官方驱动中人为设置的软件限制，释放GPU的完整性能与功能。\n\n解决的问题:\n该项目主要解决NVIDIA官方闭源驱动中人为设置的软件限制与功能阉割问题。官方驱动通过产品分级、芯片组门控及授权计时器限制了PCIe P2P通信、Resizable BAR、NVENC会话数量、CMP矿卡计算能力以及vGPU功能。此外，部分旧架构显卡的显存频率与功耗策略被锁定。本项目通过clean-room设计与硬件研究，彻底解除这些非技术性壁垒，恢复硬件应有的计算带宽、通信效率与调试权限。\n\n使用场景:\n适用于需要深度定制GPU性能与通信策略的开发者、AI研究人员及硬件爱好者。典型场景包括：利用Tesla V100等旧卡突破显存频率限制以提升训练带宽；在数据中心或集群中启用PCIe P2P与GPUDirect RDMA加速跨卡通信；解锁CMP矿卡用于通用计算；为vGPU或SR-IOV环境移除CPUID与授权计时器限制；以及需要非root权限进行硬件性能剖析与动态ECC开关的底层开发环境。\n\n技术架构与特性:\n项目采用纯Rust语言与#![no_std]环境开发，确保内核态代码的安全性与内存安全。架构上通过精确的CONFIG_MODVERSIONS桥接机制，实现与官方用户态库及nvidia-uvm等配套模块的无缝兼容。核心特性包括通过内核参数动态解锁P2P、Resizable BAR、NVENC、Tensor计算及硬件剖析权限。近期提交持续优化ROM工具链、VBios刷写脚本、空闲状态电源管理及Rust生命周期控制。",
-      "desc_updated_at": "2026-12-03"
-    },
     "Apps2Samsung/tizen-community-packages": {
       "star": 401,
       "created_at": "2025-11-08T18:31:06Z",
@@ -1296686,11 +1296236,6 @@
       "star": 400,
       "created_at": "2025-04-01T19:41:31Z",
       "id": 958804967
-    },
-    "pragyaangaur/VIctory-macOS": {
-      "star": 429,
-      "created_at": "2026-11-24T03:08:40Z",
-      "id": 1469586166
     },
     "Keel62155/VIctoryUnified": {
       "star": 492,
@@ -1297329,11 +1296874,6 @@
       "created_at": "2026-10-29T16:52:41Z",
       "id": 1438705766
     },
-    "AI-Hypercomputer/maxdiffusion": {
-      "star": 400,
-      "created_at": "2023-09-18T21:16:15Z",
-      "id": 693349437
-    },
     "RblSb/SyncTube": {
       "star": 400,
       "created_at": "2020-02-13T13:29:50Z",
@@ -1297937,11 +1297477,6 @@
       "created_at": "2026-05-24T00:02:22Z",
       "id": 1247906833
     },
-    "MrGao-hy/hy-design-uni": {
-      "star": 401,
-      "created_at": "2025-08-15T08:50:10Z",
-      "id": 1038466784
-    },
     "mornyeapp/Mornye-Desktop": {
       "star": 402,
       "created_at": "2026-10-20T20:50:25Z",
@@ -1298107,11 +1297642,6 @@
       "created_at": "2026-10-17T14:29:52Z",
       "id": 1423414457
     },
-    "coollabsio/coolify-docs": {
-      "star": 400,
-      "created_at": "2024-09-04T08:15:28Z",
-      "id": 852099335
-    },
     "midudev/landing-gta-vi": {
       "star": 400,
       "created_at": "2025-06-11T16:14:21Z",
@@ -1298172,7 +1297702,532 @@
       "created_at": "2026-06-15T09:44:38Z",
       "id": 1270007263
     },
-    "aslfmrosdognosngoin/asfaf": {
+    "InternScience/SageAgent": {
+      "star": 1388,
+      "created_at": "2025-05-16T09:31:16Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [
+        "agentic-framework",
+        "ai-scientists",
+        "automatic-paper-survey",
+        "automatic-scientific-discovery",
+        "coding-agents",
+        "hypothesis-generation",
+        "llm-coder",
+        "multi-agent-systems"
+      ],
+      "gh_desc": "InternAgent-1.5: A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery",
+      "id": 984654077
+    },
+    "AnotiaWang/deepfolio": {
+      "star": 2199,
+      "created_at": "2025-02-10T05:56:43Z",
+      "desc": "",
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "ai",
+        "free",
+        "gpt",
+        "nuxt",
+        "openai",
+        "research",
+        "web"
+      ],
+      "gh_desc": "(Supports DeepSeek R1) An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.",
+      "id": 930132430
+    },
+    "texttron/BrowseComp-Plus": {
+      "star": 400,
+      "created_at": "2025-08-08T13:48:09Z",
+      "id": 1034503084
+    },
+    "Anil-matcha/vox-ai-motion-graphics-generator": {
+      "star": 403,
+      "created_at": "2023-11-07T05:09:46Z",
+      "id": 715417018
+    },
+    "apimodels/muse-video-prompts": {
+      "star": 426,
+      "created_at": "2026-11-04T02:59:56Z",
+      "id": 1445091543
+    },
+    "blue-idea/linkit": {
+      "star": 400,
+      "created_at": "2026-08-01T02:57:49Z",
+      "id": 1318914813
+    },
+    "datamllab/HarborRL": {
+      "star": 407,
+      "created_at": "2026-10-12T14:40:53Z",
+      "id": 1415730316
+    },
+    "tonyzedginidze/awesome-opensource-ai": {
+      "star": 4355,
+      "created_at": "2026-03-24T15:58:22Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "artificial-intelligence",
+        "awesome",
+        "awesome-list",
+        "generative-ai",
+        "llm",
+        "machine-learning",
+        "mlops",
+        "open-source",
+        "open-source-ai",
+        "rag"
+      ],
+      "gh_desc": "Curated list of the best truly open-source AI projects, models, tools, and infrastructure.",
+      "id": 1190778303
+    },
+    "fzakaria/tabc": {
+      "star": 429,
+      "created_at": "2026-11-25T23:02:26Z",
+      "id": 1472428739
+    },
+    "MikaStiebitz/Dev-Mastery": {
+      "star": 414,
+      "created_at": "2024-09-21T17:20:42Z",
+      "id": 860981714
+    },
+    "bearcraft-studios/capcraft-android": {
+      "star": 401,
+      "created_at": "2026-10-18T12:28:53Z",
+      "id": 1424348362
+    },
+    "bearcraft-studios/procraft": {
+      "star": 420,
+      "created_at": "2026-10-23T21:52:24Z",
+      "id": 1431583874
+    },
+    "jzbz/patina": {
+      "star": 517,
+      "created_at": "2026-10-26T21:22:37Z",
+      "id": 1434943297
+    },
+    "EricTechPro/jarvis": {
+      "star": 413,
+      "created_at": "2026-11-22T18:54:13Z",
+      "id": 1467883937
+    },
+    "shhivv/hench": {
+      "star": 400,
+      "created_at": "2026-09-19T13:29:41Z",
+      "id": 1377189665
+    },
+    "xbox/cli": {
+      "star": 493,
+      "created_at": "2026-10-21T18:05:35Z",
+      "id": 1428752627
+    },
+    "QwenLM/Qwen4": {
+      "star": 401,
+      "created_at": "2026-08-24T02:50:39Z",
+      "id": 1344453575
+    },
+    "Luo-Yihang/Mundo": {
+      "star": 402,
+      "created_at": "2026-10-23T07:17:33Z",
+      "id": 1430710626
+    },
+    "laxamentumtech/Audnexus.bundle": {
+      "star": 650,
+      "created_at": "2021-09-27T03:42:18Z",
+      "id": 410732328
+    },
+    "mlightcad/mlightcad": {
+      "star": 870,
+      "created_at": "2025-10-10T12:46:34Z",
+      "id": 1073664185
+    },
+    "fitzforge/polestar": {
+      "star": 401,
+      "created_at": "2026-10-13T19:56:58Z",
+      "id": 1417882268
+    },
+    "beejmaxx/awesome-rex": {
+      "star": 410,
+      "created_at": "2026-10-27T14:37:33Z",
+      "id": 1435854367
+    },
+    "DaemonEngine/Daemon": {
+      "star": 400,
+      "created_at": "2015-03-13T03:57:34Z",
+      "id": 32127090
+    },
+    "wslyvh/useWeb3": {
+      "star": 400,
+      "created_at": "2021-07-08T19:13:50Z",
+      "id": 384225640
+    },
+    "yuan278501381/Tools3000": {
+      "star": 489,
+      "created_at": "2026-06-19T09:10:22Z",
+      "id": 1274193533
+    },
+    "Xilinx/ross-ai-assistant": {
+      "star": 417,
+      "created_at": "2026-08-21T05:22:33Z",
+      "id": 1341430474
+    },
+    "cloveric/tarobird": {
+      "star": 405,
+      "created_at": "2026-11-05T00:22:56Z",
+      "id": 1446347272
+    },
+    "joeseesun/subcast": {
+      "star": 401,
+      "created_at": "2026-11-16T11:22:42Z",
+      "id": 1459921301
+    },
+    "JamesDimachkie/make-the-film": {
+      "star": 418,
+      "created_at": "2026-11-29T06:56:33Z",
+      "id": 1476346416
+    },
+    "DaveyHert/Dishylink": {
+      "star": 402,
+      "created_at": "2026-07-31T09:36:29Z",
+      "id": 1318182814
+    },
+    "132465798a/zx-study": {
+      "star": 416,
+      "created_at": "2026-10-20T21:50:03Z",
+      "id": 1427599120
+    },
+    "jayergood/MultiAgent-Search": {
+      "star": 402,
+      "created_at": "2026-08-07T04:19:43Z",
+      "id": 1326199068
+    },
+    "Mikeli7666/DuoBar": {
+      "star": 400,
+      "created_at": "2026-09-12T03:45:09Z",
+      "id": 1366916225
+    },
+    "earlephilhower/arduino-littlefs-upload": {
+      "star": 400,
+      "created_at": "2023-09-26T01:39:04Z",
+      "id": 696556267
+    },
+    "krisgfx9/Wireless-Device-Battery-Monitor": {
+      "star": 6199,
+      "created_at": "2026-11-16T19:28:29Z",
+      "id": 1460469810
+    },
+    "ankurmans/caldrin-search-oss": {
+      "star": 415,
+      "created_at": "2026-11-25T06:18:10Z",
+      "id": 1471355286
+    },
+    "laravel/go-framework": {
+      "star": 455,
+      "created_at": "2026-11-10T00:29:21Z",
+      "id": 1452032578
+    },
+    "LemonFace0309/charles-skills": {
+      "star": 401,
+      "created_at": "2026-11-07T02:12:02Z",
+      "id": 1448945335
+    },
+    "brainbytes-dev/everything-claude-trading": {
+      "star": 400,
+      "created_at": "2026-03-14T23:26:55Z",
+      "id": 1182013674
+    },
+    "bevibing/socrates-skill": {
+      "star": 400,
+      "created_at": "2026-04-02T00:59:18Z",
+      "id": 1198999895
+    },
+    "Daminoup88/WattSeal": {
+      "star": 525,
+      "created_at": "2025-10-20T11:06:34Z",
+      "id": 1079769187
+    },
+    "nvdriver/nvdriver": {
+      "star": 1942,
+      "created_at": "2026-11-27T20:42:34Z",
+      "id": 1474889702,
+      "desc": "项目定位与用途:\n该项目是一个基于Rust语言编写的开源Linux内核驱动（nvidia_rs.ko），专为NVIDIA GPU设计。其核心定位是作为NVIDIA官方闭源驱动的精简替代方案，旨在为用户提供对硬件的完全控制权。项目通过兼容未修改的NVIDIA用户态组件与配套模块，实现即插即用，同时移除官方驱动中人为设置的软件限制，释放GPU的完整性能与功能。\n\n解决的问题:\n该项目主要解决NVIDIA官方闭源驱动中人为设置的软件限制与功能阉割问题。官方驱动通过产品分级、芯片组门控及授权计时器限制了PCIe P2P通信、Resizable BAR、NVENC会话数量、CMP矿卡计算能力以及vGPU功能。此外，部分旧架构显卡的显存频率与功耗策略被锁定。本项目通过clean-room设计与硬件研究，彻底解除这些非技术性壁垒，恢复硬件应有的计算带宽、通信效率与调试权限。\n\n使用场景:\n适用于需要深度定制GPU性能与通信策略的开发者、AI研究人员及硬件爱好者。典型场景包括：利用Tesla V100等旧卡突破显存频率限制以提升训练带宽；在数据中心或集群中启用PCIe P2P与GPUDirect RDMA加速跨卡通信；解锁CMP矿卡用于通用计算；为vGPU或SR-IOV环境移除CPUID与授权计时器限制；以及需要非root权限进行硬件性能剖析与动态ECC开关的底层开发环境。\n\n技术架构与特性:\n项目采用纯Rust语言与#![no_std]环境开发，确保内核态代码的安全性与内存安全。架构上通过精确的CONFIG_MODVERSIONS桥接机制，实现与官方用户态库及nvidia-uvm等配套模块的无缝兼容。核心特性包括通过内核参数动态解锁P2P、Resizable BAR、NVENC、Tensor计算及硬件剖析权限。近期提交持续优化ROM工具链、VBios刷写脚本、空闲状态电源管理及Rust生命周期控制。",
+      "desc_updated_at": "2026-12-03"
+    },
+    "SlickAmogus/sh1pc": {
+      "star": 453,
+      "created_at": "2026-03-06T02:58:47Z",
+      "id": 1174059600
+    },
+    "gameautoresearch/gameautoresearch.github.io": {
+      "star": 408,
+      "created_at": "2026-11-22T02:24:56Z",
+      "id": 1467143866
+    },
+    "welcome-to-the-sunny-side/misa77": {
+      "star": 437,
+      "created_at": "2026-07-02T13:13:24Z",
+      "id": 1287193065
+    },
+    "luka0x12/Lyra": {
+      "star": 919,
+      "created_at": "2026-12-02T20:52:39Z",
+      "id": 1481287807
+    },
+    "anomalyco/openmono": {
+      "star": 819,
+      "created_at": "2026-11-17T19:44:53Z",
+      "id": 1461893531
+    },
+    "Henglie/Evihcra": {
+      "star": 448,
+      "created_at": "2026-11-28T11:45:22Z",
+      "id": 1475519636
+    },
+    "zFitness/nx2arm": {
+      "star": 423,
+      "created_at": "2026-11-09T00:00:09Z",
+      "id": 1450766338
+    },
+    "eyang8216/Taylor-Cone-Solver": {
+      "star": 402,
+      "created_at": "2026-11-14T15:30:40Z",
+      "id": 1457890536
+    },
+    "matheusmongarde/garimpo": {
+      "star": 414,
+      "created_at": "2026-11-24T23:58:18Z",
+      "id": 1471003006
+    },
+    "ankurmans/vertov-screen-recorder": {
+      "star": 496,
+      "created_at": "2026-11-21T13:22:12Z",
+      "id": 1466566347
+    },
+    "edison-land/paragravity": {
+      "star": 401,
+      "created_at": "2026-09-22T09:51:33Z",
+      "id": 1381229689
+    },
+    "yeswehack/claude-kit": {
+      "star": 404,
+      "created_at": "2026-08-25T12:16:13Z",
+      "id": 1346094459
+    },
+    "HSSkyBoy/AppMarket": {
+      "star": 516,
+      "created_at": "2026-10-06T04:18:17Z",
+      "id": 1406679615
+    },
+    "Ivan-Malinovski/calino": {
+      "star": 405,
+      "created_at": "2026-03-03T19:08:33Z",
+      "id": 1171928634
+    },
+    "InternScience/Sage-A1": {
+      "star": 527,
+      "created_at": "2026-06-23T00:48:51Z",
+      "id": 1277510172
+    },
+    "cecli-dev/cecli": {
+      "star": 424,
+      "created_at": "2025-08-02T18:54:22Z",
+      "id": 1030985330
+    },
+    "kukuqi666/TVboxOSC": {
+      "star": 401,
+      "created_at": "2024-10-28T13:10:02Z",
+      "id": 879735303
+    },
+    "facebookresearch/scenescript": {
+      "star": 401,
+      "created_at": "2024-09-17T21:10:39Z",
+      "id": 858971784
+    },
+    "mamcjr/TOTKDroid": {
+      "star": 401,
+      "created_at": "2026-10-29T12:20:32Z",
+      "id": 1438381111
+    },
+    "Tranquillitatis-Lab/dsh-live-compact": {
+      "star": 401,
+      "created_at": "2026-11-03T10:36:37Z",
+      "id": 1444141525
+    },
+    "RX-003/g1-multiline-research": {
+      "star": 550,
+      "created_at": "2026-12-03T15:07:52Z",
+      "id": 1482299968
+    },
+    "margbug01/MySpotify": {
+      "star": 401,
+      "created_at": "2026-10-26T07:55:47Z",
+      "id": 1434070826
+    },
+    "radiolamp/mangojuice": {
+      "star": 401,
+      "created_at": "2024-09-08T18:48:45Z",
+      "id": 854244099
+    },
+    "skJack/-lip-": {
+      "star": 401,
+      "created_at": "2026-09-12T08:25:52Z",
+      "id": 1367103919
+    },
+    "anthropics/uplifting-biomolecular-modeling": {
+      "star": 401,
+      "created_at": "2026-09-17T06:37:30Z",
+      "id": 1374039655
+    },
+    "supermosh/supermosh.github.io": {
+      "star": 405,
+      "created_at": "2021-07-01T10:07:51Z",
+      "id": 381990120
+    },
+    "tyr0nsur/Darner": {
+      "star": 798,
+      "created_at": "2026-11-25T00:06:55Z",
+      "id": 1471008947
+    },
+    "Futureppo/fuck_baidunetdisk": {
+      "star": 882,
+      "created_at": "2026-11-30T11:52:19Z",
+      "id": 1477787589
+    },
+    "cmliussss2024/CF-Workers-checkin": {
+      "star": 400,
+      "created_at": "2024-10-28T11:49:09Z",
+      "id": 879697655
+    },
+    "hassancs91/claude-youtube-editor": {
+      "star": 400,
+      "created_at": "2026-07-19T06:27:45Z",
+      "id": 1305475918
+    },
+    "M2Team/Privexec": {
+      "star": 400,
+      "created_at": "2017-06-03T14:16:07Z",
+      "id": 93252561
+    },
+    "fiatjaf/nos2x": {
+      "star": 400,
+      "created_at": "2022-01-10T00:29:10Z",
+      "id": 446235888
+    },
+    "Belluxx/sharp-search": {
+      "star": 515,
+      "created_at": "2026-11-25T18:10:26Z",
+      "id": 1472170333
+    },
+    "100yenadmin/hermes-plan-mode": {
+      "star": 410,
+      "created_at": "2026-09-23T10:01:16Z",
+      "id": 1383187182
+    },
+    "dhicoc/dsh-reverse-skill": {
+      "star": 480,
+      "created_at": "2026-08-14T13:32:19Z",
+      "id": 1334214605
+    },
+    "tianacloud/dsh-tiana": {
+      "star": 432,
+      "created_at": "2026-11-16T05:42:50Z",
+      "id": 1459594213
+    },
+    "kachurovskiy/nanoels": {
+      "star": 400,
+      "created_at": "2020-11-27T10:27:17Z",
+      "id": 316469976
+    },
+    "localixai/localix-code": {
+      "star": 511,
+      "created_at": "2023-05-25T20:02:59Z",
+      "id": 645504035
+    },
+    "bearcraft-studios/pdfcraft-android": {
+      "star": 405,
+      "created_at": "2026-10-13T13:18:08Z",
+      "id": 1417097325
+    },
+    "Kenzamn/lily": {
+      "star": 435,
+      "created_at": "2026-12-02T22:51:25Z",
+      "id": 1481388614
+    },
+    "NixOS/nixos-homepage": {
+      "star": 400,
+      "created_at": "2013-11-14T14:15:17Z",
+      "id": 14396900
+    },
+    "paiml/depyler": {
+      "star": 400,
+      "created_at": "2025-06-04T17:13:41Z",
+      "id": 996250059
+    },
+    "adil192/no_more_background": {
+      "star": 400,
+      "created_at": "2025-10-11T15:30:50Z",
+      "id": 1074332092
+    },
+    "BoyBaykiller/IDKEngine": {
+      "star": 400,
+      "created_at": "2022-02-02T21:53:03Z",
+      "id": 454947781
+    },
+    "preporato/claude-certification-guide": {
+      "star": 400,
+      "created_at": "2026-08-22T07:27:01Z",
+      "id": 1342551565
+    },
+    "KellerJordan/cifar10-airbench": {
+      "star": 400,
+      "created_at": "2024-03-20T11:20:13Z",
+      "id": 774883314
+    },
+    "zed-industries/create-gpui-app": {
+      "star": 400,
+      "created_at": "2024-05-21T11:33:18Z",
+      "id": 803783544
+    },
+    "GNOME/geary": {
+      "star": 400,
+      "created_at": "2013-11-18T23:36:06Z",
+      "id": 14508621
+    },
+    "medvedeff-true/Zapret-GUI": {
+      "star": 400,
+      "created_at": "2025-05-16T13:43:47Z",
+      "id": 984777000
+    },
+    "ucb-bar/berkeley-hardfloat": {
+      "star": 400,
+      "created_at": "2014-09-08T04:13:04Z",
+      "id": 23778918
+    },
+    "nkxx188/Drama3-Studio": {
+      "star": 400,
+      "created_at": "2026-10-22T17:35:44Z",
+      "id": 1430070790
+    },
+    "stub42/pytz": {
+      "star": 400,
+      "created_at": "2016-07-12T12:22:30Z",
+      "id": 63155638
+    },
+    "wangweihong/comfyui-pose-gallery": {
+      "star": 400,
+      "created_at": "2026-10-28T09:50:33Z",
+      "id": 1436889402
+    },
+    "Taku-OS/taku-os": {
+      "star": 418,
+      "created_at": "2026-11-18T05:51:14Z",
+      "id": 1462376421
+    },
+    "inaofiaoifn/aksjfeoi": {
       "star": 4670,
       "created_at": "2026-04-06T20:02:21Z",
       "id": 1203185600
