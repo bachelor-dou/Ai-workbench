@@ -169722,21 +169722,6 @@
       "gh_desc": "Make Xcode Clean Again",
       "id": 215208112
     },
-    "reczoo/FuxiCTR": {
-      "star": 1458,
-      "created_at": "2021-09-30T15:48:44Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "ctr",
-        "ctr-prediction",
-        "cvr",
-        "pytorch",
-        "recommender-systems"
-      ],
-      "gh_desc": "A configurable, tunable, and reproducible library for CTR prediction https://fuxictr.github.io",
-      "id": 412126778
-    },
     "SKTBrain/KoBERT": {
       "star": 1413,
       "created_at": "2019-09-23T13:05:33Z",
@@ -178456,20 +178441,6 @@
       ],
       "gh_desc": "Collection of 300+ best practices for Java persistence performance in Spring Boot applications",
       "id": 152848908
-    },
-    "tmewett/BrogueCE": {
-      "star": 1418,
-      "created_at": "2019-09-02T16:27:37Z",
-      "desc": "",
-      "language": "C",
-      "topics": [
-        "brogue",
-        "dungeon",
-        "game",
-        "roguelike"
-      ],
-      "gh_desc": "Brogue: Community Edition - a community-lead fork of the much-loved minimalist roguelike game",
-      "id": 205895782
     },
     "awaescher/OllamaSharp": {
       "star": 1394,
@@ -316006,36 +315977,6 @@
       "gh_desc": "Android插件框架，免安装运行插件APK ，支持独立插件和非独立插件",
       "id": 35018914
     },
-    "ever-co/ever-demand": {
-      "star": 1843,
-      "created_at": "2018-08-25T16:53:47Z",
-      "desc": "",
-      "language": "TypeScript",
-      "topics": [
-        "commerce",
-        "commerce-platform",
-        "driver-app",
-        "e-commerce",
-        "ecommerce",
-        "ecommerce-platform",
-        "fleet",
-        "inventory",
-        "logistics",
-        "marketplace",
-        "multivendor",
-        "on-demand",
-        "ondemand",
-        "order",
-        "routes",
-        "shop",
-        "shopping-website",
-        "storefront",
-        "transportation",
-        "warehouse"
-      ],
-      "gh_desc": "Ever® Demand™ - Open Commerce Platform - https://everdemand.co",
-      "id": 146113277
-    },
     "sidpalas/devops-directive-kubernetes-course": {
       "star": 1944,
       "created_at": "2024-05-02T12:11:05Z",
@@ -347878,29 +347819,6 @@
       ],
       "gh_desc": "A REST API library with better functionality, performance, and scalability than refit",
       "id": 86418275
-    },
-    "ever-co/ever-traduora": {
-      "star": 2122,
-      "created_at": "2019-03-05T07:46:09Z",
-      "desc": "",
-      "language": "JavaScript",
-      "topics": [
-        "angular",
-        "api",
-        "i18n",
-        "internationalization",
-        "localization",
-        "nodejs",
-        "opensource",
-        "self-hosted",
-        "teams",
-        "translation",
-        "translation-management",
-        "typescript",
-        "webapp"
-      ],
-      "gh_desc": "Ever® Traduora™ - Open Translation Management Platform - https://traduora.co",
-      "id": 173899470
     },
     "NatLabRockies/api-umbrella": {
       "star": 2190,
@@ -508024,37 +507942,6 @@
       "gh_desc": "Tools for managing DNS across multiple providers",
       "id": 84977146
     },
-    "ever-co/ever-gauzy": {
-      "star": 3796,
-      "created_at": "2019-06-02T09:47:13Z",
-      "desc": "项目定位与用途: Ever Gauzy 是一个面向协作型、按需和共享经济场景的开源商业管理平台，官方定位覆盖 ERP、CRM、HRM、ATS 和项目管理等能力。README 还强调它支持员工时间、活动与生产力跟踪，并将平台定位为更大的 Ever Platform 体系中的一部分，核心是把企业经营所需的多类管理功能集中到同一平台。\n\n解决的问题: 这个项目主要解决企业管理工具分散、部门之间数据割裂的问题。它把人力、客户、项目、财务和销售等环节放在统一平台内，便于同时处理工时、绩效、账务、发票、费用和库存等事务。对于需要持续协同、灵活用工和远程管理的团队，它有助于减少重复录入和跨系统切换成本。\n\n使用场景: 典型场景包括企业日常经营管理、团队协作、项目与任务跟踪、员工工时记录、招聘与入职管理、客户与线索管理、排班与预约安排，以及开票、成本和收入管理等。目标用户可包括管理者、HR、财务人员、项目负责人、销售团队，以及需要记录工时和绩效的员工或承包商。\n\n技术架构与特性: 从已提供信息看，README 明确提到平台提供 Headless APIs，这说明其对外能力以 API 为核心，便于其他前端或系统接入；项目还标注支持 Gitpod Ready-to-Code，并采用 AGPL v3 许可。已知特性包括 Dashboard、时间跟踪、员工管理、ATS、联系人管理、项目管理、KPI，以及财务、库存和供应链等模块。",
-      "language": "TypeScript",
-      "topics": [
-        "accounting",
-        "billing",
-        "bookkeeping",
-        "crm",
-        "crm-platform",
-        "erp",
-        "expenses",
-        "hr",
-        "human-resources",
-        "invoices",
-        "invoicing",
-        "issue-tracker",
-        "payroll",
-        "productivity",
-        "project-management",
-        "salary",
-        "team-management",
-        "time-tracker",
-        "time-tracking",
-        "timetracking"
-      ],
-      "gh_desc": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co",
-      "id": 189829392,
-      "desc_updated_at": "2026-09-16"
-    },
     "bigcapitalhq/bigcapital": {
       "star": 3808,
       "created_at": "2021-09-21T15:11:30Z",
@@ -531435,18 +531322,6 @@
       ],
       "gh_desc": "Eclipse Jetty® - Web Container & Clients - supports HTTP/3, HTTP/2, HTTP/1, websocket, servlets, and more",
       "id": 2045207
-    },
-    "facebookincubator/velox": {
-      "star": 4180,
-      "created_at": "2021-07-23T23:00:23Z",
-      "desc": "",
-      "language": "C++",
-      "topics": [
-        "data-management",
-        "query-processing"
-      ],
-      "gh_desc": "A composable and fully extensible C++ execution engine library for data management systems.",
-      "id": 388946490
     },
     "obgnail/typora_plugin": {
       "star": 4449,
@@ -558247,31 +558122,6 @@
       ],
       "gh_desc": "Go Graphics - 2D rendering in Go with a simple API.",
       "id": 52038678
-    },
-    "mark-when/markwhen": {
-      "star": 4857,
-      "created_at": "2021-05-20T22:19:15Z",
-      "desc": "",
-      "language": "HTML",
-      "topics": [
-        "calendar",
-        "editor",
-        "events",
-        "gantt",
-        "gantt-chart",
-        "gantt-diagram",
-        "maps",
-        "markdown",
-        "markwhen",
-        "project",
-        "project-management",
-        "timeline",
-        "visualization",
-        "vscode",
-        "vscode-extension"
-      ],
-      "gh_desc": "Make a cascading timeline from markdown-like text. Supports simple American/European date styles, ISO8601, images, links, locations, and more.",
-      "id": 369351526
     },
     "samvermette/SVPullToRefresh": {
       "star": 4779,
@@ -605305,23 +605155,6 @@
       ],
       "gh_desc": "The comprehensive WSGI web application library.",
       "id": 997338
-    },
-    "sandstorm-io/sandstorm": {
-      "star": 7060,
-      "created_at": "2014-01-08T07:10:33Z",
-      "desc": "",
-      "language": "JavaScript",
-      "topics": [
-        "capnproto",
-        "decentralized",
-        "hacktoberfest",
-        "sandstorm",
-        "seccomp",
-        "self-hosted",
-        "self-hosting"
-      ],
-      "gh_desc": "Sandstorm is a self-hostable web productivity suite. It's implemented as a security-hardened web app package manager. | Actively sponsored by our friends at TestMu AI",
-      "id": 15728293
     },
     "kulshekhar/ts-jest": {
       "star": 7076,
@@ -762998,20 +762831,6 @@
       "gh_desc": "IDM 激活脚本",
       "id": 1011664913
     },
-    "wowlusitong/awesome-education": {
-      "star": 2014,
-      "created_at": "2018-04-18T05:59:28Z",
-      "desc": "",
-      "language": "",
-      "topics": [
-        "awesome",
-        "awesome-list",
-        "discount",
-        "software"
-      ],
-      "gh_desc": "学生福利-收集支持教育优惠的软件与服务",
-      "id": 130011351
-    },
     "everydaythingssoftware/citadel": {
       "star": 1266,
       "created_at": "2024-01-08T19:30:54Z",
@@ -799786,11 +799605,6 @@
       "created_at": "2025-01-29T13:59:14Z",
       "id": 924147749
     },
-    "RockxyApp/Rockxy": {
-      "star": 577,
-      "created_at": "2026-03-26T14:28:14Z",
-      "id": 1192753899
-    },
     "WTFAcademy/WTF-gm": {
       "star": 575,
       "created_at": "2022-09-05T09:06:57Z",
@@ -833689,11 +833503,6 @@
       "created_at": "2022-07-28T01:31:26Z",
       "id": 518661570
     },
-    "shlomif/PySolFC": {
-      "star": 557,
-      "created_at": "2012-03-10T09:51:40Z",
-      "id": 3678664
-    },
     "nathantannar4/Engine": {
       "star": 555,
       "created_at": "2022-11-13T00:14:17Z",
@@ -837273,11 +837082,6 @@
       "star": 509,
       "created_at": "2020-11-24T12:24:39Z",
       "id": 315624421
-    },
-    "ever-co/ever-teams": {
-      "star": 522,
-      "created_at": "2022-10-11T15:31:48Z",
-      "id": 549694131
     },
     "anyproto/anytype-swift": {
       "star": 503,
@@ -862358,11 +862162,6 @@
       "star": 1140,
       "created_at": "2017-11-16T21:24:02Z",
       "id": 111023949
-    },
-    "nevertoday/zhongguo-traditional-colors": {
-      "star": 1138,
-      "created_at": "2026-06-03T03:26:16Z",
-      "id": 1257823581
     },
     "mittwald/kubernetes-replicator": {
       "star": 1113,
@@ -980952,11 +980751,6 @@
       "star": 622,
       "created_at": "2017-04-01T14:02:32Z",
       "id": 86917247
-    },
-    "0thernet/MusicKit": {
-      "star": 622,
-      "created_at": "2015-01-02T02:13:26Z",
-      "id": 28701020
     },
     "wuyr/LitePager": {
       "star": 622,
@@ -1138138,11 +1137932,6 @@
       "created_at": "2025-11-28T06:57:23Z",
       "id": 1105791206
     },
-    "echoVic/orca-agent": {
-      "star": 478,
-      "created_at": "2026-06-05T07:19:56Z",
-      "id": 1260125959
-    },
     "stellarlinkco/codex": {
       "star": 475,
       "created_at": "2026-02-19T10:50:51Z",
@@ -1169590,11 +1169379,6 @@
       "created_at": "2019-05-07T17:04:37Z",
       "id": 185445157
     },
-    "dwg255/landlord": {
-      "star": 401,
-      "created_at": "2018-11-15T13:30:07Z",
-      "id": 157716193
-    },
     "sr2echa/Monotone-HWID-Spoofer": {
       "star": 401,
       "created_at": "2020-05-15T14:48:52Z",
@@ -1188225,11 +1188009,6 @@
       "created_at": "2022-01-07T11:06:57Z",
       "id": 445492888
     },
-    "wowlusitong/re-editor": {
-      "star": 423,
-      "created_at": "2019-03-12T10:58:36Z",
-      "id": 175192357
-    },
     "bookkojot/mp4fixer": {
       "star": 423,
       "created_at": "2017-10-12T18:44:15Z",
@@ -1194909,11 +1194688,6 @@
       "star": 407,
       "created_at": "2024-09-03T20:47:24Z",
       "id": 851871884
-    },
-    "0thernet/BZGFormViewController": {
-      "star": 407,
-      "created_at": "2013-10-13T22:05:58Z",
-      "id": 13547513
     },
     "PShlyundin/ldap_shell": {
       "star": 407,
@@ -1227625,11 +1227399,6 @@
       "created_at": "2014-06-22T09:27:59Z",
       "id": 21090067
     },
-    "yarlson/ftl": {
-      "star": 400,
-      "created_at": "2024-09-01T11:56:02Z",
-      "id": 850651557
-    },
     "jeremylvln/Shulker": {
       "star": 400,
       "created_at": "2020-05-19T12:33:02Z",
@@ -1237095,11 +1236864,6 @@
       "created_at": "2026-03-21T17:13:11Z",
       "id": 1188142532
     },
-    "anbingxu666/WangDao-DataStructure": {
-      "star": 402,
-      "created_at": "2019-07-14T04:06:57Z",
-      "id": 196791998
-    },
     "arokor/barn": {
       "star": 402,
       "created_at": "2014-12-08T22:53:14Z",
@@ -1240397,11 +1240161,6 @@
       "created_at": "2011-07-11T00:04:25Z",
       "id": 2027844
     },
-    "0thernet/BZGFormField": {
-      "star": 412,
-      "created_at": "2013-09-15T02:31:46Z",
-      "id": 12839383
-    },
     "FGRibreau/node-language-detect": {
       "star": 412,
       "created_at": "2011-07-18T08:18:56Z",
@@ -1242502,11 +1242261,6 @@
       "star": 499,
       "created_at": "2020-01-06T17:05:10Z",
       "id": 232146963
-    },
-    "halogenandtoast/ArkhamHorror": {
-      "star": 400,
-      "created_at": "2020-03-19T14:22:31Z",
-      "id": 248522721
     },
     "plausible/docs": {
       "star": 400,
@@ -1262663,11 +1262417,6 @@
       "created_at": "2023-01-29T22:15:45Z",
       "id": 594874945
     },
-    "tgeorgiadis/quiver-launcher": {
-      "star": 418,
-      "created_at": "2026-06-18T10:53:02Z",
-      "id": 1273256363
-    },
     "netaart/neta-skills": {
       "star": 770,
       "created_at": "2026-02-26T03:31:23Z",
@@ -1272807,11 +1272556,6 @@
       "created_at": "2025-04-14T00:37:52Z",
       "id": 965818464
     },
-    "GGBond-GIS/Orillusion_TileEarth": {
-      "star": 400,
-      "created_at": "2023-06-03T09:43:46Z",
-      "id": 648947293
-    },
     "benjaminasterA/antigravity-awesome-skills": {
       "star": 400,
       "created_at": "2026-02-22T15:13:41Z",
@@ -1274279,11 +1274023,6 @@
       "desc": "项目定位与用途:\n该项目旨在将微信客户端转化为智能AI聊天伙伴与远程任务执行入口。它支持为微信好友及群聊绑定专属人格设定，并独立维护各聊天的对话上下文。通过对接DeepSeek Harness服务，用户能够直接在微信界面中交办已授权的外部任务，实现社交交互与AI辅助工作的无缝融合。\n\n解决的问题:\n传统微信应用缺乏内置的AI对话引擎与自动化任务处理能力，导致用户难以在熟悉的社交环境中获得持续的记忆陪伴或高效执行复杂指令。本项目有效解决了微信生态内AI交互缺失、多账号上下文混淆、无法直接调用联网搜索与外部工具，以及任务交办流程繁琐的核心痛点。\n\n使用场景:\n主要面向Windows 10与11操作系统的微信重度用户及希望集成AI能力的个人开发者。典型应用包括日常人格化聊天陪伴、群聊智能互动与图片内容理解、通过微信消息远程交办需联网检索或网页阅读的任务，以及利用插件系统实现记事本管理、表情包收发等个性化办公与娱乐场景。\n\n技术架构与特性:\n项目基于Windows平台构建，官方安装包已预置Node.js与Python运行环境，降低部署门槛。核心架构依赖连接DeepSeek Harness调用大语言模型，采用聊天模式与助手模式双轨并行设计，两者配置与上下文完全隔离。系统支持ZIP格式插件拖拽安装，原生集成图片理解、表情发送、文件收发与群友记忆功能，所有能力与权限均需用户手动配置授权。",
       "desc_updated_at": "2026-10-28"
     },
-    "adswill/OnAir": {
-      "star": 450,
-      "created_at": "2026-10-01T14:57:06Z",
-      "id": 1400196685
-    },
     "antirez/c64-hw-simulator": {
       "star": 401,
       "created_at": "2026-10-15T07:14:32Z",
@@ -1275053,11 +1274792,6 @@
       ],
       "gh_desc": "An event-driven framework designed to build and orchestrate multi-agent AI systems. It enables seamless integration of AI agents with real-world data sources and systems, facilitating complex, multi-step workflows.",
       "id": 914964527
-    },
-    "devswha/ovis": {
-      "star": 419,
-      "created_at": "2026-09-17T18:52:07Z",
-      "id": 1374928133
     },
     "testdino-hq/playwright-skill": {
       "star": 401,
@@ -1275958,11 +1275692,6 @@
       "star": 402,
       "created_at": "2023-04-13T07:42:54Z",
       "id": 627307647
-    },
-    "venera-app/venera-prime": {
-      "star": 412,
-      "created_at": "2026-06-23T06:50:49Z",
-      "id": 1277752650
     },
     "Claycui828/ASu-resume-skills": {
       "star": 402,
@@ -1281627,11 +1281356,6 @@
       "created_at": "2026-10-18T18:10:59Z",
       "id": 1424672984
     },
-    "spatie/laravel-typescript-transformer": {
-      "star": 400,
-      "created_at": "2020-06-29T11:19:36Z",
-      "id": 275791748
-    },
     "wainmann/agent-manager": {
       "star": 411,
       "created_at": "2026-07-15T16:27:33Z",
@@ -1285924,11 +1285648,6 @@
       "created_at": "2023-09-19T07:32:44Z",
       "id": 693519510
     },
-    "RockxyApp/Tracexy": {
-      "star": 444,
-      "created_at": "2026-07-28T03:01:15Z",
-      "id": 1314477587
-    },
     "bnb-chain/javascript-sdk": {
       "star": 400,
       "created_at": "2018-08-30T09:38:20Z",
@@ -1286533,11 +1286252,6 @@
       "desc_updated_at": "2026-11-18",
       "gh_desc": "✨ The agentic HTML editor — your local AI agent writes the HTML, you ship it. 🚀 75 Skills × 9 Surfaces (magazine · deck · poster · XHS / tweet · prototype · data report · Hyperframes) 🛡️ Sandboxed preview · 📤 1-click to WeChat / X / Zhihu / HTML / PNG 🔑 Zero API key — Claude Code / Cursor / Codex / Gemini / Copilot / OpenCode / Qwen / Aider.",
       "id": 1235403234
-    },
-    "FatihMakes/Mark-LVII": {
-      "star": 625,
-      "created_at": "2026-03-02T01:29:06Z",
-      "id": 1170311800
     },
     "Charonyuu/whatsmyagentdoing": {
       "star": 400,
@@ -1290513,11 +1290227,6 @@
       "created_at": "2026-07-11T13:51:22Z",
       "id": 1297483647
     },
-    "BlizzHacker/romarr": {
-      "star": 405,
-      "created_at": "2026-07-28T10:45:19Z",
-      "id": 1314859463
-    },
     "Mats2208/MCP-Packet-Tracer": {
       "star": 405,
       "created_at": "2026-03-08T00:28:57Z",
@@ -1293162,11 +1292871,6 @@
       "created_at": "2026-09-02T19:38:28Z",
       "id": 1355162478
     },
-    "Vitlikxbox/FurrOS": {
-      "star": 480,
-      "created_at": "2026-10-21T14:20:20Z",
-      "id": 1428489297
-    },
     "Ciao1019/ArcMD": {
       "star": 541,
       "created_at": "2026-11-09T10:09:07Z",
@@ -1294735,11 +1294439,6 @@
       "created_at": "2026-10-10T07:48:17Z",
       "id": 1412918852
     },
-    "SantoshKurmi/antigem": {
-      "star": 417,
-      "created_at": "2026-08-25T11:38:00Z",
-      "id": 1346055742
-    },
     "perfectgf/lora-dataset-studio": {
       "star": 405,
       "created_at": "2026-07-05T13:43:17Z",
@@ -1296064,20 +1295763,6 @@
       "created_at": "2026-10-09T20:22:28Z",
       "id": 1412411976
     },
-    "polyuiislab-admin/infiAgent": {
-      "star": 1165,
-      "created_at": "2025-12-24T09:22:22Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "framework",
-        "sdk",
-        "sdk-python"
-      ],
-      "gh_desc": "Build your own Cowork, AI Scientist and other SoTA Agents just by editing config files. Support anthropic skills. An infinite-horizon agent framework designed for long-running, complex tasks.",
-      "id": 1122204033
-    },
     "Paphus/BotLibre": {
       "star": 634,
       "created_at": "2015-09-28T01:48:22Z",
@@ -1296227,11 +1295912,6 @@
       "star": 1034,
       "created_at": "2023-12-09T13:47:54Z",
       "id": 729520568
-    },
-    "vulnix0x4/a-better-antivirus": {
-      "star": 404,
-      "created_at": "2026-11-17T03:19:34Z",
-      "id": 1460857444
     },
     "sherwinvishesh/clara": {
       "star": 572,
@@ -1298084,11 +1297764,6 @@
       "gh_desc": "Cross platform configuration and management application for the Betaflight firmware",
       "id": 60735171
     },
-    "asgdtgtrgar/fgra": {
-      "star": 4670,
-      "created_at": "2026-04-06T20:02:21Z",
-      "id": 1203185600
-    },
     "vinixorg/vinix": {
       "star": 2159,
       "created_at": "2019-11-15T10:56:22Z",
@@ -1298513,6 +1298188,651 @@
       "star": 418,
       "created_at": "2026-09-20T06:15:12Z",
       "id": 1377999130
+    },
+    "antigem/antigem": {
+      "star": 417,
+      "created_at": "2026-08-25T11:38:00Z",
+      "id": 1346055742
+    },
+    "awarexone/AXguard": {
+      "star": 978,
+      "created_at": "2026-09-14T17:05:31Z",
+      "id": 1370275466
+    },
+    "itsthecsguy/ratchet": {
+      "star": 451,
+      "created_at": "2026-11-28T03:22:29Z",
+      "id": 1475142672
+    },
+    "timoncool/speech-studio": {
+      "star": 401,
+      "created_at": "2026-10-15T03:29:07Z",
+      "id": 1420120932
+    },
+    "cporter202/stock-market-signal-automation": {
+      "star": 403,
+      "created_at": "2026-06-13T04:24:25Z",
+      "id": 1268025800
+    },
+    "jasontitus/loopedqwen": {
+      "star": 442,
+      "created_at": "2026-11-24T19:55:25Z",
+      "id": 1470735242
+    },
+    "mixa3607/ML-gfx906": {
+      "star": 402,
+      "created_at": "2025-07-13T20:21:34Z",
+      "id": 1019136973
+    },
+    "ovis-sh/ovis": {
+      "star": 419,
+      "created_at": "2026-09-17T18:52:07Z",
+      "id": 1374928133
+    },
+    "IgorAherne/Spellcast3d": {
+      "star": 416,
+      "created_at": "2026-11-25T00:49:15Z",
+      "id": 1471039351
+    },
+    "viante-ai/free-face-recognition": {
+      "star": 456,
+      "created_at": "2026-12-04T16:13:10Z",
+      "id": 1483727280
+    },
+    "echoVic/risso": {
+      "star": 478,
+      "created_at": "2026-06-05T07:19:56Z",
+      "id": 1260125959
+    },
+    "Derrors/iphone-control": {
+      "star": 401,
+      "created_at": "2026-11-01T15:37:29Z",
+      "id": 1441965478
+    },
+    "ailushfoeaorn/fgra": {
+      "star": 4670,
+      "created_at": "2026-04-06T20:02:21Z",
+      "id": 1203185600
+    },
+    "mttydev/miao": {
+      "star": 406,
+      "created_at": "2026-09-26T02:49:30Z",
+      "id": 1388414031
+    },
+    "Donglai-Wang/scholar-board": {
+      "star": 417,
+      "created_at": "2026-11-30T11:44:24Z",
+      "id": 1477778752
+    },
+    "pen9un/douyin-chatgpt-bot": {
+      "star": 400,
+      "created_at": "2024-06-20T09:54:04Z",
+      "id": 817720997
+    },
+    "l0K1ngg/how-to-train-your-gpt-zh": {
+      "star": 445,
+      "created_at": "2026-12-01T09:45:30Z",
+      "id": 1479105237
+    },
+    "HappyFox001/CleanJepa": {
+      "star": 429,
+      "created_at": "2026-11-30T16:35:05Z",
+      "id": 1478131482
+    },
+    "flymysql/dsh-remote": {
+      "star": 400,
+      "created_at": "2026-08-14T04:26:57Z",
+      "id": 1333787962
+    },
+    "arwidcool/BetterSPICE": {
+      "star": 459,
+      "created_at": "2026-11-07T13:44:00Z",
+      "id": 1449394872
+    },
+    "sandstorm-org/sandstorm": {
+      "star": 7060,
+      "created_at": "2014-01-08T07:10:33Z",
+      "desc": "",
+      "language": "JavaScript",
+      "topics": [
+        "capnproto",
+        "decentralized",
+        "hacktoberfest",
+        "sandstorm",
+        "seccomp",
+        "self-hosted",
+        "self-hosting"
+      ],
+      "gh_desc": "Sandstorm is a self-hostable web productivity suite. It's implemented as a security-hardened web app package manager. | Actively sponsored by our friends at TestMu AI",
+      "id": 15728293
+    },
+    "aliasmode/aliasmode": {
+      "star": 415,
+      "created_at": "2026-08-09T18:42:13Z",
+      "id": 1329096050
+    },
+    "thiagodmont/greeg": {
+      "star": 419,
+      "created_at": "2026-09-02T00:06:26Z",
+      "id": 1354138401
+    },
+    "chenguoniuba-jpg/smart-parking-management": {
+      "star": 412,
+      "created_at": "2026-08-27T01:35:39Z",
+      "id": 1347951876
+    },
+    "hzy1522/tickflow-stock-panel": {
+      "star": 401,
+      "created_at": "2026-08-23T04:37:33Z",
+      "id": 1343373341
+    },
+    "simple-agent-lab/RSIHub": {
+      "star": 400,
+      "created_at": "2026-07-03T09:54:48Z",
+      "id": 1288131984
+    },
+    "ever-co/traduora": {
+      "star": 2122,
+      "created_at": "2019-03-05T07:46:09Z",
+      "desc": "",
+      "language": "JavaScript",
+      "topics": [
+        "angular",
+        "api",
+        "i18n",
+        "internationalization",
+        "localization",
+        "nodejs",
+        "opensource",
+        "self-hosted",
+        "teams",
+        "translation",
+        "translation-management",
+        "typescript",
+        "webapp"
+      ],
+      "gh_desc": "Ever® Traduora™ - Open Translation Management Platform - https://traduora.co",
+      "id": 173899470
+    },
+    "Nyxera0x/blueprint": {
+      "star": 415,
+      "created_at": "2026-11-24T12:23:48Z",
+      "id": 1470129025
+    },
+    "ever-co/gauzy": {
+      "star": 3796,
+      "created_at": "2019-06-02T09:47:13Z",
+      "desc": "项目定位与用途: Ever Gauzy 是一个面向协作型、按需和共享经济场景的开源商业管理平台，官方定位覆盖 ERP、CRM、HRM、ATS 和项目管理等能力。README 还强调它支持员工时间、活动与生产力跟踪，并将平台定位为更大的 Ever Platform 体系中的一部分，核心是把企业经营所需的多类管理功能集中到同一平台。\n\n解决的问题: 这个项目主要解决企业管理工具分散、部门之间数据割裂的问题。它把人力、客户、项目、财务和销售等环节放在统一平台内，便于同时处理工时、绩效、账务、发票、费用和库存等事务。对于需要持续协同、灵活用工和远程管理的团队，它有助于减少重复录入和跨系统切换成本。\n\n使用场景: 典型场景包括企业日常经营管理、团队协作、项目与任务跟踪、员工工时记录、招聘与入职管理、客户与线索管理、排班与预约安排，以及开票、成本和收入管理等。目标用户可包括管理者、HR、财务人员、项目负责人、销售团队，以及需要记录工时和绩效的员工或承包商。\n\n技术架构与特性: 从已提供信息看，README 明确提到平台提供 Headless APIs，这说明其对外能力以 API 为核心，便于其他前端或系统接入；项目还标注支持 Gitpod Ready-to-Code，并采用 AGPL v3 许可。已知特性包括 Dashboard、时间跟踪、员工管理、ATS、联系人管理、项目管理、KPI，以及财务、库存和供应链等模块。",
+      "language": "TypeScript",
+      "topics": [
+        "accounting",
+        "billing",
+        "bookkeeping",
+        "crm",
+        "crm-platform",
+        "erp",
+        "expenses",
+        "hr",
+        "human-resources",
+        "invoices",
+        "invoicing",
+        "issue-tracker",
+        "payroll",
+        "productivity",
+        "project-management",
+        "salary",
+        "team-management",
+        "time-tracker",
+        "time-tracking",
+        "timetracking"
+      ],
+      "gh_desc": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co",
+      "id": 189829392,
+      "desc_updated_at": "2026-09-16"
+    },
+    "gongnyang/awesome-ai-motion": {
+      "star": 401,
+      "created_at": "2026-09-30T09:40:42Z",
+      "id": 1397519074
+    },
+    "RaunoT/rewindarr": {
+      "star": 402,
+      "created_at": "2022-12-07T07:15:14Z",
+      "id": 575291015
+    },
+    "recsearch/FuxiCTR": {
+      "star": 1458,
+      "created_at": "2021-09-30T15:48:44Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [
+        "ctr",
+        "ctr-prediction",
+        "cvr",
+        "pytorch",
+        "recommender-systems"
+      ],
+      "gh_desc": "A configurable, tunable, and reproducible library for CTR prediction https://fuxictr.github.io",
+      "id": 412126778
+    },
+    "gamingwithhomie/larp": {
+      "star": 3205,
+      "created_at": "2026-12-05T11:09:19Z",
+      "id": 1484590534
+    },
+    "ibelick/skills": {
+      "star": 559,
+      "created_at": "2026-11-30T08:15:42Z",
+      "id": 1477558518
+    },
+    "FatihMakes/Mark-LVIII": {
+      "star": 625,
+      "created_at": "2026-03-02T01:29:06Z",
+      "id": 1170311800
+    },
+    "xikhar/pixelcore": {
+      "star": 473,
+      "created_at": "2026-12-04T00:52:37Z",
+      "id": 1482853152
+    },
+    "mark-when/antemeridiem": {
+      "star": 4857,
+      "created_at": "2021-05-20T22:19:15Z",
+      "desc": "",
+      "language": "HTML",
+      "topics": [
+        "calendar",
+        "editor",
+        "events",
+        "gantt",
+        "gantt-chart",
+        "gantt-diagram",
+        "maps",
+        "markdown",
+        "markwhen",
+        "project",
+        "project-management",
+        "timeline",
+        "visualization",
+        "vscode",
+        "vscode-extension"
+      ],
+      "gh_desc": "Make a cascading timeline from markdown-like text. Supports simple American/European date styles, ISO8601, images, links, locations, and more.",
+      "id": 369351526
+    },
+    "velox-foundation/velox": {
+      "star": 4180,
+      "created_at": "2021-07-23T23:00:23Z",
+      "desc": "",
+      "language": "C++",
+      "topics": [
+        "data-management",
+        "query-processing"
+      ],
+      "gh_desc": "A composable and fully extensible C++ execution engine library for data management systems.",
+      "id": 388946490
+    },
+    "QuiverLauncher/quiver-launcher": {
+      "star": 418,
+      "created_at": "2026-06-18T10:53:02Z",
+      "id": 1273256363
+    },
+    "ever-co/demand": {
+      "star": 1843,
+      "created_at": "2018-08-25T16:53:47Z",
+      "desc": "",
+      "language": "TypeScript",
+      "topics": [
+        "commerce",
+        "commerce-platform",
+        "driver-app",
+        "e-commerce",
+        "ecommerce",
+        "ecommerce-platform",
+        "fleet",
+        "inventory",
+        "logistics",
+        "marketplace",
+        "multivendor",
+        "on-demand",
+        "ondemand",
+        "order",
+        "routes",
+        "shop",
+        "shopping-website",
+        "storefront",
+        "transportation",
+        "warehouse"
+      ],
+      "gh_desc": "Ever® Demand™ - Open Commerce Platform - https://everdemand.co",
+      "id": 146113277
+    },
+    "EVWD1337/NinebotDebug": {
+      "star": 477,
+      "created_at": "2026-11-26T12:41:54Z",
+      "id": 1473146592
+    },
+    "MiniMax-AI/MiniMax-M4": {
+      "star": 1053,
+      "created_at": "2026-12-03T07:05:26Z",
+      "id": 1481773725
+    },
+    "BrogueCE/BrogueCE": {
+      "star": 1418,
+      "created_at": "2019-09-02T16:27:37Z",
+      "desc": "",
+      "language": "C",
+      "topics": [
+        "brogue",
+        "dungeon",
+        "game",
+        "roguelike"
+      ],
+      "gh_desc": "Brogue: Community Edition - a community-lead fork of the much-loved minimalist roguelike game",
+      "id": 205895782
+    },
+    "adswill/OnAir-SDR": {
+      "star": 450,
+      "created_at": "2026-10-01T14:57:06Z",
+      "id": 1400196685
+    },
+    "robot-agent-exploration/rax": {
+      "star": 404,
+      "created_at": "2026-10-13T23:24:12Z",
+      "id": 1418127095
+    },
+    "MiaM1ku/uu-enhance": {
+      "star": 422,
+      "created_at": "2026-08-09T08:57:23Z",
+      "id": 1328612972
+    },
+    "lusfern/awesome-education": {
+      "star": 2014,
+      "created_at": "2018-04-18T05:59:28Z",
+      "desc": "",
+      "language": "",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "discount",
+        "software"
+      ],
+      "gh_desc": "学生福利-收集支持教育优惠的软件与服务",
+      "id": 130011351
+    },
+    "superdurable/dex": {
+      "star": 1096,
+      "created_at": "2023-09-07T16:37:07Z",
+      "id": 688579575
+    },
+    "zyfzsi/NinebotDash": {
+      "star": 479,
+      "created_at": "2026-11-24T13:45:45Z",
+      "id": 1470227687
+    },
+    "DimitriFourny/vibeOS": {
+      "star": 638,
+      "created_at": "2026-12-04T07:40:42Z",
+      "id": 1483184272
+    },
+    "nevertoday/world-traditional-colors": {
+      "star": 1138,
+      "created_at": "2026-06-03T03:26:16Z",
+      "id": 1257823581
+    },
+    "tanujnotes/Supernova": {
+      "star": 401,
+      "created_at": "2026-10-14T11:52:18Z",
+      "id": 1418828130
+    },
+    "ingriddaleusag-dotcom/Koreplay-site": {
+      "star": 404,
+      "created_at": "2026-11-05T01:42:23Z",
+      "id": 1446403940
+    },
+    "Duskriver/dsh-opencode-go": {
+      "star": 402,
+      "created_at": "2026-09-15T14:48:57Z",
+      "id": 1371644959
+    },
+    "hyprlab/hylki": {
+      "star": 402,
+      "created_at": "2026-07-03T15:36:00Z",
+      "id": 1288428710
+    },
+    "slaterain/nv-rs": {
+      "star": 402,
+      "created_at": "2026-10-03T21:43:03Z",
+      "id": 1403658913
+    },
+    "muety/anchr": {
+      "star": 405,
+      "created_at": "2016-11-16T16:21:21Z",
+      "id": 73938172
+    },
+    "keklick1337/silent-hill-pc": {
+      "star": 800,
+      "created_at": "2026-11-23T21:49:29Z",
+      "id": 1469346235
+    },
+    "PySolFC/PySolFC": {
+      "star": 557,
+      "created_at": "2012-03-10T09:51:40Z",
+      "id": 3678664
+    },
+    "239LAN/AMLauncher": {
+      "star": 401,
+      "created_at": "2026-10-30T12:32:03Z",
+      "id": 1439703472
+    },
+    "YHorizon-Robot/YHorizon-JM": {
+      "star": 401,
+      "created_at": "2026-09-20T10:15:22Z",
+      "id": 1378204486
+    },
+    "kalasyan/recompa": {
+      "star": 407,
+      "created_at": "2026-10-27T11:31:43Z",
+      "id": 1435639834
+    },
+    "7788dev/PandaTv": {
+      "star": 515,
+      "created_at": "2026-11-19T20:22:57Z",
+      "id": 1464625623
+    },
+    "hraness/BZGFormViewController": {
+      "star": 407,
+      "created_at": "2013-10-13T22:05:58Z",
+      "id": 13547513
+    },
+    "scarletnx/ScarletNX": {
+      "star": 404,
+      "created_at": "2026-10-11T00:50:46Z",
+      "id": 1413801970
+    },
+    "huozhi/vaso": {
+      "star": 413,
+      "created_at": "2025-06-28T10:36:26Z",
+      "id": 1010096758
+    },
+    "HRuiCcc/RuiC-2D": {
+      "star": 401,
+      "created_at": "2026-11-06T07:14:58Z",
+      "id": 1447950032
+    },
+    "sharbelxyz/nova-youtube-agent": {
+      "star": 400,
+      "created_at": "2026-03-18T10:02:39Z",
+      "id": 1185170027
+    },
+    "AdrianLuo-X/ConcordRTS": {
+      "star": 400,
+      "created_at": "2026-10-09T18:05:14Z",
+      "id": 1412262982
+    },
+    "mattlianje/layoutz": {
+      "star": 400,
+      "created_at": "2025-07-05T21:46:18Z",
+      "id": 1014511610
+    },
+    "saoudi-h/solar-icons": {
+      "star": 402,
+      "created_at": "2024-11-07T18:10:51Z",
+      "id": 884974319
+    },
+    "hraness/BZGFormField": {
+      "star": 412,
+      "created_at": "2013-09-15T02:31:46Z",
+      "id": 12839383
+    },
+    "KettuAI/Kettu": {
+      "star": 421,
+      "created_at": "2026-10-20T17:30:35Z",
+      "id": 1427352205
+    },
+    "google-deepmind/formal-papers": {
+      "star": 456,
+      "created_at": "2026-12-04T17:14:54Z",
+      "id": 1483794163
+    },
+    "ever-co/teams": {
+      "star": 522,
+      "created_at": "2022-10-11T15:31:48Z",
+      "id": 549694131
+    },
+    "alexmoondev/FurrOS": {
+      "star": 480,
+      "created_at": "2026-10-21T14:20:20Z",
+      "id": 1428489297
+    },
+    "onekb/OpenUU": {
+      "star": 704,
+      "created_at": "2026-11-20T07:01:28Z",
+      "id": 1465096154
+    },
+    "saccharomycetes/mllms_know": {
+      "star": 400,
+      "created_at": "2025-01-26T08:28:32Z",
+      "id": 922447734
+    },
+    "Wemino/MarkerPatch": {
+      "star": 400,
+      "created_at": "2025-09-20T07:42:56Z",
+      "id": 1060593188
+    },
+    "TongmingWu/Manga": {
+      "star": 400,
+      "created_at": "2016-10-06T11:25:47Z",
+      "id": 70147510
+    },
+    "tritant/ComfyUI_MiniMax_H3_Extender": {
+      "star": 400,
+      "created_at": "2026-08-15T05:20:17Z",
+      "id": 1334813398
+    },
+    "EtheaDev/SVGIconImageList": {
+      "star": 400,
+      "created_at": "2020-05-23T15:39:45Z",
+      "id": 266366758
+    },
+    "Sonicx161/AIOManager": {
+      "star": 400,
+      "created_at": "2026-02-01T02:24:03Z",
+      "id": 1146991801
+    },
+    "hraness/MusicKit": {
+      "star": 622,
+      "created_at": "2015-01-02T02:13:26Z",
+      "id": 28701020
+    },
+    "whycfawa/folia-android": {
+      "star": 403,
+      "created_at": "2026-10-06T11:21:28Z",
+      "id": 1407167791
+    },
+    "vercel-labs/tui": {
+      "star": 400,
+      "created_at": "2026-12-05T01:34:25Z",
+      "id": 1484189647
+    },
+    "sunny2109/SAFMN": {
+      "star": 400,
+      "created_at": "2022-11-19T05:51:22Z",
+      "id": 567999227
+    },
+    "Gabriel2392/ErosFlashTool": {
+      "star": 400,
+      "created_at": "2024-09-25T20:58:59Z",
+      "id": 863173973
+    },
+    "gennaro-tedesco/gh-f": {
+      "star": 400,
+      "created_at": "2022-01-20T00:40:09Z",
+      "id": 449902797
+    },
+    "pojntfx/multiplex": {
+      "star": 400,
+      "created_at": "2022-06-18T17:08:13Z",
+      "id": 504903743
+    },
+    "lusfern/re-editor": {
+      "star": 423,
+      "created_at": "2019-03-12T10:58:36Z",
+      "id": 175192357
+    },
+    "GTA-Vl-Port-PC/.github": {
+      "star": 713,
+      "created_at": "2026-12-04T14:53:13Z",
+      "id": 1483635613
+    },
+    "andrewnakas/gtav-recomp": {
+      "star": 403,
+      "created_at": "2026-11-02T06:05:20Z",
+      "id": 1442573907
+    },
+    "foundryvtt/foundryvtt": {
+      "star": 400,
+      "created_at": "2022-06-08T18:59:42Z",
+      "id": 501376342
+    },
+    "isHarryh/Ark-Models": {
+      "star": 400,
+      "created_at": "2022-09-18T06:00:29Z",
+      "id": 538016236
+    },
+    "cogeotiff/rio-cogeo": {
+      "star": 400,
+      "created_at": "2018-03-09T16:18:29Z",
+      "id": 124564425
+    },
+    "Saganaki22/AgebypassX": {
+      "star": 400,
+      "created_at": "2025-08-25T14:32:12Z",
+      "id": 1044338785
+    },
+    "markhedleyjones/dmenu-extended": {
+      "star": 400,
+      "created_at": "2013-11-28T18:37:01Z",
+      "id": 14784108
+    },
+    "huladabang/luci-theme-maofan": {
+      "star": 469,
+      "created_at": "2026-12-02T13:34:33Z",
+      "id": 1480781204
+    },
+    "polyuiislab-org/infiAgent": {
+      "star": 1165,
+      "created_at": "2025-12-24T09:22:22Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "framework",
+        "sdk",
+        "sdk-python"
+      ],
+      "gh_desc": "Build your own Cowork, AI Scientist and other SoTA Agents just by editing config files. Support anthropic skills. An infinite-horizon agent framework designed for long-running, complex tasks.",
+      "id": 1122204033
     }
   }
 }
