@@ -322962,21 +322962,6 @@
       "gh_desc": "飞书官方出品的 OpenClaw 飞书/Lark Channel 插件",
       "id": 1176613354
     },
-    "feige996/unibest": {
-      "star": 2163,
-      "created_at": "2024-08-03T07:49:53Z",
-      "desc": "",
-      "language": "TypeScript",
-      "topics": [
-        "template",
-        "uni-app",
-        "uniapp",
-        "vite",
-        "vue3"
-      ],
-      "gh_desc": "【这是新仓库，codercup那个进不去不维护了。】unibest - 最好用的 uniapp 开发框架。unibest 是由 uniapp + Vue3 + Ts + Vite5 + UnoCss + WotUI 驱动的跨端快速启动模板，使用 VS Code 开发，具有代码提示、自动格式化、统一配置、代码片段等功能，同时内置了大量平时开发常用的基本组件，开箱即用，让你编写 uniapp 拥有 best 体验。",
-      "id": 837515497
-    },
     "stnolting/neorv32": {
       "star": 2189,
       "created_at": "2020-06-23T15:29:41Z",
@@ -400093,15 +400078,6 @@
       "gh_desc": "VNC, RDP, SPICE, and oVirt/RHEV/Proxmox Clients for Android and Blackberry 10",
       "id": 3554148
     },
-    "CocoaPods/Xcodeproj": {
-      "star": 2437,
-      "created_at": "2011-11-07T10:59:27Z",
-      "desc": "",
-      "language": "Ruby",
-      "topics": [],
-      "gh_desc": "Create and modify Xcode projects from Ruby.",
-      "id": 2725544
-    },
     "nRF24/RF24": {
       "star": 2459,
       "created_at": "2014-03-18T06:53:26Z",
@@ -453593,36 +453569,6 @@
       ],
       "gh_desc": "🚁 轻量级无人机飞控-[Drone]-[STM32]-[PID]-[BLDC]",
       "id": 65394199
-    },
-    "hello-efficiency-inc/raven-reader": {
-      "star": 2810,
-      "created_at": "2016-01-02T19:55:08Z",
-      "desc": "",
-      "language": "Vue",
-      "topics": [
-        "desktop-app",
-        "desktop-application",
-        "electron",
-        "electron-app",
-        "electron-application",
-        "feed-reader",
-        "hacktoberfest",
-        "javascript",
-        "linux",
-        "macos",
-        "newsfeed",
-        "newsreader",
-        "offline-app",
-        "offline-reader",
-        "reader",
-        "rss-feed",
-        "rss-reader",
-        "vue",
-        "vuejs",
-        "windows"
-      ],
-      "gh_desc": "📖 All your articles in one place. Beautiful.",
-      "id": 48921934
     },
     "diegocard/awesome-html5": {
       "star": 2788,
@@ -727381,15 +727327,6 @@
       "gh_desc": "这是一个简单的签名校验通杀模块",
       "id": 656258348
     },
-    "nilbuild/slim": {
-      "star": 1380,
-      "created_at": "2026-02-26T13:01:02Z",
-      "desc": "",
-      "language": "Go",
-      "topics": [],
-      "gh_desc": "Give your localhost a local or public URL",
-      "id": 1167579547
-    },
     "xlrpa/FlowBot": {
       "star": 1316,
       "created_at": "2024-06-20T04:09:12Z",
@@ -773677,11 +773614,6 @@
       "created_at": "2023-11-04T20:15:46Z",
       "id": 714409040
     },
-    "pocketpaw/pocketpaw": {
-      "star": 876,
-      "created_at": "2026-02-02T19:48:57Z",
-      "id": 1148290190
-    },
     "AIScientists-Dev/WorldSeed": {
       "star": 873,
       "created_at": "2026-04-15T03:47:21Z",
@@ -779724,11 +779656,6 @@
       "star": 923,
       "created_at": "2024-12-05T17:41:00Z",
       "id": 899141748
-    },
-    "DravenALG/awesome-vla-wam": {
-      "star": 880,
-      "created_at": "2026-02-06T12:16:20Z",
-      "id": 1151396604
     },
     "EvolvingLMMs-Lab/NEO": {
       "star": 878,
@@ -794889,11 +794816,6 @@
       "star": 582,
       "created_at": "2019-06-28T15:21:22Z",
       "id": 194294975
-    },
-    "youssefHosni/Efficient-Python-for-Data-Scientists-Book": {
-      "star": 581,
-      "created_at": "2022-10-04T23:25:17Z",
-      "id": 545753784
     },
     "jrmeier/fast-trade": {
       "star": 576,
@@ -846305,11 +846227,6 @@
       "star": 676,
       "created_at": "2024-06-10T06:53:14Z",
       "id": 812921453
-    },
-    "jksalcedo/librefind": {
-      "star": 670,
-      "created_at": "2026-01-07T12:13:40Z",
-      "id": 1129667755
     },
     "pybind/cuda_example": {
       "star": 671,
@@ -904359,11 +904276,6 @@
       "created_at": "2019-08-22T17:57:17Z",
       "id": 203846576
     },
-    "eazybytes/springsecurity6": {
-      "star": 626,
-      "created_at": "2022-08-16T07:15:18Z",
-      "id": 525270566
-    },
     "burhan-syed/troddit": {
       "star": 625,
       "created_at": "2021-07-25T00:56:20Z",
@@ -951377,11 +951289,6 @@
       "created_at": "2013-11-30T08:56:43Z",
       "id": 14818048
     },
-    "CyrusNuevoDia/CSV.js": {
-      "star": 1532,
-      "created_at": "2014-05-24T22:12:18Z",
-      "id": 20140796
-    },
     "TheHackerDev/race-the-web": {
       "star": 634,
       "created_at": "2016-07-13T17:41:29Z",
@@ -992786,11 +992693,6 @@
       "star": 505,
       "created_at": "2023-03-20T19:27:41Z",
       "id": 616637643
-    },
-    "ingonyama-zk/icicle": {
-      "star": 505,
-      "created_at": "2023-03-08T11:40:36Z",
-      "id": 611226044
     },
     "icoz69/StyleAvatar3D": {
       "star": 505,
@@ -1047542,11 +1047444,6 @@
       "created_at": "2013-01-11T09:58:09Z",
       "id": 7557691
     },
-    "jafari-dev/oop-expert-with-typescript": {
-      "star": 631,
-      "created_at": "2022-01-29T07:05:28Z",
-      "id": 453323655
-    },
     "nebulab/simple_command": {
       "star": 631,
       "created_at": "2014-12-23T11:28:33Z",
@@ -1068936,11 +1068833,6 @@
       "star": 540,
       "created_at": "2015-10-23T20:00:08Z",
       "id": 44835527
-    },
-    "iamNVN/SDMN_CheckerBot": {
-      "star": 540,
-      "created_at": "2021-09-03T14:11:29Z",
-      "id": 402792169
     },
     "sapplica/sentrifugo": {
       "star": 540,
@@ -1123525,11 +1123417,6 @@
       "created_at": "2021-08-22T16:42:23Z",
       "id": 398849559
     },
-    "m1guelpf/dapp-starter": {
-      "star": 404,
-      "created_at": "2022-05-23T02:19:32Z",
-      "id": 495231206
-    },
     "brownie-mix/aave-flashloan-mix": {
       "star": 401,
       "created_at": "2020-05-06T10:06:56Z",
@@ -1126644,11 +1126531,6 @@
       "star": 405,
       "created_at": "2020-02-12T20:02:49Z",
       "id": 240103545
-    },
-    "yicaoyimuys/EgretGameEngine": {
-      "star": 404,
-      "created_at": "2014-11-24T02:01:39Z",
-      "id": 27056451
     },
     "osh/KerasGAN": {
       "star": 497,
@@ -1129944,11 +1129826,6 @@
       "star": 401,
       "created_at": "2012-12-02T15:09:34Z",
       "id": 6968490
-    },
-    "moshe/elasticsearch_loader": {
-      "star": 401,
-      "created_at": "2016-09-17T19:02:44Z",
-      "id": 68472454
     },
     "victorporof/Tilt": {
       "star": 499,
@@ -1191899,11 +1191776,6 @@
       "created_at": "2019-04-08T22:30:17Z",
       "id": 180242636
     },
-    "ZMGID/kivio": {
-      "star": 461,
-      "created_at": "2025-12-17T03:04:18Z",
-      "id": 1117934283
-    },
     "CymChad/BRVAHST": {
       "star": 461,
       "created_at": "2016-08-05T13:10:47Z",
@@ -1216654,11 +1216526,6 @@
       "created_at": "2011-02-22T04:06:19Z",
       "id": 1396153
     },
-    "dabeng/OrgChart.js": {
-      "star": 427,
-      "created_at": "2016-10-28T23:34:55Z",
-      "id": 72250781
-    },
     "toly1994328/DS4Android": {
       "star": 427,
       "created_at": "2018-11-21T07:41:24Z",
@@ -1241154,35 +1241021,6 @@
       "created_at": "2025-07-19T19:10:32Z",
       "id": 1022761727
     },
-    "dingyi214/slash-admin": {
-      "star": 3004,
-      "created_at": "2023-08-31T08:38:22Z",
-      "desc": "",
-      "language": "TypeScript",
-      "topics": [
-        "admin",
-        "admin-dashboard",
-        "admin-template",
-        "ant-design",
-        "antd",
-        "framer-motion",
-        "react",
-        "react-admin",
-        "react-admin-dashboard",
-        "react-admin-kit",
-        "react-admin-template",
-        "react-markdown",
-        "react-router-v6",
-        "shadcn-ui",
-        "styled-components",
-        "tailwindcss",
-        "ts",
-        "vite",
-        "zustand"
-      ],
-      "gh_desc": "A Modern React Admin Template. It is based on React 19, Vite and TypeScript. It's fast ! ",
-      "id": 685443274
-    },
     "brooklyn-data/dbt_artifacts": {
       "star": 400,
       "created_at": "2021-02-03T15:57:10Z",
@@ -1242544,34 +1242382,6 @@
       "star": 403,
       "created_at": "2026-04-10T01:08:53Z",
       "id": 1206492423
-    },
-    "debpalash/VoiceStudio": {
-      "star": 9209,
-      "created_at": "2026-04-09T21:40:26Z",
-      "desc": "项目定位与用途:\nVoiceStudio是一款开源的本地化语音处理桌面应用程序，定位为ElevenLabs的替代方案。它专注于语音克隆、语音设计、视频配音、语音听写与文本转录，支持646种语言。该软件旨在为用户提供完全本地运行的语音工作流，无需注册账号或配置外部API密钥，所有处理均在用户设备端完成，确保数据隐私与自主可控，满足个人与专业创作者的多样化语音生成需求。\n\n解决的问题:\n传统语音生成与配音服务高度依赖云端API，存在数据隐私泄露风险、网络延迟高、订阅费用昂贵以及模型定制受限等痛点。VoiceStudio通过全本地化部署彻底打破这些限制，解决用户对外部服务依赖过强的问题。它提供开箱即用的语音克隆与多语言转录能力，使开发者与内容创作者能够在离线或内网环境中安全、高效地完成语音合成与视频配音任务，降低使用门槛与长期成本。\n\n使用场景:\n该项目适用于需要高频语音处理的内容创作者、独立开发者及隐私敏感型团队。典型场景包括：为短视频或影视项目进行多语言同步配音与字幕转录；利用浮动组件进行语音听写与实时记录；批量生成有声书或播客内容；以及通过本地API与MCP协议接入AI智能体工作流。此外，支持自定义语音设计与定时配音功能，也广泛适用于教育课件制作、无障碍内容生成及自动化语音播报等需求。\n\n技术架构与特性:\n项目采用桌面端架构，默认集成k2-fsa/OmniVoice引擎，并内置模型管理器支持加载数十种其他语音引擎。核心特性涵盖语音克隆、带时间轴的精准视频配音、浮动听写组件及可复用的工作流配方。系统提供本地API与MCP接口，便于与外部Agent无缝对接。软件遵循AGPL-3.0开源协议，强调无账号依赖与数据本地化，近期持续优化音频分段、UTF-8编码兼容性及有声书生成稳定性。",
-      "language": "Python",
-      "topics": [
-        "asr",
-        "dubbing",
-        "dubbing-ai",
-        "elevenlabs",
-        "local-ai",
-        "omnivoice",
-        "omnivoice-studio",
-        "self-hosted",
-        "speech-recognition",
-        "speech-to-text",
-        "text-to-speech",
-        "transcription",
-        "tts",
-        "video-editing",
-        "voice-ai",
-        "voice-cloning",
-        "voice-generation"
-      ],
-      "desc_updated_at": "2026-10-28",
-      "gh_desc": "The open-source ElevenLabs alternative for local voice cloning, design, create, dubbing and dictation Desktop App",
-      "id": 1206390571
     },
     "Agent-Field/pr-af": {
       "star": 400,
@@ -1246179,27 +1245989,6 @@
       "created_at": "2026-08-13T18:57:47Z",
       "id": 1333446374
     },
-    "anymorph-ai/Claudable": {
-      "star": 4042,
-      "created_at": "2025-08-20T05:15:16Z",
-      "desc": "",
-      "language": "TypeScript",
-      "topics": [
-        "agent",
-        "claude",
-        "claude-code",
-        "codex",
-        "codingagent",
-        "free",
-        "gemini",
-        "local",
-        "lovable",
-        "qwen",
-        "web-builder"
-      ],
-      "gh_desc": "Claudable is an open-source web builder that leverages local CLI agents, such as Claude Code, Codex, Gemini CLI, Qwen Code, and Cursor Agent, to build and deploy products effortlessly.",
-      "id": 1041176052
-    },
     "jumodada/Drissionpage-MCP-Server": {
       "star": 411,
       "created_at": "2026-01-22T08:14:37Z",
@@ -1247308,11 +1247097,6 @@
       "star": 4437,
       "created_at": "2013-03-01T13:58:26Z",
       "id": 8502433
-    },
-    "skygazer42/MimirQ": {
-      "star": 402,
-      "created_at": "2025-11-28T03:03:05Z",
-      "id": 1105700003
     },
     "apache/maka": {
       "star": 916,
@@ -1261529,11 +1261313,6 @@
       "created_at": "2026-08-03T05:43:30Z",
       "id": 1321280738
     },
-    "mrsibe/KnowNote": {
-      "star": 1093,
-      "created_at": "2025-12-15T11:56:42Z",
-      "id": 1116799827
-    },
     "DCI-Agent/DCI-Agent-Lite": {
       "star": 400,
       "created_at": "2026-04-19T20:01:33Z",
@@ -1266906,11 +1266685,6 @@
       "created_at": "2024-03-04T07:50:34Z",
       "id": 766828642
     },
-    "MichaelKinsy/PiG": {
-      "star": 511,
-      "created_at": "2026-09-17T15:52:38Z",
-      "id": 1374682325
-    },
     "superMangoGame/react-native-android-guide": {
       "star": 500,
       "created_at": "2015-11-19T14:35:15Z",
@@ -1268607,11 +1268381,6 @@
       "star": 402,
       "created_at": "2024-11-02T00:05:38Z",
       "id": 882122902
-    },
-    "kuratlielia/arc-library": {
-      "star": 591,
-      "created_at": "2026-09-24T11:29:16Z",
-      "id": 1385340891
     },
     "craftzdog/tmux-claude-hatch": {
       "star": 401,
@@ -1274047,11 +1273816,6 @@
       "star": 432,
       "created_at": "2025-11-07T07:52:14Z",
       "id": 1091573378
-    },
-    "Xaaaa-bip/GodzillaSuper": {
-      "star": 400,
-      "created_at": "2026-04-15T02:34:39Z",
-      "id": 1211044659
     },
     "linxGnu/grocksdb": {
       "star": 400,
@@ -1280903,11 +1280667,6 @@
       "star": 401,
       "created_at": "2026-09-24T18:52:20Z",
       "id": 1386191888
-    },
-    "wideeyededi/uncensored-nsfw-ai-video-api": {
-      "star": 412,
-      "created_at": "2026-11-02T02:15:29Z",
-      "id": 1442415001
     },
     "visuallyjs/visuallyjs": {
       "star": 7766,
@@ -1295728,11 +1295487,6 @@
       "created_at": "2025-04-01T19:41:31Z",
       "id": 958804967
     },
-    "Keel62155/VIctoryUnified": {
-      "star": 492,
-      "created_at": "2026-11-26T21:11:26Z",
-      "id": 1473676755
-    },
     "isaac-btw/AmericasLauncher": {
       "star": 406,
       "created_at": "2026-11-25T11:02:41Z",
@@ -1296428,15 +1296182,6 @@
       "star": 434,
       "created_at": "2025-12-25T01:42:51Z",
       "id": 1122548348
-    },
-    "ShouzhengWang1/CS146S_CN": {
-      "star": 1421,
-      "created_at": "2025-11-30T15:52:58Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [],
-      "gh_desc": "动手学CS146S中文版课程，包含assignments，vibe coding工具等，本项目将长期持续维护，致力于打造中文最好的vibe coding教程。",
-      "id": 1107113112
     },
     "Tasihi89/vibe-learning": {
       "star": 492,
@@ -1297639,11 +1297384,6 @@
       "created_at": "2024-05-21T11:33:18Z",
       "id": 803783544
     },
-    "GNOME/geary": {
-      "star": 400,
-      "created_at": "2013-11-18T23:36:06Z",
-      "id": 14508621
-    },
     "medvedeff-true/Zapret-GUI": {
       "star": 400,
       "created_at": "2025-05-16T13:43:47Z",
@@ -1297783,11 +1297523,6 @@
       "star": 501,
       "created_at": "2026-07-03T17:54:15Z",
       "id": 1288543538
-    },
-    "rinbayconra1977/mit-institute-free-ai-api": {
-      "star": 488,
-      "created_at": "2026-12-04T15:01:52Z",
-      "id": 1483645702
     },
     "achetronic/parakeet": {
       "star": 400,
@@ -1298249,11 +1297984,6 @@
       "created_at": "2026-11-01T15:37:29Z",
       "id": 1441965478
     },
-    "ailushfoeaorn/fgra": {
-      "star": 4670,
-      "created_at": "2026-04-06T20:02:21Z",
-      "id": 1203185600
-    },
     "mttydev/miao": {
       "star": 406,
       "created_at": "2026-09-26T02:49:30Z",
@@ -1298414,11 +1298144,6 @@
       ],
       "gh_desc": "A configurable, tunable, and reproducible library for CTR prediction https://fuxictr.github.io",
       "id": 412126778
-    },
-    "gamingwithhomie/larp": {
-      "star": 3205,
-      "created_at": "2026-12-05T11:09:19Z",
-      "id": 1484590534
     },
     "ibelick/skills": {
       "star": 559,
@@ -1298665,11 +1298390,6 @@
       "created_at": "2026-03-18T10:02:39Z",
       "id": 1185170027
     },
-    "AdrianLuo-X/ConcordRTS": {
-      "star": 400,
-      "created_at": "2026-10-09T18:05:14Z",
-      "id": 1412262982
-    },
     "mattlianje/layoutz": {
       "star": 400,
       "created_at": "2025-07-05T21:46:18Z",
@@ -1298780,11 +1298500,6 @@
       "created_at": "2019-03-12T10:58:36Z",
       "id": 175192357
     },
-    "GTA-Vl-Port-PC/.github": {
-      "star": 713,
-      "created_at": "2026-12-04T14:53:13Z",
-      "id": 1483635613
-    },
     "andrewnakas/gtav-recomp": {
       "star": 403,
       "created_at": "2026-11-02T06:05:20Z",
@@ -1298833,6 +1298548,633 @@
       ],
       "gh_desc": "Build your own Cowork, AI Scientist and other SoTA Agents just by editing config files. Support anthropic skills. An infinite-horizon agent framework designed for long-running, complex tasks.",
       "id": 1122204033
+    },
+    "anymorph-ai/morph-code": {
+      "star": 4042,
+      "created_at": "2025-08-20T05:15:16Z",
+      "desc": "",
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "claude",
+        "claude-code",
+        "codex",
+        "codingagent",
+        "free",
+        "gemini",
+        "local",
+        "lovable",
+        "qwen",
+        "web-builder"
+      ],
+      "gh_desc": "Claudable is an open-source web builder that leverages local CLI agents, such as Claude Code, Codex, Gemini CLI, Qwen Code, and Cursor Agent, to build and deploy products effortlessly.",
+      "id": 1041176052
+    },
+    "XeroAPI/xero-mcp-server": {
+      "star": 400,
+      "created_at": "2025-03-17T02:29:58Z",
+      "id": 949710667
+    },
+    "GeneralZyonix/morphe-download-helper": {
+      "star": 408,
+      "created_at": "2026-10-30T15:47:58Z",
+      "id": 1439925676
+    },
+    "Cattmonkey/ChaosIntelligence": {
+      "star": 417,
+      "created_at": "2026-10-23T13:04:31Z",
+      "id": 1431056935
+    },
+    "andrewngcanton-gif/MCP-SuperAssistant-G": {
+      "star": 573,
+      "created_at": "2026-11-25T00:19:47Z",
+      "id": 1471018789
+    },
+    "szwango/CS146S_CN": {
+      "star": 1421,
+      "created_at": "2025-11-30T15:52:58Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [],
+      "gh_desc": "动手学CS146S中文版课程，包含assignments，vibe coding工具等，本项目将长期持续维护，致力于打造中文最好的vibe coding教程。",
+      "id": 1107113112
+    },
+    "wzc520pyfm/open-intelligent-ui": {
+      "star": 419,
+      "created_at": "2026-11-22T06:22:10Z",
+      "id": 1467276066
+    },
+    "skygazer42/ragvia": {
+      "star": 402,
+      "created_at": "2025-11-28T03:03:05Z",
+      "id": 1105700003
+    },
+    "Zyphra/ZONOS3-Mini": {
+      "star": 403,
+      "created_at": "2026-10-29T21:26:11Z",
+      "id": 1438975615
+    },
+    "dayuwang401/SCR-VL": {
+      "star": 430,
+      "created_at": "2026-11-23T12:23:39Z",
+      "id": 1468730304
+    },
+    "DravenALG/awesome-rua-vla-wam": {
+      "star": 880,
+      "created_at": "2026-02-06T12:16:20Z",
+      "id": 1151396604
+    },
+    "lotusding/slash-admin": {
+      "star": 3004,
+      "created_at": "2023-08-31T08:38:22Z",
+      "desc": "",
+      "language": "TypeScript",
+      "topics": [
+        "admin",
+        "admin-dashboard",
+        "admin-template",
+        "ant-design",
+        "antd",
+        "framer-motion",
+        "react",
+        "react-admin",
+        "react-admin-dashboard",
+        "react-admin-kit",
+        "react-admin-template",
+        "react-markdown",
+        "react-router-v6",
+        "shadcn-ui",
+        "styled-components",
+        "tailwindcss",
+        "ts",
+        "vite",
+        "zustand"
+      ],
+      "gh_desc": "A Modern React Admin Template. It is based on React 19, Vite and TypeScript. It's fast ! ",
+      "id": 685443274
+    },
+    "kuratlielia/uiarc": {
+      "star": 591,
+      "created_at": "2026-09-24T11:29:16Z",
+      "id": 1385340891
+    },
+    "1276486/ZERO-X-Bypass-Jailbreak": {
+      "star": 482,
+      "created_at": "2026-11-18T01:44:21Z",
+      "id": 1462185988
+    },
+    "AIDotNet/TKCode.Arc": {
+      "star": 401,
+      "created_at": "2026-10-20T07:23:51Z",
+      "id": 1426652370
+    },
+    "ghorbelhamdi/buddy-android": {
+      "star": 400,
+      "created_at": "2026-10-07T12:12:13Z",
+      "id": 1408730569
+    },
+    "RooAGI/Membrick": {
+      "star": 421,
+      "created_at": "2026-04-05T18:48:23Z",
+      "id": 1202216045
+    },
+    "skiyee/unibest": {
+      "star": 2163,
+      "created_at": "2024-08-03T07:49:53Z",
+      "desc": "",
+      "language": "TypeScript",
+      "topics": [
+        "template",
+        "uni-app",
+        "uniapp",
+        "vite",
+        "vue3"
+      ],
+      "gh_desc": "【这是新仓库，codercup那个进不去不维护了。】unibest - 最好用的 uniapp 开发框架。unibest 是由 uniapp + Vue3 + Ts + Vite5 + UnoCss + WotUI 驱动的跨端快速启动模板，使用 VS Code 开发，具有代码提示、自动格式化、统一配置、代码片段等功能，同时内置了大量平时开发常用的基本组件，开箱即用，让你编写 uniapp 拥有 best 体验。",
+      "id": 837515497
+    },
+    "CyrusNuevoDia/supacsv": {
+      "star": 1532,
+      "created_at": "2014-05-24T22:12:18Z",
+      "id": 20140796
+    },
+    "virtualglobebook/OpenGlobe": {
+      "star": 400,
+      "created_at": "2011-11-04T12:24:59Z",
+      "id": 2708987
+    },
+    "To-Data-Beyond/Efficient-Python-for-Data-Scientists-Book": {
+      "star": 581,
+      "created_at": "2022-10-04T23:25:17Z",
+      "id": 545753784
+    },
+    "kivio-app/kivio": {
+      "star": 461,
+      "created_at": "2025-12-17T03:04:18Z",
+      "id": 1117934283
+    },
+    "orottier/web-audio-api-rs": {
+      "star": 400,
+      "created_at": "2021-01-25T18:56:50Z",
+      "id": 332851350
+    },
+    "shipfastlabs/pun": {
+      "star": 402,
+      "created_at": "2026-10-11T16:40:02Z",
+      "id": 1414552403
+    },
+    "brunnojob/patchscope": {
+      "star": 417,
+      "created_at": "2026-10-23T01:40:12Z",
+      "id": 1430457112
+    },
+    "benc-uk/workflow-dispatch": {
+      "star": 400,
+      "created_at": "2020-07-10T22:36:20Z",
+      "id": 278745987
+    },
+    "tinybrowser-dev/tinybrowser": {
+      "star": 400,
+      "created_at": "2026-08-21T18:16:17Z",
+      "id": 1342103196
+    },
+    "linx-systems/clamui": {
+      "star": 400,
+      "created_at": "2025-12-29T15:05:33Z",
+      "id": 1124757170
+    },
+    "jjjonesjr33/petlibro": {
+      "star": 400,
+      "created_at": "2024-10-12T21:26:18Z",
+      "id": 871761305
+    },
+    "0cv/herdr-mobile-relay": {
+      "star": 400,
+      "created_at": "2026-07-03T11:41:38Z",
+      "id": 1288221712
+    },
+    "mrgodhani/raven-reader": {
+      "star": 2810,
+      "created_at": "2016-01-02T19:55:08Z",
+      "desc": "",
+      "language": "Vue",
+      "topics": [
+        "desktop-app",
+        "desktop-application",
+        "electron",
+        "electron-app",
+        "electron-application",
+        "feed-reader",
+        "hacktoberfest",
+        "javascript",
+        "linux",
+        "macos",
+        "newsfeed",
+        "newsreader",
+        "offline-app",
+        "offline-reader",
+        "reader",
+        "rss-feed",
+        "rss-reader",
+        "vue",
+        "vuejs",
+        "windows"
+      ],
+      "gh_desc": "📖 All your articles in one place. Beautiful.",
+      "id": 48921934
+    },
+    "Timo8848/gesture-Christmas_tree-3d_with_photo": {
+      "star": 434,
+      "created_at": "2025-12-06T03:45:09Z",
+      "id": 1110988452
+    },
+    "TobyG74/tiktok-api-dl": {
+      "star": 543,
+      "created_at": "2023-03-16T10:27:51Z",
+      "id": 614791495
+    },
+    "matheusmongarde/zapflow": {
+      "star": 410,
+      "created_at": "2026-12-02T01:45:35Z",
+      "id": 1480095863
+    },
+    "daryan044/tessera-linux": {
+      "star": 401,
+      "created_at": "2026-10-12T09:48:59Z",
+      "id": 1415391610
+    },
+    "weare20202020/Openpurple": {
+      "star": 400,
+      "created_at": "2026-06-09T16:52:21Z",
+      "id": 1264200048
+    },
+    "Fs00/Win10BloatRemover": {
+      "star": 400,
+      "created_at": "2018-10-30T16:14:46Z",
+      "id": 155417360
+    },
+    "AnonymousAAArdvark/qi": {
+      "star": 404,
+      "created_at": "2021-09-07T02:56:18Z",
+      "id": 403821485
+    },
+    "Mikeli7666/DuoBar": {
+      "star": 400,
+      "created_at": "2026-09-12T03:45:09Z",
+      "id": 1366916225
+    },
+    "mankidev/codixel": {
+      "star": 407,
+      "created_at": "2026-10-31T18:31:02Z",
+      "id": 1441146511
+    },
+    "CK42BB/vox-explainer-skill": {
+      "star": 406,
+      "created_at": "2026-07-11T01:26:00Z",
+      "id": 1297030651
+    },
+    "sgharlow/claude-code-recipes": {
+      "star": 400,
+      "created_at": "2025-11-28T05:04:46Z",
+      "id": 1105742439
+    },
+    "Pi-in-Go/PiG": {
+      "star": 511,
+      "created_at": "2026-09-17T15:52:38Z",
+      "id": 1374682325
+    },
+    "morajabi/poo": {
+      "star": 439,
+      "created_at": "2026-11-15T18:39:06Z",
+      "id": 1459122623
+    },
+    "librefind/librefind": {
+      "star": 670,
+      "created_at": "2026-01-07T12:13:40Z",
+      "id": 1129667755
+    },
+    "slimhq/slim": {
+      "star": 1380,
+      "created_at": "2026-02-26T13:01:02Z",
+      "desc": "",
+      "language": "Go",
+      "topics": [],
+      "gh_desc": "Give your localhost a local or public URL",
+      "id": 1167579547
+    },
+    "TomorrowX6/AliceHub": {
+      "star": 966,
+      "created_at": "2026-11-08T15:29:03Z",
+      "id": 1450405552
+    },
+    "kavehjr/oop-expert-with-typescript": {
+      "star": 631,
+      "created_at": "2022-01-29T07:05:28Z",
+      "id": 453323655
+    },
+    "moonmath-ai/icicle": {
+      "star": 505,
+      "created_at": "2023-03-08T11:40:36Z",
+      "id": 611226044
+    },
+    "zhojyu/nedo": {
+      "star": 772,
+      "created_at": "2026-11-27T10:40:59Z",
+      "id": 1474301945
+    },
+    "larpcity/larp": {
+      "star": 3205,
+      "created_at": "2026-12-05T11:09:19Z",
+      "id": 1484590534
+    },
+    "achun1107/xianyu-auto-listing": {
+      "star": 408,
+      "created_at": "2026-11-13T04:48:32Z",
+      "id": 1456162921
+    },
+    "datawhalechina/how-agentic": {
+      "star": 621,
+      "created_at": "2026-12-04T11:00:47Z",
+      "id": 1483386487
+    },
+    "HyperFinal/Twitch-Retold-Desktop-Android-ad-block": {
+      "star": 428,
+      "created_at": "2026-09-02T10:21:28Z",
+      "id": 1354622904
+    },
+    "CraftCanvasMC/Canvas": {
+      "star": 401,
+      "created_at": "2023-10-28T02:58:52Z",
+      "id": 711035370
+    },
+    "PIE-xu/WCDuoGlass": {
+      "star": 401,
+      "created_at": "2026-12-05T15:49:17Z",
+      "id": 1484841136
+    },
+    "Fangx-AI/geo-doctor": {
+      "star": 434,
+      "created_at": "2026-10-14T01:19:15Z",
+      "id": 1418204947
+    },
+    "fatdog-pro/image-ppt": {
+      "star": 402,
+      "created_at": "2026-11-10T08:58:01Z",
+      "id": 1452423459
+    },
+    "rashn/RuSwitcher": {
+      "star": 402,
+      "created_at": "2026-04-06T17:11:26Z",
+      "id": 1203051612
+    },
+    "Haruhi764/OmniCAD-Skill": {
+      "star": 420,
+      "created_at": "2026-11-19T13:54:57Z",
+      "id": 1464213796
+    },
+    "bujiwa/vpn": {
+      "star": 414,
+      "created_at": "2026-11-24T12:33:47Z",
+      "id": 1470140451
+    },
+    "miqdadbadjuber/luna": {
+      "star": 414,
+      "created_at": "2026-11-01T19:30:28Z",
+      "id": 1442163746
+    },
+    "overflow65537/MAA_Punish": {
+      "star": 401,
+      "created_at": "2024-05-10T10:13:26Z",
+      "id": 798704989
+    },
+    "GopeedLab/browser-extension": {
+      "star": 401,
+      "created_at": "2023-12-13T06:06:10Z",
+      "id": 730995732
+    },
+    "gamboozino/ng2recomp": {
+      "star": 401,
+      "created_at": "2026-10-30T00:03:18Z",
+      "id": 1439086805
+    },
+    "HloongDev/Lumedesktop": {
+      "star": 484,
+      "created_at": "2026-10-29T22:50:27Z",
+      "id": 1439037920
+    },
+    "fastlane/Xcodeproj": {
+      "star": 2437,
+      "created_at": "2011-11-07T10:59:27Z",
+      "desc": "",
+      "language": "Ruby",
+      "topics": [],
+      "gh_desc": "Create and modify Xcode projects from Ruby.",
+      "id": 2725544
+    },
+    "open-goat/pequalnp-proofs": {
+      "star": 405,
+      "created_at": "2026-11-22T21:56:30Z",
+      "id": 1468025030
+    },
+    "roboterax/video-prediction-policy-2": {
+      "star": 401,
+      "created_at": "2026-10-08T06:58:48Z",
+      "id": 1409881589
+    },
+    "godzilla-foundation/godzilla-community": {
+      "star": 401,
+      "created_at": "2025-02-28T05:47:11Z",
+      "id": 940406257
+    },
+    "sakurs2/safe-claude": {
+      "star": 402,
+      "created_at": "2026-03-17T06:09:59Z",
+      "id": 1183981817
+    },
+    "coytx/gora": {
+      "star": 413,
+      "created_at": "2026-12-05T15:53:49Z",
+      "id": 1484845601
+    },
+    "OpenD2K/opend2k": {
+      "star": 417,
+      "created_at": "2026-11-08T15:57:55Z",
+      "id": 1450429892
+    },
+    "PublicFreeSuffix/PublicFreeSuffix": {
+      "star": 408,
+      "created_at": "2025-05-28T07:21:45Z",
+      "id": 991809421
+    },
+    "mytv-android/myMusic": {
+      "star": 402,
+      "created_at": "2026-10-19T04:03:59Z",
+      "id": 1425089346
+    },
+    "creewick/uWidgets": {
+      "star": 400,
+      "created_at": "2024-06-24T07:20:06Z",
+      "id": 819272160
+    },
+    "atharva9167j/dom-to-pptx": {
+      "star": 400,
+      "created_at": "2025-11-30T18:38:01Z",
+      "id": 1107187814
+    },
+    "orsinium-labs/svg.py": {
+      "star": 400,
+      "created_at": "2021-08-22T12:05:13Z",
+      "id": 398789578
+    },
+    "LeoChen-CoreMind/UDX710-TOOLS": {
+      "star": 400,
+      "created_at": "2025-12-11T03:56:51Z",
+      "id": 1114210634
+    },
+    "nicsure/QuanshengDock": {
+      "star": 400,
+      "created_at": "2024-01-05T08:31:34Z",
+      "id": 739300065
+    },
+    "openooxml/betteroffice": {
+      "star": 400,
+      "created_at": "2026-07-11T17:27:12Z",
+      "id": 1297647890
+    },
+    "greydanus/pengpt": {
+      "star": 453,
+      "created_at": "2026-11-12T17:43:45Z",
+      "id": 1455636436
+    },
+    "cnzotero/zotero-community": {
+      "star": 410,
+      "created_at": "2026-11-11T16:33:35Z",
+      "id": 1454226891
+    },
+    "madong-code/workflow-engine": {
+      "star": 412,
+      "created_at": "2026-09-14T14:02:05Z",
+      "id": 1370006443
+    },
+    "CybeDefend/cybedefend": {
+      "star": 456,
+      "created_at": "2026-11-23T15:36:06Z",
+      "id": 1468954515
+    },
+    "nvdriver/nvdriver-windows": {
+      "star": 484,
+      "created_at": "2026-12-03T00:52:13Z",
+      "id": 1481474922
+    },
+    "Keel62155/Classy": {
+      "star": 492,
+      "created_at": "2026-11-26T21:11:26Z",
+      "id": 1473676755
+    },
+    "novalagung/dasarpemrogramanrust": {
+      "star": 400,
+      "created_at": "2022-07-27T07:23:22Z",
+      "id": 518352497
+    },
+    "malb/lattice-estimator": {
+      "star": 400,
+      "created_at": "2021-10-29T12:06:45Z",
+      "id": 422560110
+    },
+    "dabeng/orgchartjs": {
+      "star": 427,
+      "created_at": "2016-10-28T23:34:55Z",
+      "id": 72250781
+    },
+    "YahiaAngelo/vphone-linux": {
+      "star": 421,
+      "created_at": "2026-10-21T10:41:53Z",
+      "id": 1428236901
+    },
+    "Cicada-Technology/Cicada": {
+      "star": 439,
+      "created_at": "2026-10-12T00:15:00Z",
+      "id": 1414879968
+    },
+    "clashvergerev/clashvergerev.github.io": {
+      "star": 400,
+      "created_at": "2024-07-22T12:22:44Z",
+      "id": 832136039
+    },
+    "opendroneid/receiver-android": {
+      "star": 400,
+      "created_at": "2020-01-07T16:12:03Z",
+      "id": 232363706
+    },
+    "msokalski/asciicker": {
+      "star": 400,
+      "created_at": "2019-03-11T15:39:41Z",
+      "id": 175031646
+    },
+    "scipag/nac_bypass": {
+      "star": 400,
+      "created_at": "2019-01-03T06:55:00Z",
+      "id": 163934799
+    },
+    "ktv668899/maidong-ktv": {
+      "star": 415,
+      "created_at": "2026-10-27T06:39:16Z",
+      "id": 1435349115
+    },
+    "patronus-ai/financebench": {
+      "star": 400,
+      "created_at": "2023-11-15T17:39:19Z",
+      "id": 719213025
+    },
+    "zjuluolun/BEVPlace2": {
+      "star": 400,
+      "created_at": "2022-11-29T07:29:11Z",
+      "id": 571928549
+    },
+    "ibm-granite-community/granite-snack-cookbook": {
+      "star": 400,
+      "created_at": "2024-09-26T21:14:02Z",
+      "id": 863754538
+    },
+    "cloudflare/oxlint-config": {
+      "star": 418,
+      "created_at": "2026-11-19T06:52:05Z",
+      "id": 1463775994
+    },
+    "playopenz/OpenZ": {
+      "star": 403,
+      "created_at": "2026-10-12T10:09:13Z",
+      "id": 1415413356
+    },
+    "GS-ZeroHook/ZeroHook": {
+      "star": 455,
+      "created_at": "2026-11-26T15:18:15Z",
+      "id": 1473330842
+    },
+    "yifengxinma/DeltaForce-WebRadar-REpro": {
+      "star": 403,
+      "created_at": "2026-04-08T15:56:53Z",
+      "id": 1205073864
+    },
+    "Cypher-Bruce/CLIK": {
+      "star": 406,
+      "created_at": "2026-07-20T12:21:08Z",
+      "id": 1306578181
+    },
+    "curtbraz/PhishAPI": {
+      "star": 406,
+      "created_at": "2017-11-22T05:37:29Z",
+      "id": 111640844
+    },
+    "Yoroin/GlobalRefresh-PiP": {
+      "star": 406,
+      "created_at": "2026-06-05T19:51:35Z",
+      "id": 1260718927
+    },
+    "asiuhgoneogin/fgds": {
+      "star": 4670,
+      "created_at": "2026-04-06T20:02:21Z",
+      "id": 1203185600
     }
   }
 }
