@@ -55859,15 +55859,6 @@
       "gh_desc": "MAGI-1: Autoregressive Video Generation at Scale",
       "id": 970023948
     },
-    "genmoai/mochi": {
-      "star": 3702,
-      "created_at": "2024-09-11T02:55:33Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [],
-      "gh_desc": "The best OSS video generation models, created by Genmo",
-      "id": 855533850
-    },
     "ali-vilab/VGen": {
       "star": 3155,
       "created_at": "2023-11-06T06:50:19Z",
@@ -111472,34 +111463,6 @@
       "gh_desc": "Enterprise-ready, Git native feature management solution",
       "id": 72894587
     },
-    "glasskube/glasskube": {
-      "star": 3493,
-      "created_at": "2024-01-11T19:19:34Z",
-      "desc": "",
-      "language": "Go",
-      "topics": [
-        "cloud-native",
-        "cncf",
-        "cobra",
-        "cobra-cli",
-        "containers",
-        "devops",
-        "devops-tools",
-        "docusaurus",
-        "giscuss",
-        "glasskube",
-        "go",
-        "golang",
-        "htmx",
-        "kubebuilder",
-        "kubernetes",
-        "kubernetes-operator",
-        "package",
-        "package-manager"
-      ],
-      "gh_desc": "🧊 The next generation Package Manager for Kubernetes 📦 Featuring a GUI and a CLI. Glasskube packages are dependency aware, GitOps ready and can get automatic updates via a central public package repository.",
-      "id": 742106639
-    },
     "argoproj/argo-rollouts": {
       "star": 3536,
       "created_at": "2018-11-17T18:28:39Z",
@@ -166889,19 +166852,6 @@
       "gh_desc": "Modern flashlight app with dim functionality on Android 13+",
       "id": 555295333
     },
-    "flashbots/mev-boost": {
-      "star": 1439,
-      "created_at": "2021-11-17T18:55:22Z",
-      "desc": "",
-      "language": "Go",
-      "topics": [
-        "ethereum",
-        "mev",
-        "mev-boost"
-      ],
-      "gh_desc": "MEV-Boost allows Ethereum validators to source high-MEV blocks from a competitive builder marketplace",
-      "id": 429165235
-    },
     "cjh0613/tencent-sensitive-words": {
       "star": 1424,
       "created_at": "2021-09-01T08:41:59Z",
@@ -199895,21 +199845,6 @@
       ],
       "gh_desc": "Lightweight generic ring buffer manager library",
       "id": 165559833
-    },
-    "KaWaIDeSuNe/dijiajichang": {
-      "star": 1798,
-      "created_at": "2024-04-23T10:22:11Z",
-      "desc": "",
-      "language": "",
-      "topics": [
-        "clash",
-        "hysteria2",
-        "shadowsocks",
-        "trojan",
-        "v2ray"
-      ],
-      "gh_desc": "2026低价机场推荐，不定期还有免费试用机场、白嫖机场、免费订阅 🚀推荐月10元以下的优质低价机场，解锁YouTube、Netflix、TikTok、ChatGPT、bilibili港澳台。科学上网、梯子、VPN测评，适用Clash、V2ray、小火箭、sing-box等客户端",
-      "id": 790677769
     },
     "janbjorge/pgqueuer": {
       "star": 1512,
@@ -471362,21 +471297,6 @@
       "gh_desc": "A powerful and extensible multiplatform chart library.",
       "id": 338848755
     },
-    "reconurge/flowsint": {
-      "star": 7488,
-      "created_at": "2025-01-31T15:10:41Z",
-      "desc": "项目定位与用途：\nFlowsint 是一个现代化的平台，专为网络安全分析师和调查人员设计，旨在提供基于图的可视化、灵活且可扩展的调查环境。该项目核心定位在于通过图形化界面辅助用户进行复杂的数据关联分析，支持将分散的信息整合成可视化的知识图谱。它允许用户以直观的方式探索数据关系，特别适用于需要深度挖掘线索和发现隐藏模式的网络安全调查场景，是 OSINT（开源情报）领域的重要工具。\n\n解决的问题：\n在网络安全调查和开源情报分析中，分析师常面临海量异构数据难以关联、线索碎片化以及传统文本报告缺乏直观性的痛点。Flowsint 致力于解决数据孤岛问题，通过图结构将分散的实体（如 IP、域名、用户）及其关系可视化呈现，使复杂的调查路径变得清晰可见。它解决了手动整理线索效率低、难以发现隐蔽关联的难题，帮助调查人员快速构建证据链，提升对攻击者行为模式的识别能力和调查效率。\n\n使用场景：\n该项目主要应用于网络安全事件响应、威胁情报分析、数字取证以及开源情报收集等场景。典型用户包括 SOC 分析师、威胁猎手、数字取证专家以及从事网络侦察的研究人员。当需要追踪恶意软件传播路径、分析社交网络中的异常行为、关联多个攻击指标（IOCs）或进行复杂的身份关联分析时，Flowsint 能提供直观的图形化支持，帮助团队在大量数据中快速定位关键节点和异常模式。\n\n技术架构与特性：\n基于 Python 语言开发，该项目利用图数据库或图算法技术构建核心架构，支持高度可扩展的插件机制以适应不同的调查需求。其核心特性包括现代化的可视化界面、灵活的节点与边编辑功能以及强大的数据导入导出能力。项目标签显示其专注于侦察（recon）与调查（investigation），强调对 OSINT 数据的处理能力，通过图形化交互降低技术门槛，使非编程背景的分析师也能高效利用图论方法解决复杂的网络安全问题。",
-      "language": "TypeScript",
-      "topics": [
-        "investigation",
-        "osint",
-        "python",
-        "recon"
-      ],
-      "desc_updated_at": "2026-05-06",
-      "gh_desc": "A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.",
-      "id": 925273833
-    },
     "phoronix-test-suite/phoronix-test-suite": {
       "star": 3096,
       "created_at": "2014-01-12T04:56:38Z",
@@ -485237,21 +485157,6 @@
       ],
       "gh_desc": "🦄  Monads and popular FP abstractions, powered by Go 1.18+ Generics (Option, Result, Either...)",
       "id": 493439811
-    },
-    "armory3d/armory": {
-      "star": 3311,
-      "created_at": "2015-10-29T18:27:56Z",
-      "desc": "",
-      "language": "C++",
-      "topics": [
-        "3d",
-        "blender",
-        "game-engine",
-        "haxe",
-        "rendering"
-      ],
-      "gh_desc": "3D Engine with Blender Integration",
-      "id": 45202654
     },
     "wix/react-native-notifications": {
       "star": 3339,
@@ -517699,21 +517604,6 @@
       ],
       "gh_desc": "OpenVPN for Android",
       "id": 32519119
-    },
-    "armory3d/armorpaint": {
-      "star": 3992,
-      "created_at": "2017-02-06T23:03:08Z",
-      "desc": "",
-      "language": "C",
-      "topics": [
-        "3d",
-        "armorpaint",
-        "painting",
-        "texturing",
-        "tool"
-      ],
-      "gh_desc": "3D Content Creation Tools",
-      "id": 81142732
     },
     "webpack/tapable": {
       "star": 3865,
@@ -607008,28 +606898,6 @@
       "gh_desc": "Fabulously kill processes. Cross-platform.",
       "id": 37787433
     },
-    "EcoPasteHub/EcoPaste": {
-      "star": 7251,
-      "created_at": "2024-05-31T07:52:50Z",
-      "desc": "",
-      "language": "TypeScript",
-      "topics": [
-        "application",
-        "clipboard",
-        "clipboard-manager",
-        "cross-platform",
-        "desktop-app",
-        "desktop-application",
-        "linux",
-        "macos",
-        "rust",
-        "tauri",
-        "tauri-app",
-        "windows"
-      ],
-      "gh_desc": "🎉跨平台的剪贴板管理工具 | Cross-platform clipboard management tool",
-      "id": 808503417
-    },
     "StackExchange/blackbox": {
       "star": 6771,
       "created_at": "2014-04-06T17:53:02Z",
@@ -612672,22 +612540,6 @@
       "topics": [],
       "gh_desc": "HashLips Art Engine is a tool used to create multiple different instances of artworks based on provided layers.",
       "id": 406091035
-    },
-    "WindowsAddict/IDM-Activation-Script": {
-      "star": 7693,
-      "created_at": "2023-08-07T09:34:29Z",
-      "desc": "",
-      "language": "Batchfile",
-      "topics": [
-        "ias",
-        "idm",
-        "idm-activation-script",
-        "idm-crack",
-        "idm-trial-reset",
-        "internet-download-manager"
-      ],
-      "gh_desc": "An open source tool to activate and reset trial of Internet Download Manager",
-      "id": 675596801
     },
     "harvardnlp/annotated-transformer": {
       "star": 7405,
@@ -667110,19 +666962,6 @@
       "gh_desc": "The de-facto solution to flexible routing with nested views in AngularJS",
       "id": 7693799
     },
-    "dabeaz-course/python-mastery": {
-      "star": 13280,
-      "created_at": "2023-07-17T01:11:15Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "python",
-        "python-tutorial",
-        "tutorial"
-      ],
-      "gh_desc": "Advanced Python Mastery (course by @dabeaz)",
-      "id": 667202625
-    },
     "jopohl/urh": {
       "star": 12551,
       "created_at": "2016-04-01T19:43:07Z",
@@ -715898,23 +715737,6 @@
       "gh_desc": "Clipboard management using dmenu",
       "id": 16539923
     },
-    "VPN-tuijian/jichangtuijian": {
-      "star": 2063,
-      "created_at": "2024-05-06T06:39:09Z",
-      "desc": "",
-      "language": "",
-      "topics": [
-        "clash",
-        "gfw",
-        "shadowrocket",
-        "shadowsocks",
-        "trojan",
-        "v2ray",
-        "vpn"
-      ],
-      "gh_desc": "🚀梯子机场推荐",
-      "id": 796541479
-    },
     "eventlet/eventlet": {
       "star": 1274,
       "created_at": "2012-12-11T16:33:20Z",
@@ -754298,19 +754120,6 @@
       "topics": [],
       "gh_desc": "为OpenAI Codex打造的桌面伴侣。",
       "id": 1201582091
-    },
-    "KaWaIDeSuNe/xingjiabijichang": {
-      "star": 1305,
-      "created_at": "2024-10-15T11:16:01Z",
-      "desc": "",
-      "language": "",
-      "topics": [
-        "clash",
-        "shadowsocks",
-        "v2ray"
-      ],
-      "gh_desc": "2026性价比机场推荐VPN、翻墙🚀推荐稳定性高，适合各类人需求的机场",
-      "id": 872957027
     },
     "Naunter/BT_BlockLists": {
       "star": 1215,
@@ -829268,11 +829077,6 @@
       "created_at": "2015-06-23T18:05:59Z",
       "id": 37935886
     },
-    "iOS17/Jailbreak": {
-      "star": 863,
-      "created_at": "2023-06-06T03:26:20Z",
-      "id": 649967636
-    },
     "GimelStudio/GimelStudio": {
       "star": 853,
       "created_at": "2021-02-26T14:14:28Z",
@@ -854907,11 +854711,6 @@
       "star": 637,
       "created_at": "2024-01-30T19:08:22Z",
       "id": 750502779
-    },
-    "awaseem/foqos": {
-      "star": 637,
-      "created_at": "2024-10-08T02:15:15Z",
-      "id": 869263252
     },
     "Servarr/Wiki": {
       "star": 628,
@@ -984764,11 +984563,6 @@
       "created_at": "2011-11-30T21:04:08Z",
       "id": 2886401
     },
-    "leotyndale/EnFloatingView": {
-      "star": 1224,
-      "created_at": "2018-03-15T11:40:59Z",
-      "id": 125358611
-    },
     "fossasia/susi_zulipbot": {
       "star": 1224,
       "created_at": "2018-05-17T10:46:11Z",
@@ -988613,11 +988407,6 @@
       "star": 801,
       "created_at": "2024-02-27T15:33:15Z",
       "id": 764161180
-    },
-    "chandevel/Clover": {
-      "star": 801,
-      "created_at": "2014-04-08T13:49:24Z",
-      "id": 18559877
     },
     "devsecops/bootcamp": {
       "star": 801,
@@ -1113910,11 +1113699,6 @@
       "created_at": "2021-12-29T01:20:59Z",
       "id": 442626230
     },
-    "tonkeeper/opentonapi": {
-      "star": 444,
-      "created_at": "2023-01-27T15:14:47Z",
-      "id": 594087210
-    },
     "Itheum/sdk-mx-data-nft": {
       "star": 441,
       "created_at": "2023-02-24T11:48:35Z",
@@ -1147644,11 +1147428,6 @@
       "star": 491,
       "created_at": "2017-07-18T09:41:04Z",
       "id": 97581153
-    },
-    "mackee3/tizi": {
-      "star": 491,
-      "created_at": "2025-01-18T12:19:17Z",
-      "id": 918620104
     },
     "Witko/nvidia-xrun": {
       "star": 491,
@@ -1240274,11 +1240053,6 @@
       "created_at": "2024-06-07T04:27:37Z",
       "id": 811672904
     },
-    "leon7482/chatgpt-plus-codex": {
-      "star": 407,
-      "created_at": "2026-07-01T07:58:59Z",
-      "id": 1285859071
-    },
     "adamwathan/workcation": {
       "star": 423,
       "created_at": "2019-06-11T19:26:02Z",
@@ -1244848,11 +1244622,6 @@
       "star": 400,
       "created_at": "2026-01-04T07:17:35Z",
       "id": 1127582842
-    },
-    "allthingsida/qscripts": {
-      "star": 400,
-      "created_at": "2019-04-10T18:06:19Z",
-      "id": 180637022
     },
     "QuorumDMS/ftp-srv": {
       "star": 400,
@@ -1263035,11 +1262804,6 @@
       "created_at": "2021-06-13T12:45:33Z",
       "id": 376541986
     },
-    "iOS17/Esign": {
-      "star": 400,
-      "created_at": "2024-05-06T19:21:08Z",
-      "id": 796871064
-    },
     "adityatelange/evil-winrm-py": {
       "star": 400,
       "created_at": "2025-04-13T10:08:02Z",
@@ -1269551,13 +1269315,6 @@
       "created_at": "2026-06-17T02:54:38Z",
       "id": 1271800796
     },
-    "Folkbench/folkbench": {
-      "star": 625,
-      "created_at": "2026-10-02T09:50:45Z",
-      "id": 1401469171,
-      "desc": "项目定位与用途:\n本项目是Folkbench生态的配套桌面客户端Folkbench Switch的源代码仓库。Folkbench平台持续对各类AI中转站进行实测评测，公开其可用率、响应耗时与价格数据。本客户端的核心用途是将用户在评测大盘中筛选出的优质中转站线路，自动写入Claude Code、Codex等AI开发工具的配置文件中，实现中转站切换与API调用的便捷管理。\n\n解决的问题:\n当前AI开发者与使用者常面临中转站质量参差不齐、手动筛选耗时且配置繁琐的痛点。各平台API的可用率、延迟与价格波动频繁，手动维护多套代理配置极易出错。本项目通过提供持续更新的实测评测数据与自动化配置工具，帮助用户快速定位高性价比、高可用的中转线路，免去手动测试与繁琐的环境变量配置过程，显著提升开发效率。\n\n使用场景:\n主要面向依赖AI编程助手与模型API的开发者、研究人员及高级用户。典型场景包括：在Claude Code、Codex等本地AI开发工具中快速切换不同中转站线路；根据实时评测数据动态调整API调用策略；在多模型兼容与费用优化需求下，批量管理并注入代理配置。适用于需要稳定访问主流大模型且追求成本控制的日常开发与测试环境。\n\n技术架构与特性:\n项目采用Tauri框架构建跨平台桌面客户端，结合Web端评测大盘实现数据联动。核心特性包括：自动解析并注入中转站配置至主流AI工具环境变量；支持多模型兼容与API Key有序回退策略；提供缓存命中率保障与费用追踪功能。客户端采用持续集成与自动化发布流程，支持macOS签名与多语言文档，以Beta版本迭代保持功能稳定。",
-      "desc_updated_at": "2026-10-21"
-    },
     "Gen-Verse/RSI-Anything": {
       "star": 491,
       "created_at": "2026-10-08T22:52:16Z",
@@ -1271546,11 +1271303,6 @@
       "star": 412,
       "created_at": "2018-02-07T02:55:22Z",
       "id": 120554479
-    },
-    "mangdangroboticsclub/mini_pupper": {
-      "star": 1144,
-      "created_at": "2021-01-15T13:02:56Z",
-      "id": 329913731
     },
     "sno-ai/sno-station-skills": {
       "star": 400,
@@ -1276678,11 +1276430,6 @@
       "star": 400,
       "created_at": "2020-03-16T13:33:07Z",
       "id": 247710440
-    },
-    "FoShmily/ai-paper-system": {
-      "star": 480,
-      "created_at": "2026-09-29T08:02:45Z",
-      "id": 1394679834
     },
     "yaojingang/GEOInflow": {
       "star": 425,
@@ -1285466,11 +1285213,6 @@
       "created_at": "2026-10-15T02:50:23Z",
       "id": 1420090343
     },
-    "NYLLON-SOFTWARE/ember-cloudflare": {
-      "star": 754,
-      "created_at": "2026-10-12T20:06:17Z",
-      "id": 1416079060
-    },
     "Gloridust/WowType": {
       "star": 501,
       "created_at": "2026-11-06T14:48:19Z",
@@ -1286131,11 +1285873,6 @@
       "star": 553,
       "created_at": "2024-11-07T11:25:45Z",
       "id": 884778513
-    },
-    "quacat748-droid/graduation-thesis-ai": {
-      "star": 405,
-      "created_at": "2026-11-03T01:04:44Z",
-      "id": 1443660199
     },
     "ngocanhnckh/renderlint": {
       "star": 401,
@@ -1287550,11 +1287287,6 @@
       "created_at": "2026-08-25T04:02:51Z",
       "id": 1345656651
     },
-    "Brainitech/Brain_Shell": {
-      "star": 401,
-      "created_at": "2026-02-17T09:18:42Z",
-      "id": 1159876704
-    },
     "phosphor-icons/core": {
       "star": 401,
       "created_at": "2022-02-28T00:36:54Z",
@@ -1287797,11 +1287529,6 @@
       "star": 433,
       "created_at": "2026-11-14T16:02:56Z",
       "id": 1457919852
-    },
-    "Rykode/GodotHub": {
-      "star": 611,
-      "created_at": "2026-07-21T12:50:49Z",
-      "id": 1307698112
     },
     "TIGER-AI-Lab/WebsiteBench": {
       "star": 435,
@@ -1294743,11 +1294470,6 @@
       "created_at": "2026-11-20T19:03:35Z",
       "id": 1465801358
     },
-    "scottsturrock/open-suite": {
-      "star": 674,
-      "created_at": "2026-10-19T03:29:08Z",
-      "id": 1425063138
-    },
     "sbiermanlytle/iioengine": {
       "star": 458,
       "created_at": "2013-04-10T03:55:08Z",
@@ -1296222,11 +1295944,6 @@
       "created_at": "2026-08-10T10:46:35Z",
       "id": 1329713712
     },
-    "wrong-nebula/forma": {
-      "star": 2054,
-      "created_at": "2026-12-02T18:09:07Z",
-      "id": 1481116531
-    },
     "MyAPIsAI/starhub": {
       "star": 453,
       "created_at": "2026-09-21T02:30:03Z",
@@ -1297423,11 +1297140,6 @@
       "star": 508,
       "created_at": "2026-02-26T12:21:36Z",
       "id": 1167551181
-    },
-    "okimesem1983/blender-ai-mcp-addon": {
-      "star": 482,
-      "created_at": "2026-12-04T15:18:15Z",
-      "id": 1483664307
     },
     "IvanMurzak/Godot-MCP": {
       "star": 400,
@@ -1299171,10 +1298883,421 @@
       "created_at": "2026-06-05T19:51:35Z",
       "id": 1260718927
     },
-    "asiuhgoneogin/fgds": {
+    "liebridunin1973/meshmuse": {
+      "star": 443,
+      "created_at": "2026-12-07T01:16:07Z",
+      "id": 1486392858
+    },
+    "wrong-nebula/sculta": {
+      "star": 2054,
+      "created_at": "2026-12-02T18:09:07Z",
+      "id": 1481116531
+    },
+    "Zafer-Liu/hivedock": {
+      "star": 418,
+      "created_at": "2026-06-05T13:16:55Z",
+      "id": 1260411304
+    },
+    "mrsibe/KnowNote": {
+      "star": 1178,
+      "created_at": "2025-12-15T11:56:42Z",
+      "id": 1116799827
+    },
+    "open-web-security/open-suite": {
+      "star": 674,
+      "created_at": "2026-10-19T03:29:08Z",
+      "id": 1425063138
+    },
+    "armory3d/armory_legacy": {
+      "star": 3311,
+      "created_at": "2015-10-29T18:27:56Z",
+      "desc": "",
+      "language": "C++",
+      "topics": [
+        "3d",
+        "blender",
+        "game-engine",
+        "haxe",
+        "rendering"
+      ],
+      "gh_desc": "3D Engine with Blender Integration",
+      "id": 45202654
+    },
+    "mangdangroboticsclub/minipupper": {
+      "star": 1144,
+      "created_at": "2021-01-15T13:02:56Z",
+      "id": 329913731
+    },
+    "fasfasfsfsafggswrgt/fasf": {
       "star": 4670,
       "created_at": "2026-04-06T20:02:21Z",
       "id": 1203185600
+    },
+    "WHU-Sigma/HyperSIGMA": {
+      "star": 400,
+      "created_at": "2024-05-09T12:11:20Z",
+      "id": 798255064
+    },
+    "PBS-Foundation/mev-boost": {
+      "star": 1439,
+      "created_at": "2021-11-17T18:55:22Z",
+      "desc": "",
+      "language": "Go",
+      "topics": [
+        "ethereum",
+        "mev",
+        "mev-boost"
+      ],
+      "gh_desc": "MEV-Boost allows Ethereum validators to source high-MEV blocks from a competitive builder marketplace",
+      "id": 429165235
+    },
+    "Rykode/GOLEM": {
+      "star": 611,
+      "created_at": "2026-07-21T12:50:49Z",
+      "id": 1307698112
+    },
+    "hokindeng/omni-reason": {
+      "star": 429,
+      "created_at": "2026-11-25T15:16:47Z",
+      "id": 1471967804
+    },
+    "EL4CTEO/rust-blender-mcp": {
+      "star": 771,
+      "created_at": "2026-12-03T19:33:16Z",
+      "id": 1482595583
+    },
+    "foqos-community/foqos": {
+      "star": 637,
+      "created_at": "2024-10-08T02:15:15Z",
+      "id": 869263252
+    },
+    "AdingApkgg/vns": {
+      "star": 400,
+      "created_at": "2024-09-02T03:47:01Z",
+      "id": 850902045
+    },
+    "eddyzzl/marvis-risk-agent": {
+      "star": 400,
+      "created_at": "2026-06-03T14:56:36Z",
+      "id": 1258413847
+    },
+    "komako-workshop/stringers": {
+      "star": 411,
+      "created_at": "2026-11-04T11:48:14Z",
+      "id": 1445587113
+    },
+    "AI-FanGe/A-MicroRobot-that-can-Rollerskate": {
+      "star": 401,
+      "created_at": "2026-11-25T10:29:04Z",
+      "id": 1471616595
+    },
+    "BathWarmth/EnFloatingView": {
+      "star": 1224,
+      "created_at": "2018-03-15T11:40:59Z",
+      "id": 125358611
+    },
+    "crytic/blockchain-security-contacts": {
+      "star": 400,
+      "created_at": "2018-08-02T18:49:05Z",
+      "id": 143333116
+    },
+    "sidharthrajaram/walle": {
+      "star": 533,
+      "created_at": "2026-12-01T21:06:56Z",
+      "id": 1479882595
+    },
+    "freedns-my/freedns": {
+      "star": 574,
+      "created_at": "2026-11-24T16:21:23Z",
+      "id": 1470430665
+    },
+    "ntriver-org/IDM-Activation-Script": {
+      "star": 7693,
+      "created_at": "2023-08-07T09:34:29Z",
+      "desc": "",
+      "language": "Batchfile",
+      "topics": [
+        "ias",
+        "idm",
+        "idm-activation-script",
+        "idm-crack",
+        "idm-trial-reset",
+        "internet-download-manager"
+      ],
+      "gh_desc": "An open source tool to activate and reset trial of Internet Download Manager",
+      "id": 675596801
+    },
+    "flowsint/flowsint": {
+      "star": 7488,
+      "created_at": "2025-01-31T15:10:41Z",
+      "desc": "项目定位与用途：\nFlowsint 是一个现代化的平台，专为网络安全分析师和调查人员设计，旨在提供基于图的可视化、灵活且可扩展的调查环境。该项目核心定位在于通过图形化界面辅助用户进行复杂的数据关联分析，支持将分散的信息整合成可视化的知识图谱。它允许用户以直观的方式探索数据关系，特别适用于需要深度挖掘线索和发现隐藏模式的网络安全调查场景，是 OSINT（开源情报）领域的重要工具。\n\n解决的问题：\n在网络安全调查和开源情报分析中，分析师常面临海量异构数据难以关联、线索碎片化以及传统文本报告缺乏直观性的痛点。Flowsint 致力于解决数据孤岛问题，通过图结构将分散的实体（如 IP、域名、用户）及其关系可视化呈现，使复杂的调查路径变得清晰可见。它解决了手动整理线索效率低、难以发现隐蔽关联的难题，帮助调查人员快速构建证据链，提升对攻击者行为模式的识别能力和调查效率。\n\n使用场景：\n该项目主要应用于网络安全事件响应、威胁情报分析、数字取证以及开源情报收集等场景。典型用户包括 SOC 分析师、威胁猎手、数字取证专家以及从事网络侦察的研究人员。当需要追踪恶意软件传播路径、分析社交网络中的异常行为、关联多个攻击指标（IOCs）或进行复杂的身份关联分析时，Flowsint 能提供直观的图形化支持，帮助团队在大量数据中快速定位关键节点和异常模式。\n\n技术架构与特性：\n基于 Python 语言开发，该项目利用图数据库或图算法技术构建核心架构，支持高度可扩展的插件机制以适应不同的调查需求。其核心特性包括现代化的可视化界面、灵活的节点与边编辑功能以及强大的数据导入导出能力。项目标签显示其专注于侦察（recon）与调查（investigation），强调对 OSINT 数据的处理能力，通过图形化交互降低技术门槛，使非编程背景的分析师也能高效利用图论方法解决复杂的网络安全问题。",
+      "language": "TypeScript",
+      "topics": [
+        "investigation",
+        "osint",
+        "python",
+        "recon"
+      ],
+      "desc_updated_at": "2026-05-06",
+      "gh_desc": "A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.",
+      "id": 925273833
+    },
+    "armory3d/armory": {
+      "star": 3992,
+      "created_at": "2017-02-06T23:03:08Z",
+      "desc": "",
+      "language": "C",
+      "topics": [
+        "3d",
+        "armorpaint",
+        "painting",
+        "texturing",
+        "tool"
+      ],
+      "gh_desc": "3D Content Creation Tools",
+      "id": 81142732
+    },
+    "HKUDS/Game-Anything": {
+      "star": 2533,
+      "created_at": "2026-12-06T05:12:35Z",
+      "id": 1485412935
+    },
+    "floens/Clover": {
+      "star": 801,
+      "created_at": "2014-04-08T13:49:24Z",
+      "id": 18559877
+    },
+    "ayangweb/EcoPaste": {
+      "star": 7251,
+      "created_at": "2024-05-31T07:52:50Z",
+      "desc": "",
+      "language": "TypeScript",
+      "topics": [
+        "application",
+        "clipboard",
+        "clipboard-manager",
+        "cross-platform",
+        "desktop-app",
+        "desktop-application",
+        "linux",
+        "macos",
+        "rust",
+        "tauri",
+        "tauri-app",
+        "windows"
+      ],
+      "gh_desc": "🎉跨平台的剪贴板管理工具 | Cross-platform clipboard management tool",
+      "id": 808503417
+    },
+    "ffind-dev/pve-ups": {
+      "star": 408,
+      "created_at": "2026-07-15T08:22:14Z",
+      "id": 1301376039
+    },
+    "MiniMax-AI/MFlashKV": {
+      "star": 1676,
+      "created_at": "2026-12-05T06:13:39Z",
+      "id": 1484365786
+    },
+    "NYLLON-SOFTWARE/ember": {
+      "star": 754,
+      "created_at": "2026-10-12T20:06:17Z",
+      "id": 1416079060
+    },
+    "atomsprout/vphone-windows": {
+      "star": 998,
+      "created_at": "2026-12-06T02:37:02Z",
+      "id": 1485318130
+    },
+    "dqev/rustorizer": {
+      "star": 405,
+      "created_at": "2026-11-30T08:33:53Z",
+      "id": 1477576675
+    },
+    "dboudreau00/Reverse-Engineering-Textbook-Labs": {
+      "star": 401,
+      "created_at": "2026-10-19T17:54:28Z",
+      "id": 1425982576
+    },
+    "AllenWalkerED/nier-reincarnation-pc": {
+      "star": 404,
+      "created_at": "2026-11-22T16:56:26Z",
+      "id": 1467780922
+    },
+    "BYTEX-TRADE/bytex": {
+      "star": 404,
+      "created_at": "2026-10-02T12:01:05Z",
+      "id": 1401628944
+    },
+    "lightarrives/ReadyAgent": {
+      "star": 411,
+      "created_at": "2026-10-16T08:34:39Z",
+      "id": 1421873631
+    },
+    "genalyu/office-cursor": {
+      "star": 411,
+      "created_at": "2026-11-21T05:26:13Z",
+      "id": 1466213016
+    },
+    "cheipstudio-cmyk/cheip-os": {
+      "star": 838,
+      "created_at": "2026-11-26T10:23:35Z",
+      "id": 1473001050
+    },
+    "infinidysk/infinidysk": {
+      "star": 401,
+      "created_at": "2026-02-25T01:54:04Z",
+      "id": 1166217118
+    },
+    "FableFlightTeam/FableFlight": {
+      "star": 401,
+      "created_at": "2026-11-13T07:29:18Z",
+      "id": 1456293672
+    },
+    "BilibiliSponsorBlock/plugin": {
+      "star": 653,
+      "created_at": "2026-12-05T08:21:46Z",
+      "id": 1484458695
+    },
+    "nichochar/ari": {
+      "star": 414,
+      "created_at": "2026-10-18T15:46:49Z",
+      "id": 1424539377
+    },
+    "AntarcticLu/pigu": {
+      "star": 401,
+      "created_at": "2026-11-05T09:04:22Z",
+      "id": 1446770360
+    },
+    "alphadl/lookahead.pytorch": {
+      "star": 401,
+      "created_at": "2019-07-25T11:15:29Z",
+      "id": 198816865
+    },
+    "FinSectech-lab/finset": {
+      "star": 404,
+      "created_at": "2026-10-02T08:33:04Z",
+      "id": 1401387347
+    },
+    "alpersamur3/asoft-ios-android": {
+      "star": 407,
+      "created_at": "2026-11-04T17:22:53Z",
+      "id": 1445975414
+    },
+    "dach6/ExaltHelper": {
+      "star": 527,
+      "created_at": "2026-10-10T06:14:15Z",
+      "id": 1412834960
+    },
+    "Raytwo/ARCropolis": {
+      "star": 400,
+      "created_at": "2020-07-21T19:51:07Z",
+      "id": 281490352
+    },
+    "Matars/gitfetch": {
+      "star": 400,
+      "created_at": "2025-10-19T22:13:38Z",
+      "id": 1079480902
+    },
+    "flagos-ai/FlagTree": {
+      "star": 400,
+      "created_at": "2025-05-16T09:22:24Z",
+      "id": 984649628
+    },
+    "cli117/antigravity-hakimi": {
+      "star": 404,
+      "created_at": "2026-11-14T17:41:52Z",
+      "id": 1458010524
+    },
+    "aliothman123/zadtop-api": {
+      "star": 776,
+      "created_at": "2026-11-04T23:04:00Z",
+      "id": 1446292974
+    },
+    "leostera/git-twig": {
+      "star": 410,
+      "created_at": "2026-11-15T11:12:07Z",
+      "id": 1458716297
+    },
+    "BlizzHacker/romarr": {
+      "star": 561,
+      "created_at": "2026-07-28T10:45:19Z",
+      "id": 1314859463
+    },
+    "soxoj/counter-osint-guide-en": {
+      "star": 400,
+      "created_at": "2022-10-01T17:44:19Z",
+      "id": 544120174
+    },
+    "haya14busa/vim-asterisk": {
+      "star": 400,
+      "created_at": "2014-11-27T16:27:27Z",
+      "id": 27233281
+    },
+    "B2BF/OpenBF2": {
+      "star": 407,
+      "created_at": "2026-10-01T11:45:41Z",
+      "id": 1399862154
+    },
+    "aporiafox/AI-Xue": {
+      "star": 446,
+      "created_at": "2026-12-04T04:57:01Z",
+      "id": 1483042315
+    },
+    "Something11235/PosterFlow-AI": {
+      "star": 453,
+      "created_at": "2026-08-09T11:05:49Z",
+      "id": 1328716193
+    },
+    "JunieXD/NextTodo": {
+      "star": 400,
+      "created_at": "2026-11-04T02:33:56Z",
+      "id": 1445072005
+    },
+    "xiaoguai009/codex-armor-toolkit": {
+      "star": 400,
+      "created_at": "2026-09-09T09:47:27Z",
+      "id": 1362493329
+    },
+    "ALEEEHU/World-Simulator": {
+      "star": 400,
+      "created_at": "2023-12-19T16:04:53Z",
+      "id": 733566298
+    },
+    "EasyDarwin/EasyPlayer-RTSP-Win": {
+      "star": 400,
+      "created_at": "2017-11-17T09:08:55Z",
+      "id": 111082566
+    },
+    "c0rdis/security-champions-playbook": {
+      "star": 400,
+      "created_at": "2017-10-10T06:35:38Z",
+      "id": 106377792
+    },
+    "NixOS/nix-installer": {
+      "star": 400,
+      "created_at": "2023-05-10T14:49:04Z",
+      "id": 639002175
+    },
+    "l984-451/Rivulet": {
+      "star": 400,
+      "created_at": "2025-12-22T14:44:54Z",
+      "id": 1121167357
+    },
+    "devgianlu/go-librespot": {
+      "star": 400,
+      "created_at": "2023-09-05T06:54:05Z",
+      "id": 687341239
+    },
+    "polang233/dsh-plugin-index": {
+      "star": 400,
+      "created_at": "2026-10-17T17:29:57Z",
+      "id": 1423577082
+    },
+    "kda2495/IPA_Downloader": {
+      "star": 406,
+      "created_at": "2025-10-24T12:16:34Z",
+      "id": 1082553491
     }
   }
 }
