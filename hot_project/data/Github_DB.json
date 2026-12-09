@@ -74784,21 +74784,6 @@
       "gh_desc": "Build and deploy Go applications",
       "id": 177010499
     },
-    "hiifeng/V2ray-for-Doprax": {
-      "star": 8333,
-      "created_at": "2022-12-28T11:34:55Z",
-      "desc": "",
-      "language": "Dockerfile",
-      "topics": [
-        "docker",
-        "doprax",
-        "v2ray",
-        "vless",
-        "vmess"
-      ],
-      "gh_desc": "The tool can install v2ray on the Doprax, including VMess and VLess protocols, it will automatically switch IP, you need to fork this projects, read readme.md and run it. Create By ifeng.",
-      "id": 582970339
-    },
     "boot2docker/boot2docker": {
       "star": 8274,
       "created_at": "2013-12-04T17:26:57Z",
@@ -191969,18 +191954,6 @@
       "gh_desc": "An open-source collection of copy-and-paste shadcn components, blocks, and templates - paired with a powerful theme generator to craft, customize, and ship faster.",
       "id": 970019043
     },
-    "vlang/ved": {
-      "star": 1475,
-      "created_at": "2019-02-23T23:08:44Z",
-      "desc": "",
-      "language": "V",
-      "topics": [
-        "text-editor",
-        "v"
-      ],
-      "gh_desc": "1 MB text editor written in V with hardware accelerated text rendering. Compiles in <1s.",
-      "id": 172273904
-    },
     "Glavin001/atom-beautify": {
       "star": 1504,
       "created_at": "2014-03-03T06:09:24Z",
@@ -263653,28 +263626,6 @@
       "gh_desc": "A C library for creating Excel XLSX files.",
       "id": 20620986
     },
-    "brycejohnston/awesome-agriculture": {
-      "star": 1834,
-      "created_at": "2018-04-25T13:44:25Z",
-      "desc": "",
-      "language": "",
-      "topics": [
-        "agricultural",
-        "agriculture",
-        "awesome",
-        "awesome-list",
-        "crop",
-        "farm",
-        "farming",
-        "gardening",
-        "grower",
-        "plants",
-        "soil",
-        "weather"
-      ],
-      "gh_desc": "Open source technology for agriculture, farming, and gardening",
-      "id": 131012870
-    },
     "m4b/bingrep": {
       "star": 1775,
       "created_at": "2017-02-26T09:21:23Z",
@@ -321476,25 +321427,6 @@
       ],
       "gh_desc": "📊 Open source visualization dashboards for OpenSearch.",
       "id": 334274317
-    },
-    "gumyr/build123d": {
-      "star": 2728,
-      "created_at": "2022-07-05T23:38:40Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "3d",
-        "3d-models",
-        "3d-printing",
-        "brep",
-        "build123d",
-        "cad",
-        "cadquery",
-        "opencascade",
-        "python"
-      ],
-      "gh_desc": "A python CAD programming library",
-      "id": 510925389
     },
     "discord/lilliput": {
       "star": 2048,
@@ -483954,24 +483886,6 @@
       "gh_desc": "Push acceptor for ephemeral and batch jobs.",
       "id": 16345015
     },
-    "gurecn/YuyanIme": {
-      "star": 3547,
-      "created_at": "2024-05-24T04:53:19Z",
-      "desc": "",
-      "language": "Kotlin",
-      "topics": [
-        "double-pinyin",
-        "ime",
-        "input-method",
-        "keyboard",
-        "pinyin",
-        "qwerty",
-        "rime",
-        "t9"
-      ],
-      "gh_desc": "语燕输入法-一款基于Rime定制开发的九键、全拼、双拼、手写、火星文等方案、支持悬浮、单手、数字行等键盘模式的中文输入法",
-      "id": 805199381
-    },
     "FossifyOrg/Gallery": {
       "star": 3532,
       "created_at": "2022-06-12T10:39:25Z",
@@ -525865,14 +525779,6 @@
       "gh_desc": "AI-Powered Python & Python-Powered AI (Python-Use)",
       "id": 961282938
     },
-    "Red-Killer/shit": {
-      "star": 3962,
-      "created_at": "2025-06-11T05:50:39Z",
-      "desc": "",
-      "language": "",
-      "topics": [],
-      "id": 1000000000
-    },
     "webpro/reveal-md": {
       "star": 3910,
       "created_at": "2013-06-24T11:49:43Z",
@@ -566382,21 +566288,6 @@
       "gh_desc": "Muzei Live Wallpaper for Android",
       "id": 16598287
     },
-    "shlinkio/shlink": {
-      "star": 5182,
-      "created_at": "2016-04-08T18:44:25Z",
-      "desc": "",
-      "language": "PHP",
-      "topics": [
-        "laminas",
-        "mezzio",
-        "php",
-        "rest-api",
-        "url-shortener"
-      ],
-      "gh_desc": "The definitive self-hosted URL shortener",
-      "id": 55801807
-    },
     "libigl/libigl": {
       "star": 5059,
       "created_at": "2014-02-21T12:10:30Z",
@@ -592148,22 +592039,6 @@
       ],
       "gh_desc": "A free and open-source inpainting & image-upscaling tool powered by webgpu and wasm on the browser。|   基于 Webgpu 技术和 wasm 技术的免费开源 inpainting & image-upscaling 工具, 纯浏览器端实现。",
       "id": 720466801
-    },
-    "lets-blade/blade": {
-      "star": 5876,
-      "created_at": "2015-06-10T03:35:49Z",
-      "desc": "",
-      "language": "Java",
-      "topics": [
-        "blade",
-        "java8",
-        "mvc-framework",
-        "netty4",
-        "restful",
-        "template-engine"
-      ],
-      "gh_desc": ":rocket: Lightning fast and elegant mvc framework for Java8",
-      "id": 37173512
     },
     "libratbag/piper": {
       "star": 5894,
@@ -712766,15 +712641,6 @@
       "gh_desc": "Rails-inspired generator system that provides scaffolding for your apps",
       "id": 5151909
     },
-    "RedByte1337/GraphSpy": {
-      "star": 1356,
-      "created_at": "2024-02-07T19:47:15Z",
-      "desc": "",
-      "language": "HTML",
-      "topics": [],
-      "gh_desc": "Initial Access and Post-Exploitation Tool for Entra ID and M365 with a browser-based GUI",
-      "id": 754306781
-    },
     "datalust/superpower": {
       "star": 1320,
       "created_at": "2016-09-01T06:29:59Z",
@@ -761692,32 +761558,6 @@
       "gh_desc": "指纹浏览器",
       "id": 1176073946
     },
-    "vpnfast/vpnfast.github.io": {
-      "star": 1309,
-      "created_at": "2022-05-18T04:36:52Z",
-      "desc": "",
-      "language": "HTML",
-      "topics": [
-        "brook",
-        "expressvpn",
-        "fanqiang",
-        "freevpn",
-        "gfw",
-        "lantern",
-        "nordvpn",
-        "pandavpn",
-        "purevpn",
-        "shadowsocks",
-        "shadowsocksr",
-        "socks5",
-        "ssr",
-        "trojan",
-        "v2ray",
-        "vpn"
-      ],
-      "gh_desc": "2026年科学上网最稳翻墙软件，几款中国好用的VPN推荐",
-      "id": 493509499
-    },
     "dongdongbh/Mindwtr": {
       "star": 1549,
       "created_at": "2025-12-08T01:12:07Z",
@@ -779925,11 +779765,6 @@
       "star": 559,
       "created_at": "2024-03-21T12:37:04Z",
       "id": 775459716
-    },
-    "ai-ng/2txt": {
-      "star": 557,
-      "created_at": "2024-04-02T06:02:29Z",
-      "id": 780770075
     },
     "dome272/Wuerstchen": {
       "star": 555,
@@ -799546,11 +799381,6 @@
       "created_at": "2018-08-08T23:31:18Z",
       "id": 144078031
     },
-    "ethereum/devp2p": {
-      "star": 1123,
-      "created_at": "2015-01-20T04:40:59Z",
-      "id": 29512034
-    },
     "spruceid/siwe": {
       "star": 1117,
       "created_at": "2021-10-19T15:02:20Z",
@@ -817707,11 +817537,6 @@
       "created_at": "2022-01-17T14:40:27Z",
       "id": 448930945
     },
-    "Ashutoshx7/VengeanceUI": {
-      "star": 979,
-      "created_at": "2025-10-15T21:03:20Z",
-      "id": 1077147593
-    },
     "damien-schneider/cuicui": {
       "star": 966,
       "created_at": "2024-04-22T22:43:32Z",
@@ -820818,11 +820643,6 @@
       "star": 885,
       "created_at": "2020-08-31T05:51:52Z",
       "id": 291626854
-    },
-    "nodes-app/swift-markdown-engine": {
-      "star": 879,
-      "created_at": "2026-04-28T09:11:50Z",
-      "id": 1223380006
     },
     "andrew-levy/swiftui-react-native": {
       "star": 878,
@@ -832272,11 +832092,6 @@
       "created_at": "2017-04-07T00:37:17Z",
       "id": 87487966
     },
-    "e621ng/e621ng": {
-      "star": 551,
-      "created_at": "2019-02-06T00:24:51Z",
-      "id": 169334303
-    },
     "deezertidal/stash-override": {
       "star": 547,
       "created_at": "2023-06-14T06:07:21Z",
@@ -839259,11 +839074,6 @@
       "star": 899,
       "created_at": "2013-06-07T19:43:19Z",
       "id": 10557569
-    },
-    "phasehq/console": {
-      "star": 900,
-      "created_at": "2023-05-30T08:11:58Z",
-      "id": 647175608
     },
     "IReaderorg/IReader": {
       "star": 896,
@@ -918316,11 +918126,6 @@
       "created_at": "2024-03-04T20:53:32Z",
       "id": 767178378
     },
-    "wirtzdan/website": {
-      "star": 549,
-      "created_at": "2019-10-05T14:54:07Z",
-      "id": 213017751
-    },
     "dabit3/gpt-travel-advisor": {
       "star": 548,
       "created_at": "2023-02-05T17:08:36Z",
@@ -923162,11 +922967,6 @@
       "star": 704,
       "created_at": "2019-02-01T09:50:24Z",
       "id": 168676565
-    },
-    "perpetual-ml/perpetual": {
-      "star": 703,
-      "created_at": "2024-05-20T14:14:55Z",
-      "id": 803330098
     },
     "LucivHuang/heimdallr-sdk": {
       "star": 688,
@@ -940753,11 +940553,6 @@
       "created_at": "2019-02-18T13:23:08Z",
       "id": 171288395
     },
-    "tanin47/tip": {
-      "star": 949,
-      "created_at": "2020-01-18T01:26:15Z",
-      "id": 234664795
-    },
     "dromara/go-view": {
       "star": 949,
       "created_at": "2022-05-04T13:27:25Z",
@@ -947487,11 +947282,6 @@
       "star": 706,
       "created_at": "2019-03-13T14:57:35Z",
       "id": 175442734
-    },
-    "TQZHR/grok2api": {
-      "star": 706,
-      "created_at": "2026-01-29T08:33:17Z",
-      "id": 1144949487
     },
     "ericjenott/Evertop": {
       "star": 706,
@@ -958182,11 +957972,6 @@
       "star": 604,
       "created_at": "2018-01-11T00:21:04Z",
       "id": 117027823
-    },
-    "Zoult/.ovpn": {
-      "star": 604,
-      "created_at": "2021-09-12T16:45:08Z",
-      "id": 405697836
     },
     "adidas/adidas-devops-maturity-framework": {
       "star": 604,
@@ -1001667,11 +1001452,6 @@
       "star": 584,
       "created_at": "2024-05-09T16:03:19Z",
       "id": 798356868
-    },
-    "exploit-development/iOS-Hacktivation-Toolkit": {
-      "star": 584,
-      "created_at": "2020-06-10T12:36:37Z",
-      "id": 271272751
     },
     "spring-attic/spring-cloud-aws": {
       "star": 584,
@@ -1048823,11 +1048603,6 @@
       "created_at": "2022-02-16T14:06:26Z",
       "id": 460030088
     },
-    "jichangzhu/JichangTuijian": {
-      "star": 565,
-      "created_at": "2023-12-03T11:11:26Z",
-      "id": 726773615
-    },
     "cymen/show-me-the-react": {
       "star": 565,
       "created_at": "2015-07-22T08:47:19Z",
@@ -1079782,11 +1079557,6 @@
       "star": 739,
       "created_at": "2021-02-24T06:42:24Z",
       "id": 341805092
-    },
-    "OfficialKango/KANGO-XMD-LITE": {
-      "star": 739,
-      "created_at": "2025-07-02T13:52:37Z",
-      "id": 1012547011
     },
     "Bridgewater/scala-notebook": {
       "star": 739,
@@ -1201990,11 +1201760,6 @@
       "created_at": "2020-03-19T22:58:04Z",
       "id": 248621570
     },
-    "vlang/vsl": {
-      "star": 401,
-      "created_at": "2019-12-03T17:04:37Z",
-      "id": 225673579
-    },
     "WooyunDota/DroidDrops": {
       "star": 401,
       "created_at": "2018-01-11T02:27:16Z",
@@ -1223725,11 +1223490,6 @@
       "created_at": "2021-01-26T07:43:13Z",
       "id": 333008721
     },
-    "xGinko/AnarchyExploitFixes": {
-      "star": 433,
-      "created_at": "2020-06-02T12:09:54Z",
-      "id": 268790960
-    },
     "open-amdocs/webrix": {
       "star": 433,
       "created_at": "2020-04-21T13:16:10Z",
@@ -1241415,11 +1241175,6 @@
       "gh_desc": "Subdomain enumeration tool",
       "id": 113704915
     },
-    "datawhalechina/llm-algo-leetcode": {
-      "star": 402,
-      "created_at": "2026-04-01T17:53:01Z",
-      "id": 1198734563
-    },
     "aakk007/RogueCleaner": {
       "star": 451,
       "created_at": "2026-07-20T13:29:44Z",
@@ -1247192,11 +1246947,6 @@
       "star": 400,
       "created_at": "2018-03-01T21:30:41Z",
       "id": 123494708
-    },
-    "rxseger/rx_tools": {
-      "star": 400,
-      "created_at": "2016-07-13T04:13:59Z",
-      "id": 63213644
     },
     "leonardochaia/dotnet-affected": {
       "star": 400,
@@ -1267632,11 +1267382,6 @@
       "created_at": "2024-11-29T10:54:35Z",
       "id": 896002676
     },
-    "ddiakopoulos/MoogLadders": {
-      "star": 400,
-      "created_at": "2012-05-16T06:23:29Z",
-      "id": 4344143
-    },
     "huhusmang/ChatGPT-Exporter": {
       "star": 400,
       "created_at": "2025-11-19T03:42:22Z",
@@ -1268086,11 +1267831,6 @@
       "star": 409,
       "created_at": "2026-10-04T17:34:30Z",
       "id": 1404677872
-    },
-    "Quincunx33/Ai-jailbreak": {
-      "star": 422,
-      "created_at": "2026-08-14T19:08:50Z",
-      "id": 1334499525
     },
     "HelixDB/helix-foundry": {
       "star": 625,
@@ -1270375,11 +1270115,6 @@
       "created_at": "2021-10-07T07:08:29Z",
       "id": 414497091
     },
-    "Fangx-AI/one-person-company-journal": {
-      "star": 400,
-      "created_at": "2026-05-14T12:58:04Z",
-      "id": 1238783354
-    },
     "cv-cat/catbus": {
       "star": 405,
       "created_at": "2026-09-27T15:19:34Z",
@@ -1270846,11 +1270581,6 @@
       "star": 400,
       "created_at": "2021-11-22T20:05:12Z",
       "id": 430849133
-    },
-    "littlektframework/littlekt": {
-      "star": 400,
-      "created_at": "2021-12-28T00:46:57Z",
-      "id": 442309478
     },
     "mlmvpn/mlmvpn_android": {
       "star": 401,
@@ -1273664,11 +1273394,6 @@
       "created_at": "2022-07-13T15:16:25Z",
       "id": 513570858
     },
-    "shlinkio/shlink-web-client": {
-      "star": 400,
-      "created_at": "2018-05-13T07:00:35Z",
-      "id": 133213463
-    },
     "ayushjain1144/trackeverything": {
       "star": 400,
       "created_at": "2026-09-17T22:01:11Z",
@@ -1275774,11 +1275499,6 @@
       "star": 400,
       "created_at": "2026-04-03T18:00:56Z",
       "id": 1200690164
-    },
-    "launchaco/logo_builder": {
-      "star": 400,
-      "created_at": "2018-05-23T05:29:36Z",
-      "id": 134517929
     },
     "prsyahmi/wic_heic": {
       "star": 400,
@@ -1283855,11 +1283575,6 @@
       "created_at": "2026-08-19T18:02:50Z",
       "id": 1339882322
     },
-    "CatCatUncle/openworkbuddy": {
-      "star": 401,
-      "created_at": "2026-08-10T08:18:25Z",
-      "id": 1329587981
-    },
     "Voxybuns/at-icons": {
       "star": 400,
       "created_at": "2026-05-26T16:17:04Z",
@@ -1285668,11 +1285383,6 @@
       "star": 400,
       "created_at": "2020-08-25T11:01:29Z",
       "id": 290191048
-    },
-    "Dodaios/ste80-humanizer": {
-      "star": 420,
-      "created_at": "2026-11-09T17:18:59Z",
-      "id": 1451662178
     },
     "emrearmagan/atlas.nvim": {
       "star": 401,
@@ -1287881,11 +1287591,6 @@
       "created_at": "2019-05-17T09:51:36Z",
       "id": 187191574
     },
-    "Vect0rZ/Quic.NET": {
-      "star": 400,
-      "created_at": "2018-11-23T14:20:42Z",
-      "id": 158842045
-    },
     "0xCoach/TaoSheng": {
       "star": 406,
       "created_at": "2026-10-24T03:39:54Z",
@@ -1288490,11 +1288195,6 @@
       ],
       "gh_desc": "Open Vision Agents by Stream. Build voice and vision agents quickly with any model or video provider. Uses Stream's edge network for ultra-low latency.",
       "id": 1036205124
-    },
-    "Dodaios/Dodaios": {
-      "star": 407,
-      "created_at": "2026-05-31T11:52:56Z",
-      "id": 1255092568
     },
     "zapier/mcp": {
       "star": 401,
@@ -1291937,11 +1291637,6 @@
       "created_at": "2026-08-22T15:40:51Z",
       "id": 1342943152
     },
-    "wcampbell0x2a/heretek": {
-      "star": 400,
-      "created_at": "2024-12-02T02:47:25Z",
-      "id": 897098639
-    },
     "UCSLabs/mailcraft": {
       "star": 478,
       "created_at": "2026-10-12T21:30:57Z",
@@ -1293054,11 +1292749,6 @@
       "language": "TypeScript",
       "topics": [],
       "id": 945579718
-    },
-    "OyadotAI/oya-browser": {
-      "star": 402,
-      "created_at": "2026-03-15T02:55:58Z",
-      "id": 1182091552
     },
     "DresdenGman/QuietFrame": {
       "star": 400,
@@ -1294677,11 +1294367,6 @@
       "star": 459,
       "created_at": "2026-11-23T13:56:56Z",
       "id": 1468836524
-    },
-    "VRF-Tech/nuvio-native-legacy": {
-      "star": 403,
-      "created_at": "2026-09-04T03:08:32Z",
-      "id": 1356646190
     },
     "matt-pulsipher/GT3-revisited": {
       "star": 402,
@@ -1296657,11 +1296342,6 @@
       "created_at": "2025-08-08T13:48:09Z",
       "id": 1034503084
     },
-    "Anil-matcha/vox-ai-motion-graphics-generator": {
-      "star": 403,
-      "created_at": "2023-11-07T05:09:46Z",
-      "id": 715417018
-    },
     "apimodels/muse-video-prompts": {
       "star": 426,
       "created_at": "2026-11-04T02:59:56Z",
@@ -1298152,11 +1297832,6 @@
       "created_at": "2025-09-20T07:42:56Z",
       "id": 1060593188
     },
-    "TongmingWu/Manga": {
-      "star": 400,
-      "created_at": "2016-10-06T11:25:47Z",
-      "id": 70147510
-    },
     "tritant/ComfyUI_MiniMax_H3_Extender": {
       "star": 400,
       "created_at": "2026-08-15T05:20:17Z",
@@ -1298928,11 +1298603,6 @@
       "created_at": "2021-01-15T13:02:56Z",
       "id": 329913731
     },
-    "fasfasfsfsafggswrgt/fasf": {
-      "star": 4670,
-      "created_at": "2026-04-06T20:02:21Z",
-      "id": 1203185600
-    },
     "WHU-Sigma/HyperSIGMA": {
       "star": 400,
       "created_at": "2024-05-09T12:11:20Z",
@@ -1298950,11 +1298620,6 @@
       ],
       "gh_desc": "MEV-Boost allows Ethereum validators to source high-MEV blocks from a competitive builder marketplace",
       "id": 429165235
-    },
-    "Rykode/GOLEM": {
-      "star": 611,
-      "created_at": "2026-07-21T12:50:49Z",
-      "id": 1307698112
     },
     "hokindeng/omni-reason": {
       "star": 429,
@@ -1298975,11 +1298640,6 @@
       "star": 400,
       "created_at": "2024-09-02T03:47:01Z",
       "id": 850902045
-    },
-    "eddyzzl/marvis-risk-agent": {
-      "star": 400,
-      "created_at": "2026-06-03T14:56:36Z",
-      "id": 1258413847
     },
     "komako-workshop/stringers": {
       "star": 411,
@@ -1299298,6 +1298958,888 @@
       "star": 406,
       "created_at": "2025-10-24T12:16:34Z",
       "id": 1082553491
+    },
+    "femto/minion-agent": {
+      "star": 400,
+      "created_at": "2025-04-19T13:13:48Z",
+      "id": 969133063
+    },
+    "guaardvark/guaardvark": {
+      "star": 401,
+      "created_at": "2026-03-11T04:47:45Z",
+      "id": 1178503769
+    },
+    "justrach/codegraff": {
+      "star": 415,
+      "created_at": "2026-06-14T14:56:23Z",
+      "id": 1269308923
+    },
+    "OpenSource03/harnss": {
+      "star": 400,
+      "created_at": "2026-02-19T04:25:02Z",
+      "id": 1161409602
+    },
+    "debpalash/VoiceStudio": {
+      "star": 124944,
+      "created_at": "2026-04-09T21:40:26Z",
+      "id": 1206390571
+    },
+    "spencermarx/open-code-review": {
+      "star": 401,
+      "created_at": "2026-01-26T11:31:59Z",
+      "id": 1142413815
+    },
+    "tanin47/programmable-tooltip": {
+      "star": 949,
+      "created_at": "2020-01-18T01:26:15Z",
+      "id": 234664795
+    },
+    "sakuraoxo-clio/weiyu-vibevideo-skills": {
+      "star": 442,
+      "created_at": "2026-12-05T17:10:52Z",
+      "id": 1484917399
+    },
+    "Gentleman-Programming/gentle-shell-gpui": {
+      "star": 548,
+      "created_at": "2026-11-06T21:43:10Z",
+      "id": 1448777132
+    },
+    "datawhalechina/hugging-infra": {
+      "star": 402,
+      "created_at": "2026-04-01T17:53:01Z",
+      "id": 1198734563
+    },
+    "spitfireuptown/datalinkx": {
+      "star": 400,
+      "created_at": "2023-11-16T02:22:52Z",
+      "id": 719365197
+    },
+    "715494637/reverse-skill": {
+      "star": 400,
+      "created_at": "2026-03-05T06:06:50Z",
+      "id": 1173221250
+    },
+    "DominikScholz/walzer": {
+      "star": 542,
+      "created_at": "2026-12-07T22:52:50Z",
+      "id": 1487695960
+    },
+    "dojo-sim/Dojo.jl": {
+      "star": 400,
+      "created_at": "2021-12-16T06:58:01Z",
+      "id": 438890605
+    },
+    "iffiX/neutrino": {
+      "star": 407,
+      "created_at": "2026-08-30T03:41:52Z",
+      "id": 1351080076
+    },
+    "sfthtdy/sh8sh": {
+      "star": 4670,
+      "created_at": "2026-04-06T20:02:21Z",
+      "id": 1203185600
+    },
+    "OfficialKango/KANGO-XMD-V3": {
+      "star": 739,
+      "created_at": "2025-07-02T13:52:37Z",
+      "id": 1012547011
+    },
+    "Freaction/Aquilum": {
+      "star": 400,
+      "created_at": "2026-07-30T18:26:18Z",
+      "id": 1317570721
+    },
+    "Crokily/pi-durable-bot": {
+      "star": 404,
+      "created_at": "2026-10-28T04:40:45Z",
+      "id": 1436606183
+    },
+    "AbrahamPaulJ/nightmare-mobile": {
+      "star": 402,
+      "created_at": "2026-09-07T10:08:28Z",
+      "id": 1360065819
+    },
+    "vercel-labs/2txt": {
+      "star": 557,
+      "created_at": "2024-04-02T06:02:29Z",
+      "id": 780770075
+    },
+    "Anil-matcha/Nano-Banana-3-API": {
+      "star": 403,
+      "created_at": "2023-11-07T05:09:46Z",
+      "id": 715417018
+    },
+    "bladejava/blade": {
+      "star": 5876,
+      "created_at": "2015-06-10T03:35:49Z",
+      "desc": "",
+      "language": "Java",
+      "topics": [
+        "blade",
+        "java8",
+        "mvc-framework",
+        "netty4",
+        "restful",
+        "template-engine"
+      ],
+      "gh_desc": ":rocket: Lightning fast and elegant mvc framework for Java8",
+      "id": 37173512
+    },
+    "ferrumclaudepilgrim/claude-code-android": {
+      "star": 400,
+      "created_at": "2026-03-19T02:36:23Z",
+      "id": 1185862164
+    },
+    "allswebtech/hoprig": {
+      "star": 430,
+      "created_at": "2026-11-14T15:18:37Z",
+      "id": 1457879608
+    },
+    "vededitor/ved-mini": {
+      "star": 1475,
+      "created_at": "2019-02-23T23:08:44Z",
+      "desc": "",
+      "language": "V",
+      "topics": [
+        "text-editor",
+        "v"
+      ],
+      "gh_desc": "1 MB text editor written in V with hardware accelerated text rendering. Compiles in <1s.",
+      "id": 172273904
+    },
+    "Rykode/Golem": {
+      "star": 611,
+      "created_at": "2026-07-21T12:50:49Z",
+      "id": 1307698112
+    },
+    "zed-0xff/ZombieBuddy": {
+      "star": 400,
+      "created_at": "2025-12-03T13:34:00Z",
+      "id": 1109202754
+    },
+    "blixvip/NullMotion": {
+      "star": 1449,
+      "created_at": "2026-09-18T18:09:18Z",
+      "id": 1376258916
+    },
+    "suyash-singh101/fast-dpdfnet": {
+      "star": 443,
+      "created_at": "2026-12-05T13:20:47Z",
+      "id": 1484701049
+    },
+    "WealthyV/openchatx-mcp": {
+      "star": 400,
+      "created_at": "2026-09-23T14:25:56Z",
+      "id": 1383604528
+    },
+    "Diizzayy/nuxt-graphql-client": {
+      "star": 400,
+      "created_at": "2022-03-03T17:38:52Z",
+      "id": 465822785
+    },
+    "librecorsa/librecorsa": {
+      "star": 401,
+      "created_at": "2026-10-14T10:05:22Z",
+      "id": 1418709028
+    },
+    "QwinkleTee/fastsh": {
+      "star": 1129,
+      "created_at": "2026-12-06T10:15:16Z",
+      "id": 1485631459
+    },
+    "Blave-TW/blave-agent": {
+      "star": 400,
+      "created_at": "2026-04-28T03:27:20Z",
+      "id": 1223137280
+    },
+    "Fangx-AI/fangxin-skills": {
+      "star": 400,
+      "created_at": "2026-05-14T12:58:04Z",
+      "id": 1238783354
+    },
+    "mrnote-ai/MRNote": {
+      "star": 1169,
+      "created_at": "2026-12-02T12:46:30Z",
+      "id": 1480724426
+    },
+    "Ashutoshxx7/VengeanceUI": {
+      "star": 979,
+      "created_at": "2025-10-15T21:03:20Z",
+      "id": 1077147593
+    },
+    "ethereum/network-specs": {
+      "star": 1123,
+      "created_at": "2015-01-20T04:40:59Z",
+      "id": 29512034
+    },
+    "werk-42/swift-markdown-engine": {
+      "star": 879,
+      "created_at": "2026-04-28T09:11:50Z",
+      "id": 1223380006
+    },
+    "getshlink/shlink": {
+      "star": 5182,
+      "created_at": "2016-04-08T18:44:25Z",
+      "desc": "",
+      "language": "PHP",
+      "topics": [
+        "laminas",
+        "mezzio",
+        "php",
+        "rest-api",
+        "url-shortener"
+      ],
+      "gh_desc": "The definitive self-hosted URL shortener",
+      "id": 55801807
+    },
+    "CatCatUncle/AijentraWork": {
+      "star": 401,
+      "created_at": "2026-08-10T08:18:25Z",
+      "id": 1329587981
+    },
+    "keptaduona/wickline": {
+      "star": 481,
+      "created_at": "2026-11-13T09:14:09Z",
+      "id": 1456390453
+    },
+    "phasehq/phase": {
+      "star": 900,
+      "created_at": "2023-05-30T08:11:58Z",
+      "id": 647175608
+    },
+    "jayaarrgh/BookOfShaders-Godot": {
+      "star": 400,
+      "created_at": "2020-03-07T06:25:18Z",
+      "id": 245580435
+    },
+    "blixvip/MotionClone": {
+      "star": 702,
+      "created_at": "2026-09-10T02:29:35Z",
+      "id": 1363431253
+    },
+    "Inverx/Reverse-Archive": {
+      "star": 413,
+      "created_at": "2026-08-26T08:54:28Z",
+      "id": 1347115329
+    },
+    "cth9191/blender-to-web": {
+      "star": 406,
+      "created_at": "2026-09-12T04:25:53Z",
+      "id": 1366940325
+    },
+    "HerRei/local-upscale": {
+      "star": 430,
+      "created_at": "2026-08-06T14:57:55Z",
+      "id": 1325381223
+    },
+    "gnoviawan/troupe": {
+      "star": 401,
+      "created_at": "2026-01-13T04:36:02Z",
+      "id": 1133241492
+    },
+    "C5H12O5/TextGO": {
+      "star": 400,
+      "created_at": "2025-09-24T08:11:59Z",
+      "id": 1063140096
+    },
+    "LootJunkieAzza/NVForever": {
+      "star": 404,
+      "created_at": "2026-10-06T17:02:47Z",
+      "id": 1407663999
+    },
+    "zhiran233/bitcoin-quantum-resilience": {
+      "star": 410,
+      "created_at": "2026-12-03T13:48:29Z",
+      "id": 1482200031
+    },
+    "kby-ai/IDCardRecognition-Android": {
+      "star": 406,
+      "created_at": "2023-06-11T08:23:32Z",
+      "id": 652144876
+    },
+    "Adewagold/nginx-server-manager": {
+      "star": 400,
+      "created_at": "2025-08-23T07:27:49Z",
+      "id": 1043123563
+    },
+    "WonderLantern/wonder-lantern-z30": {
+      "star": 431,
+      "created_at": "2026-10-08T12:20:12Z",
+      "id": 1410281462
+    },
+    "meka-im/google-trends-for-agent": {
+      "star": 430,
+      "created_at": "2026-11-25T12:20:21Z",
+      "id": 1471739272
+    },
+    "traumzip/Ounce2NX": {
+      "star": 402,
+      "created_at": "2026-12-06T01:59:27Z",
+      "id": 1485296570
+    },
+    "karmacircleCommunity/KarmaCircle": {
+      "star": 400,
+      "created_at": "2022-01-16T16:14:06Z",
+      "id": 448605691
+    },
+    "Comfy-Org/comfy-mcp": {
+      "star": 401,
+      "created_at": "2026-07-01T21:28:51Z",
+      "id": 1286514652
+    },
+    "Aditya1404Sal/wasmdroid": {
+      "star": 779,
+      "created_at": "2026-12-06T06:16:11Z",
+      "id": 1485453993
+    },
+    "GiroCrab/GiroCrab": {
+      "star": 402,
+      "created_at": "2026-11-09T19:05:27Z",
+      "id": 1451767724
+    },
+    "deadsoul44/perpetual": {
+      "star": 703,
+      "created_at": "2024-05-20T14:14:55Z",
+      "id": 803330098
+    },
+    "mahdi-y/Spotify2YoutubeMusic": {
+      "star": 400,
+      "created_at": "2025-03-06T23:46:55Z",
+      "id": 944189815
+    },
+    "Priyanshu-byte-coder/devtrack": {
+      "star": 402,
+      "created_at": "2026-05-10T05:30:20Z",
+      "id": 1234381241
+    },
+    "MaximumADHD/Roblox-Studio-Mod-Manager": {
+      "star": 400,
+      "created_at": "2015-02-02T00:12:05Z",
+      "id": 30164638
+    },
+    "gurecn/YuyanIme-android": {
+      "star": 3547,
+      "created_at": "2024-05-24T04:53:19Z",
+      "desc": "",
+      "language": "Kotlin",
+      "topics": [
+        "double-pinyin",
+        "ime",
+        "input-method",
+        "keyboard",
+        "pinyin",
+        "qwerty",
+        "rime",
+        "t9"
+      ],
+      "gh_desc": "语燕输入法-一款基于Rime定制开发的九键、全拼、双拼、手写、火星文等方案、支持悬浮、单手、数字行等键盘模式的中文输入法",
+      "id": 805199381
+    },
+    "build123d/build123d": {
+      "star": 2728,
+      "created_at": "2022-07-05T23:38:40Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [
+        "3d",
+        "3d-models",
+        "3d-printing",
+        "brep",
+        "build123d",
+        "cad",
+        "cadquery",
+        "opencascade",
+        "python"
+      ],
+      "gh_desc": "A python CAD programming library",
+      "id": 510925389
+    },
+    "shuaidaoya/FreeNodes": {
+      "star": 2300,
+      "created_at": "2025-10-10T19:38:26Z",
+      "id": 1073894367
+    },
+    "addyosmani/clarity": {
+      "star": 434,
+      "created_at": "2026-08-20T19:00:40Z",
+      "id": 1341055554
+    },
+    "CabbirdAP/Cabbird": {
+      "star": 506,
+      "created_at": "2026-11-26T09:03:30Z",
+      "id": 1472914762
+    },
+    "RitOnchain/awesome-claude-trading": {
+      "star": 2385,
+      "created_at": "2026-12-08T10:52:45Z",
+      "id": 1488329923
+    },
+    "samqin123/MoonTV": {
+      "star": 2161,
+      "created_at": "2025-06-20T03:02:45Z",
+      "id": 1005308815
+    },
+    "growingdatafoundation/awesome-agriculture": {
+      "star": 1834,
+      "created_at": "2018-04-25T13:44:25Z",
+      "desc": "",
+      "language": "",
+      "topics": [
+        "agricultural",
+        "agriculture",
+        "awesome",
+        "awesome-list",
+        "crop",
+        "farm",
+        "farming",
+        "gardening",
+        "grower",
+        "plants",
+        "soil",
+        "weather"
+      ],
+      "gh_desc": "Open source technology for agriculture, farming, and gardening",
+      "id": 131012870
+    },
+    "Covex-Code/covex-neuron": {
+      "star": 1259,
+      "created_at": "2026-12-05T14:06:06Z",
+      "id": 1484743156
+    },
+    "NVlabs/nanolize": {
+      "star": 622,
+      "created_at": "2026-12-04T16:03:58Z",
+      "id": 1483717271
+    },
+    "peroroti1973/biomewright": {
+      "star": 690,
+      "created_at": "2026-12-07T11:07:55Z",
+      "id": 1486927322
+    },
+    "bigedpauprof1983/commonvault": {
+      "star": 678,
+      "created_at": "2026-12-07T11:15:48Z",
+      "id": 1486935620
+    },
+    "yomidevs/yomitan": {
+      "star": 2991,
+      "created_at": "2023-03-04T13:40:07Z",
+      "id": 609539390
+    },
+    "brianlee0113/hire-your-mck": {
+      "star": 522,
+      "created_at": "2026-11-06T21:10:16Z",
+      "id": 1448751736
+    },
+    "MeowSecTech/sakuracat": {
+      "star": 408,
+      "created_at": "2026-06-07T04:23:18Z",
+      "id": 1261724983
+    },
+    "facebookresearch/loopmap": {
+      "star": 437,
+      "created_at": "2026-12-04T14:37:25Z",
+      "id": 1483617435
+    },
+    "neondeex/atlas-filemanager": {
+      "star": 632,
+      "created_at": "2026-11-04T03:12:56Z",
+      "id": 1445100970
+    },
+    "righrasliastif1987/quadsmith": {
+      "star": 694,
+      "created_at": "2026-12-07T11:49:18Z",
+      "id": 1486971681
+    },
+    "rufin-app/rufin": {
+      "star": 402,
+      "created_at": "2026-05-15T14:38:46Z",
+      "id": 1239881449
+    },
+    "architect9331/MaaPetit": {
+      "star": 598,
+      "created_at": "2026-11-07T05:55:48Z",
+      "id": 1449074253
+    },
+    "iqui27/nuvio-native-legacy": {
+      "star": 403,
+      "created_at": "2026-09-04T03:08:32Z",
+      "id": 1356646190
+    },
+    "bunnymarcus/nano-banana-3-api": {
+      "star": 777,
+      "created_at": "2026-12-08T20:33:54Z",
+      "id": 1489002418
+    },
+    "SIMARSINGHRAYAT/DEVELOPER-ASCEND": {
+      "star": 401,
+      "created_at": "2026-03-28T06:51:31Z",
+      "id": 1194299798
+    },
+    "orkunisitmak/banana-studio": {
+      "star": 401,
+      "created_at": "2026-10-19T13:45:48Z",
+      "id": 1425681426
+    },
+    "Visual-Studio-Code/.github": {
+      "star": 401,
+      "created_at": "2022-10-12T21:21:58Z",
+      "id": 550489658
+    },
+    "EverettFish/ip_illustration_for_yourself": {
+      "star": 401,
+      "created_at": "2026-08-07T06:55:39Z",
+      "id": 1326316542
+    },
+    "davidtakac/bura": {
+      "star": 401,
+      "created_at": "2024-03-29T12:00:12Z",
+      "id": 779255722
+    },
+    "soyjxck/dod3-recomp": {
+      "star": 401,
+      "created_at": "2026-10-03T03:24:07Z",
+      "id": 1402608128
+    },
+    "khashashin/ogi": {
+      "star": 405,
+      "created_at": "2026-02-28T01:54:24Z",
+      "id": 1168960104
+    },
+    "mylc2010/sci-translation-skill": {
+      "star": 404,
+      "created_at": "2026-10-12T15:04:15Z",
+      "id": 1415758917
+    },
+    "VoiceStudio-Labs/VoiceStudio": {
+      "star": 431,
+      "created_at": "2026-12-07T00:41:53Z",
+      "id": 1486369932
+    },
+    "r3xmax/PhantomCtx": {
+      "star": 437,
+      "created_at": "2026-06-16T11:07:55Z",
+      "id": 1271127472
+    },
+    "sylveya-com/AnarchyExploitFixes": {
+      "star": 433,
+      "created_at": "2020-06-02T12:09:54Z",
+      "id": 268790960
+    },
+    "vocoder712/OpenUtauMobile": {
+      "star": 401,
+      "created_at": "2025-10-14T14:37:26Z",
+      "id": 1076202311
+    },
+    "WangYuLin-SEU/WAPR": {
+      "star": 401,
+      "created_at": "2025-05-12T08:02:44Z",
+      "id": 981991346
+    },
+    "macronut/phantomsocks-legacy": {
+      "star": 488,
+      "created_at": "2019-11-05T04:41:53Z",
+      "id": 219659163
+    },
+    "yaoderek/littlecity.io": {
+      "star": 411,
+      "created_at": "2026-11-21T10:22:19Z",
+      "id": 1466423332
+    },
+    "RustWTM/RustWTM": {
+      "star": 453,
+      "created_at": "2026-10-19T14:44:13Z",
+      "id": 1425760656
+    },
+    "Duecki1/CalibRaw": {
+      "star": 402,
+      "created_at": "2026-07-13T19:53:20Z",
+      "id": 1299682787
+    },
+    "sqmw/desk_tidy": {
+      "star": 401,
+      "created_at": "2025-12-27T08:30:43Z",
+      "id": 1123609772
+    },
+    "dhrruvsharma/shell": {
+      "star": 404,
+      "created_at": "2026-03-05T08:23:22Z",
+      "id": 1173312353
+    },
+    "jianghao-jianghao-jianghao/newHoldem": {
+      "star": 402,
+      "created_at": "2026-11-20T14:13:10Z",
+      "id": 1465510335
+    },
+    "lmh-codes/Nrfr": {
+      "star": 402,
+      "created_at": "2026-07-05T04:57:39Z",
+      "id": 1289699521
+    },
+    "TuringSoftware/Marionette": {
+      "star": 421,
+      "created_at": "2026-11-27T01:07:33Z",
+      "id": 1473832933
+    },
+    "Vendicated/DiscordPhoenixPatcher": {
+      "star": 520,
+      "created_at": "2026-11-28T14:11:46Z",
+      "id": 1475647390
+    },
+    "google/anneal": {
+      "star": 1866,
+      "created_at": "2026-11-24T18:24:40Z",
+      "id": 1470611610
+    },
+    "GrowlyX/tailmux": {
+      "star": 473,
+      "created_at": "2026-09-28T18:26:42Z",
+      "id": 1393572105
+    },
+    "onuncapca1973/patchmind-free-api-for-blender": {
+      "star": 713,
+      "created_at": "2026-12-07T11:16:52Z",
+      "id": 1486936754
+    },
+    "necronicle/z2k": {
+      "star": 401,
+      "created_at": "2026-01-05T20:43:41Z",
+      "id": 1128566904
+    },
+    "ShivamXD6/Optimize-Windows": {
+      "star": 400,
+      "created_at": "2024-08-08T14:59:30Z",
+      "id": 839904421
+    },
+    "intrications/intent-intercept": {
+      "star": 400,
+      "created_at": "2012-05-31T11:25:46Z",
+      "id": 4506854
+    },
+    "yungSNAT/reformed-agent": {
+      "star": 529,
+      "created_at": "2026-11-09T10:47:38Z",
+      "id": 1451242298
+    },
+    "superultrainc/pods": {
+      "star": 403,
+      "created_at": "2026-11-27T18:33:39Z",
+      "id": 1474783336
+    },
+    "vlang-science/vsl": {
+      "star": 401,
+      "created_at": "2019-12-03T17:04:37Z",
+      "id": 225673579
+    },
+    "e621ng/glutamate": {
+      "star": 551,
+      "created_at": "2019-02-06T00:24:51Z",
+      "id": 169334303
+    },
+    "HSSkyBoy/NyaZygisk": {
+      "star": 506,
+      "created_at": "2025-09-07T05:42:54Z",
+      "id": 1051970236
+    },
+    "GeostatsGuy/MachineLearningDemos": {
+      "star": 400,
+      "created_at": "2024-09-24T18:27:44Z",
+      "id": 862519860
+    },
+    "alienwaregf/Cloudflare-Country-Specific-IP-Filter": {
+      "star": 400,
+      "created_at": "2025-11-29T00:32:02Z",
+      "id": 1106287532
+    },
+    "Tencent/DSpine": {
+      "star": 400,
+      "created_at": "2026-10-15T13:04:13Z",
+      "id": 1420739973
+    },
+    "KingEP/kindle_free_books": {
+      "star": 400,
+      "created_at": "2018-11-29T07:33:23Z",
+      "id": 159626163
+    },
+    "ea/lytro_unlock": {
+      "star": 400,
+      "created_at": "2023-01-21T22:11:48Z",
+      "id": 591794542
+    },
+    "opendroneid/opendroneid-core-c": {
+      "star": 400,
+      "created_at": "2019-05-14T20:32:36Z",
+      "id": 186695961
+    },
+    "tommitytom/RetroPlug": {
+      "star": 400,
+      "created_at": "2019-05-07T09:23:48Z",
+      "id": 185368230
+    },
+    "Kingjux/Venocyber-md": {
+      "star": 400,
+      "created_at": "2024-03-17T08:22:28Z",
+      "id": 773278937
+    },
+    "stardew-valley-dedicated-server/server": {
+      "star": 400,
+      "created_at": "2024-05-20T20:45:59Z",
+      "id": 803496294
+    },
+    "TelegramMessenger/Dictator": {
+      "star": 403,
+      "created_at": "2026-12-01T14:30:35Z",
+      "id": 1479429462
+    },
+    "imbbbbb/bb-cast": {
+      "star": 419,
+      "created_at": "2026-11-30T09:17:08Z",
+      "id": 1477622207
+    },
+    "LewisOrton/tailremote": {
+      "star": 433,
+      "created_at": "2026-12-02T11:33:28Z",
+      "id": 1480643791
+    },
+    "igorsyrbu/openboard": {
+      "star": 441,
+      "created_at": "2026-12-04T00:10:37Z",
+      "id": 1482823965
+    },
+    "Jestions-dev/dsh-download-server": {
+      "star": 512,
+      "created_at": "2026-11-08T05:00:18Z",
+      "id": 1449986921
+    },
+    "Vanilla-OS/ABRoot": {
+      "star": 400,
+      "created_at": "2022-11-16T13:58:15Z",
+      "id": 566825585
+    },
+    "mentalblank/GPhotos-Revanced": {
+      "star": 400,
+      "created_at": "2024-09-13T08:27:17Z",
+      "id": 856801982
+    },
+    "RizhaoCai/Awesome-FAS": {
+      "star": 400,
+      "created_at": "2019-07-29T09:08:01Z",
+      "id": 199418217
+    },
+    "Ajatt-Tools/kitsunekko-mirror": {
+      "star": 400,
+      "created_at": "2024-04-20T20:19:29Z",
+      "id": 789533046
+    },
+    "pxx917144686/Surge_iOS": {
+      "star": 400,
+      "created_at": "2025-01-04T00:06:03Z",
+      "id": 911822731
+    },
+    "kutu/pyirsdk": {
+      "star": 400,
+      "created_at": "2014-01-14T11:43:51Z",
+      "id": 15900405
+    },
+    "getshlink/shlink-web-client": {
+      "star": 400,
+      "created_at": "2018-05-13T07:00:35Z",
+      "id": 133213463
+    },
+    "LoreanXavier/WinCompositorGuard": {
+      "star": 409,
+      "created_at": "2026-12-07T13:26:06Z",
+      "id": 1487081442
+    },
+    "zhaoyang51/vpn-tizi-fanqiang": {
+      "star": 449,
+      "created_at": "2026-11-15T04:00:03Z",
+      "id": 1458424963
+    },
+    "hm21/pro_image_editor": {
+      "star": 400,
+      "created_at": "2024-01-02T15:21:19Z",
+      "id": 738163523
+    },
+    "shoui520/shoui520.github.io": {
+      "star": 400,
+      "created_at": "2021-01-18T00:01:43Z",
+      "id": 330511861
+    },
+    "EnzymeAD/Reactant.jl": {
+      "star": 400,
+      "created_at": "2024-04-06T23:14:27Z",
+      "id": 783091980
+    },
+    "jasmin-lang/jasmin": {
+      "star": 400,
+      "created_at": "2017-01-05T02:39:56Z",
+      "id": 78072136
+    },
+    "cfinke/LEGO.scad": {
+      "star": 400,
+      "created_at": "2016-07-18T19:44:36Z",
+      "id": 63632009
+    },
+    "SciML/SciMLSensitivity.jl": {
+      "star": 400,
+      "created_at": "2016-11-02T17:38:07Z",
+      "id": 72665210
+    },
+    "serizba/salad": {
+      "star": 400,
+      "created_at": "2023-11-21T08:57:31Z",
+      "id": 721531080
+    },
+    "igrigorik/http-client-hints": {
+      "star": 400,
+      "created_at": "2012-12-06T23:41:07Z",
+      "id": 7044926
+    },
+    "roboterax/Fast-RUA": {
+      "star": 416,
+      "created_at": "2026-12-03T14:48:55Z",
+      "id": 1482276329
+    },
+    "natolambert/colloquium": {
+      "star": 541,
+      "created_at": "2026-02-22T19:24:54Z",
+      "id": 1164195268
+    },
+    "treehog2/kukkiri": {
+      "star": 438,
+      "created_at": "2026-10-03T21:32:04Z",
+      "id": 1403652555
+    },
+    "ReflexioAI/reflexio": {
+      "star": 406,
+      "created_at": "2026-04-11T16:21:58Z",
+      "id": 1207957040
+    },
+    "bruceblay/materia-ui": {
+      "star": 628,
+      "created_at": "2026-12-06T18:08:40Z",
+      "id": 1486073433
+    },
+    "yzddmr6/onepluspad-2pro-macos": {
+      "star": 435,
+      "created_at": "2026-11-29T15:41:21Z",
+      "id": 1476781165
+    },
+    "LAMDA-NeSy/Lab-RoadMap": {
+      "star": 400,
+      "created_at": "2025-08-22T01:54:37Z",
+      "id": 1042420164
+    },
+    "refinec/PingFangSC": {
+      "star": 400,
+      "created_at": "2023-09-24T07:57:41Z",
+      "id": 695783466
+    },
+    "uniquechao/PandaDOS": {
+      "star": 409,
+      "created_at": "2026-07-31T06:01:34Z",
+      "id": 1317994595
     }
   }
 }
