@@ -12503,20 +12503,6 @@
       "gh_desc": "A clean web dashboard for OpenClaw. Connect your Gateway, manage agents, and ship faster. ⭐️ Star if you like it!",
       "id": 1144540234
     },
-    "liltom-eth/llama2-webui": {
-      "star": 1937,
-      "created_at": "2023-07-20T02:03:38Z",
-      "desc": "",
-      "language": "Jupyter Notebook",
-      "topics": [
-        "llama-2",
-        "llama2",
-        "llm",
-        "llm-inference"
-      ],
-      "gh_desc": "Run any Llama 2 locally with gradio UI on GPU or CPU from anywhere (Linux/Windows/Mac). Use `llama2-wrapper` as your local llama2 backend for Generative Agents/Apps.  ",
-      "id": 668513898
-    },
     "browserbase/open-operator": {
       "star": 1955,
       "created_at": "2025-01-23T23:36:18Z",
@@ -13186,31 +13172,6 @@
       ],
       "gh_desc": "End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment.",
       "id": 1003143578
-    },
-    "VoltAgent/awesome-agent-skills": {
-      "star": 29163,
-      "created_at": "2025-10-28T08:55:32Z",
-      "desc": "项目定位与用途:\n这是一个面向 Agent Skills 的精选汇总仓库，收集了 1000+、README 中标注为 1497+ 的技能条目，来源包括官方开发团队和社区贡献。它的核心定位不是提供单一工具，而是作为“技能目录/索引”，帮助用户快速查找可用于不同 AI 编码与代理工具的现成技能资源。\n\n解决的问题:\n项目主要解决现有技能仓库中批量生成、质量参差不齐的问题。README 明确强调它只收录真实工程团队实际创建和使用的 Agent Skills，避免“AI-slop generated”式内容。对用户来说，它降低了筛选成本，把分散在各处的官方与社区技能集中到一个可检索的集合中。\n\n使用场景:\n典型使用者是使用 Claude Code、Codex、Gemini CLI、Cursor、GitHub Copilot、OpenCode、Windsurf 等工具的开发者或团队。它适合在编写、调试、自动化任务或代理工作流时查找对应技能，也适合需要对比不同官方技能来源、快速引入社区实践的个人与工程团队。\n\n技术架构与特性:\n从已提供信息看，它更像一个 awesome-list 风格的开源目录，而非复杂应用系统。项目强调与多种 Agent 工具兼容，并通过表格和文档路径组织各类技能条目；内容由社区持续贡献和维护，最近提交记录也显示仍在频繁更新。其核心特性是精选、分类和可追踪来源。",
-      "language": "",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "antigravity-skills",
-        "awesome",
-        "awesome-list",
-        "awesome-lists",
-        "claude-code",
-        "claude-code-skills",
-        "claude-skills",
-        "codex-skills",
-        "cursor-skills",
-        "gemini-skills",
-        "opencode-skills",
-        "skills"
-      ],
-      "desc_updated_at": "2026-08-26",
-      "gh_desc": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
-      "id": 1084853233
     },
     "openai/symphony": {
       "star": 26289,
@@ -763104,31 +763065,6 @@
       "gh_desc": "An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.",
       "id": 1264811161
     },
-    "caliber-ai-org/ai-setup": {
-      "star": 1226,
-      "created_at": "2026-03-10T19:39:38Z",
-      "desc": "",
-      "language": "TypeScript",
-      "topics": [
-        "agent-config",
-        "ai-agents",
-        "anthropic",
-        "claude-code",
-        "claude-md",
-        "cli",
-        "codex",
-        "cursor",
-        "cursorrules",
-        "developer-tools",
-        "llm",
-        "mcp",
-        "openai",
-        "openai-codex",
-        "skills"
-      ],
-      "gh_desc": "Continuously sync your AI setups with one command. Codebase tailor suited agent skills, MCPs and config files for Claude Code, Cursor, and Codex.",
-      "id": 1178198291
-    },
     "omnimind-ai/OmniBot": {
       "star": 1953,
       "created_at": "2026-03-18T15:18:51Z",
@@ -778770,11 +778706,6 @@
       "star": 553,
       "created_at": "2026-03-09T18:14:03Z",
       "id": 1177129875
-    },
-    "RunLLM/aqueduct": {
-      "star": 517,
-      "created_at": "2022-05-27T03:07:09Z",
-      "id": 496844646
     },
     "sophgo/tpu-mlir": {
       "star": 955,
@@ -828669,11 +828600,6 @@
       "created_at": "2019-10-17T16:34:57Z",
       "id": 215838955
     },
-    "sparklost/endcord": {
-      "star": 921,
-      "created_at": "2025-01-05T16:16:19Z",
-      "id": 912455660
-    },
     "intel/AI-Playground": {
       "star": 941,
       "created_at": "2024-07-10T19:26:08Z",
@@ -840191,11 +840117,6 @@
       "star": 890,
       "created_at": "2017-06-08T09:01:40Z",
       "id": 93728759
-    },
-    "bupticybee/TexasHoldemSolverJava": {
-      "star": 910,
-      "created_at": "2019-10-28T05:40:16Z",
-      "id": 217973708
     },
     "business-science/tidyquant": {
       "star": 911,
@@ -938585,11 +938506,6 @@
       "created_at": "2018-02-18T11:54:17Z",
       "id": 121947357
     },
-    "burgessjp/ThemeSkinning": {
-      "star": 874,
-      "created_at": "2016-07-05T06:52:10Z",
-      "id": 62613029
-    },
     "utkuozbulak/pytorch-custom-dataset-examples": {
       "star": 874,
       "created_at": "2017-09-14T08:27:04Z",
@@ -1012320,11 +1012236,6 @@
       "created_at": "2015-09-28T18:19:13Z",
       "id": 43318510
     },
-    "burgessjp/MaterialDesignDemo": {
-      "star": 728,
-      "created_at": "2016-04-01T01:52:10Z",
-      "id": 55195838
-    },
     "trungdq88/github-explorer": {
       "star": 728,
       "created_at": "2016-06-23T05:01:18Z",
@@ -1069114,11 +1069025,6 @@
       "star": 702,
       "created_at": "2017-10-23T04:32:26Z",
       "id": 107932322
-    },
-    "burgessjp/GanHuoIO": {
-      "star": 702,
-      "created_at": "2016-05-21T05:53:46Z",
-      "id": 59344360
     },
     "amirsanni/Video-Call-App-NodeJS": {
       "star": 702,
@@ -1179962,11 +1179868,6 @@
       "created_at": "2020-06-19T21:20:56Z",
       "id": 273588585
     },
-    "adi1090x/battery-wallpaper": {
-      "star": 401,
-      "created_at": "2020-02-18T15:27:03Z",
-      "id": 241396261
-    },
     "AFAgarap/cnn-svm": {
       "star": 401,
       "created_at": "2017-12-06T09:36:00Z",
@@ -1220977,11 +1220878,6 @@
       "created_at": "2016-02-16T20:33:24Z",
       "id": 51867771
     },
-    "0x1CA3/AdbNet": {
-      "star": 431,
-      "created_at": "2021-07-06T20:42:12Z",
-      "id": 383593360
-    },
     "6/stopwords-json": {
       "star": 431,
       "created_at": "2014-02-01T08:08:26Z",
@@ -1257633,11 +1257529,6 @@
       "created_at": "2026-03-04T09:29:16Z",
       "id": 1172413744
     },
-    "changexbc/workbuddy-switch": {
-      "star": 440,
-      "created_at": "2026-08-16T06:24:29Z",
-      "id": 1335673673
-    },
     "andrewbenington/OpenHome": {
       "star": 406,
       "created_at": "2023-02-03T22:51:53Z",
@@ -1258889,11 +1258780,6 @@
       "star": 400,
       "created_at": "2018-12-12T20:51:25Z",
       "id": 161543383
-    },
-    "hybridops-tech/hybridops-core": {
-      "star": 401,
-      "created_at": "2026-03-01T21:20:24Z",
-      "id": 1170210268
     },
     "autonomous-ai/openharness": {
       "star": 481,
@@ -1260153,11 +1260039,6 @@
       "star": 400,
       "created_at": "2026-03-13T05:38:23Z",
       "id": 1180509657
-    },
-    "royqh1979/Dev-CPP": {
-      "star": 400,
-      "created_at": "2017-06-30T08:37:37Z",
-      "id": 95867955
     },
     "yvetteYSY/creator-agent": {
       "star": 418,
@@ -1266366,11 +1266247,6 @@
       "created_at": "2026-02-06T05:25:20Z",
       "id": 1151146214
     },
-    "syahiidkamil/Software-Engineer-AI-Agent-Atlas": {
-      "star": 401,
-      "created_at": "2025-06-14T09:53:42Z",
-      "id": 1001910659
-    },
     "Yzw202011/OmniSpace": {
       "star": 407,
       "created_at": "2026-08-23T14:36:51Z",
@@ -1269884,13 +1269760,6 @@
       "created_at": "2026-10-14T19:33:56Z",
       "id": 1419746236
     },
-    "openfilm/openfilm": {
-      "star": 421,
-      "created_at": "2026-10-04T09:29:07Z",
-      "id": 1404197626,
-      "desc": "项目定位与用途:\nOpenFilm 是一款开源的 AI 视频生成与编辑工具，旨在让编程智能体自动生成视频，并提供本地浏览器端的可视化编辑器进行人工干预与精细调整。该项目将视频制作流程转化为基于 Web 技术的工作流，用户只需通过自然语言指令即可驱动智能体生成影片，随后在内置的 Studio 编辑器中实时查看并修改画面、音频与时间轴，实现从 AI 生成到人工精修的无缝衔接。\n\n解决的问题:\n传统视频制作门槛高且依赖专业软件。OpenFilm 通过单 HTML 文件与单函数架构，消除了对重型视频框架的依赖，将视频渲染转化为浏览器原生能力。它解决了 AI 生成内容难以直接编辑、多轨道素材合成复杂以及智能体输出结果缺乏可视化调试界面的痛点，让开发者与创作者能够以极低的学习成本快速迭代视频项目。\n\n使用场景:\n适用于需要快速生成演示视频、产品宣传片或社交媒体短片的开发者与内容创作者。典型场景包括：通过编程智能体一键生成工具发布视频；在 Studio 中手动调整镜头参数、替换素材或修改时间轴；结合外部 AI 服务生成配音、音乐或图像，并导出为最终影片。适合追求高效迭代与代码化视频工作流的团队。\n\n技术架构与特性:\n项目基于 Node.js 环境运行，依赖 ffmpeg 与无头 Chromium 进行渲染与导出。核心采用单 HTML 文件架构，利用 CSS 与浏览器原生 API 实现多轨道动画与媒体合成。每个镜头由 frame 函数驱动，无需额外框架。内置 Studio 提供可视化时间轴与元素属性编辑功能，支持接入主流 AI 服务生成多模态内容，实现端到端的 AI 辅助视频管线。",
-      "desc_updated_at": "2026-10-21"
-    },
     "foo123/FILTER.js": {
       "star": 400,
       "created_at": "2011-12-23T21:04:16Z",
@@ -1270392,11 +1270261,6 @@
       "star": 412,
       "created_at": "2018-02-07T02:55:22Z",
       "id": 120554479
-    },
-    "sno-ai/sno-station-skills": {
-      "star": 400,
-      "created_at": "2026-10-01T04:18:51Z",
-      "id": 1399080579
     },
     "fif7y/dimble": {
       "star": 479,
@@ -1274357,11 +1274221,6 @@
       "star": 400,
       "created_at": "2022-06-25T03:51:38Z",
       "id": 507207091
-    },
-    "it-incubator/musicfun-react-all-stacks": {
-      "star": 400,
-      "created_at": "2025-05-20T06:42:45Z",
-      "id": 986807456
     },
     "CodelyTV/pr-size-labeler": {
       "star": 400,
@@ -1281479,11 +1281338,6 @@
       "created_at": "2023-05-25T16:31:42Z",
       "id": 645433065
     },
-    "aureth-labs/dsh-aurabot-qq": {
-      "star": 429,
-      "created_at": "2026-10-24T06:43:38Z",
-      "id": 1431897471
-    },
     "filtalgo/Filtmall-Shopping-Skill": {
       "star": 493,
       "created_at": "2026-05-28T12:02:51Z",
@@ -1282076,11 +1281930,6 @@
       "star": 716,
       "created_at": "2026-10-25T21:46:49Z",
       "id": 1433651946
-    },
-    "J3n5en/voicekey": {
-      "star": 524,
-      "created_at": "2026-10-01T04:36:06Z",
-      "id": 1399105617
     },
     "Leviidev/Henge": {
       "star": 427,
@@ -1288496,11 +1288345,6 @@
       "star": 1026,
       "created_at": "2023-07-06T17:56:09Z",
       "id": 663169815
-    },
-    "daijro/camoufox": {
-      "star": 13470,
-      "created_at": "2024-07-26T11:31:27Z",
-      "id": 834082440
     },
     "daijro/browserforge": {
       "star": 1295,
@@ -1296008,11 +1295852,6 @@
       "created_at": "2026-08-22T07:27:01Z",
       "id": 1342551565
     },
-    "KellerJordan/cifar10-airbench": {
-      "star": 400,
-      "created_at": "2024-03-20T11:20:13Z",
-      "id": 774883314
-    },
     "zed-industries/create-gpui-app": {
       "star": 400,
       "created_at": "2024-05-21T11:33:18Z",
@@ -1298810,11 +1298649,6 @@
       "created_at": "2024-08-08T14:59:30Z",
       "id": 839904421
     },
-    "intrications/intent-intercept": {
-      "star": 400,
-      "created_at": "2012-05-31T11:25:46Z",
-      "id": 4506854
-    },
     "yungSNAT/reformed-agent": {
       "star": 529,
       "created_at": "2026-11-09T10:47:38Z",
@@ -1298914,11 +1298748,6 @@
       "star": 400,
       "created_at": "2024-09-13T08:27:17Z",
       "id": 856801982
-    },
-    "RizhaoCai/Awesome-FAS": {
-      "star": 400,
-      "created_at": "2019-07-29T09:08:01Z",
-      "id": 199418217
     },
     "Ajatt-Tools/kitsunekko-mirror": {
       "star": 400,
@@ -1299825,11 +1299654,6 @@
       "created_at": "2026-11-24T09:25:59Z",
       "id": 1469926686
     },
-    "JiaboLi-GitHub/renderdoc-mcp": {
-      "star": 400,
-      "created_at": "2026-03-26T03:57:07Z",
-      "id": 1192275863
-    },
     "maobao-ai/banana3-25d-parallax": {
       "star": 816,
       "created_at": "2026-12-09T16:31:18Z",
@@ -1299934,11 +1299758,6 @@
       "star": 414,
       "created_at": "2026-12-02T12:01:09Z",
       "id": 1480672899
-    },
-    "ubugfkrn/infg": {
-      "star": 4670,
-      "created_at": "2026-04-06T20:02:21Z",
-      "id": 1203185600
     },
     "vflowjs/vflow": {
       "star": 486,
@@ -1300330,11 +1300149,6 @@
       "created_at": "2020-05-16T09:15:23Z",
       "id": 264400339
     },
-    "FrogGuaGuaGua/HighSchoolMathematics": {
-      "star": 400,
-      "created_at": "2024-03-29T16:04:32Z",
-      "id": 779343753
-    },
     "renzyxreal/WacOS": {
       "star": 400,
       "created_at": "2026-12-05T20:12:49Z",
@@ -1300543,11 +1300357,6 @@
       "created_at": "2018-06-22T23:05:47Z",
       "id": 138355381
     },
-    "SkyWarehouse/Lossless-Scaling-2026": {
-      "star": 730,
-      "created_at": "2026-06-23T01:56:21Z",
-      "id": 1277552221
-    },
     "HamRadioDude/NanoVNA-DipStick": {
       "star": 413,
       "created_at": "2026-12-06T12:46:32Z",
@@ -1300698,11 +1300507,6 @@
       "gh_desc": "Fast, Low-Memory, Easy Excel .NET helper to import/export/template spreadsheet (support Linux, Mac)",
       "id": 343591880
     },
-    "hellojuantu/image-border-optimizer": {
-      "star": 473,
-      "created_at": "2022-09-30T04:26:38Z",
-      "id": 543428520
-    },
     "wudilyy999/owndesk": {
       "star": 485,
       "created_at": "2026-10-29T17:56:56Z",
@@ -1300848,11 +1300652,6 @@
       "created_at": "2026-10-14T04:54:29Z",
       "id": 1418382875
     },
-    "mmmdbybyd/CNS": {
-      "star": 400,
-      "created_at": "2020-03-05T06:09:29Z",
-      "id": 245083161
-    },
     "InteraOne/InteraOne": {
       "star": 400,
       "created_at": "2025-07-24T05:50:01Z",
@@ -1300893,11 +1300692,6 @@
       "created_at": "2014-12-24T15:29:46Z",
       "id": 28452887
     },
-    "CustodianSpire/Lossless-Scaling-2026": {
-      "star": 1015,
-      "created_at": "2026-12-11T09:21:52Z",
-      "id": 1492447650
-    },
     "x86sim/x86sim": {
       "star": 455,
       "created_at": "2026-10-28T20:10:22Z",
@@ -1300928,11 +1300722,6 @@
       "created_at": "2022-08-27T06:23:22Z",
       "id": 529501861
     },
-    "DynamicTreesTeam/DynamicTrees": {
-      "star": 400,
-      "created_at": "2016-10-30T15:59:47Z",
-      "id": 72359398
-    },
     "SWivid/Habibi-TTS": {
       "star": 400,
       "created_at": "2026-01-21T15:59:35Z",
@@ -1300942,11 +1300731,6 @@
       "star": 400,
       "created_at": "2026-10-13T02:31:05Z",
       "id": 1416352714
-    },
-    "iamhoshino/HoshinoPatches": {
-      "star": 605,
-      "created_at": "2026-06-30T16:13:59Z",
-      "id": 1285254440
     },
     "mini-software/MiniExcel": {
       "star": 813,
@@ -1300967,6 +1300751,450 @@
       "star": 816,
       "created_at": "2026-11-25T10:08:13Z",
       "id": 1471593203
+    },
+    "VoltAgent/claude-code-skills": {
+      "star": 29163,
+      "created_at": "2025-10-28T08:55:32Z",
+      "desc": "项目定位与用途:\n这是一个面向 Agent Skills 的精选汇总仓库，收集了 1000+、README 中标注为 1497+ 的技能条目，来源包括官方开发团队和社区贡献。它的核心定位不是提供单一工具，而是作为“技能目录/索引”，帮助用户快速查找可用于不同 AI 编码与代理工具的现成技能资源。\n\n解决的问题:\n项目主要解决现有技能仓库中批量生成、质量参差不齐的问题。README 明确强调它只收录真实工程团队实际创建和使用的 Agent Skills，避免“AI-slop generated”式内容。对用户来说，它降低了筛选成本，把分散在各处的官方与社区技能集中到一个可检索的集合中。\n\n使用场景:\n典型使用者是使用 Claude Code、Codex、Gemini CLI、Cursor、GitHub Copilot、OpenCode、Windsurf 等工具的开发者或团队。它适合在编写、调试、自动化任务或代理工作流时查找对应技能，也适合需要对比不同官方技能来源、快速引入社区实践的个人与工程团队。\n\n技术架构与特性:\n从已提供信息看，它更像一个 awesome-list 风格的开源目录，而非复杂应用系统。项目强调与多种 Agent 工具兼容，并通过表格和文档路径组织各类技能条目；内容由社区持续贡献和维护，最近提交记录也显示仍在频繁更新。其核心特性是精选、分类和可追踪来源。",
+      "language": "",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity-skills",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "claude-code",
+        "claude-code-skills",
+        "claude-skills",
+        "codex-skills",
+        "cursor-skills",
+        "gemini-skills",
+        "opencode-skills",
+        "skills"
+      ],
+      "desc_updated_at": "2026-08-26",
+      "gh_desc": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+      "id": 1084853233
+    },
+    "liltom-dev/llama2-webui": {
+      "star": 1937,
+      "created_at": "2023-07-20T02:03:38Z",
+      "desc": "",
+      "language": "Jupyter Notebook",
+      "topics": [
+        "llama-2",
+        "llama2",
+        "llm",
+        "llm-inference"
+      ],
+      "gh_desc": "Run any Llama 2 locally with gradio UI on GPU or CPU from anywhere (Linux/Windows/Mac). Use `llama2-wrapper` as your local llama2 backend for Generative Agents/Apps.  ",
+      "id": 668513898
+    },
+    "sno-ai/agent-skills": {
+      "star": 400,
+      "created_at": "2026-10-01T04:18:51Z",
+      "id": 1399080579
+    },
+    "caliber-labs/ai-setup": {
+      "star": 1226,
+      "created_at": "2026-03-10T19:39:38Z",
+      "desc": "",
+      "language": "TypeScript",
+      "topics": [
+        "agent-config",
+        "ai-agents",
+        "anthropic",
+        "claude-code",
+        "claude-md",
+        "cli",
+        "codex",
+        "cursor",
+        "cursorrules",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "openai",
+        "openai-codex",
+        "skills"
+      ],
+      "gh_desc": "Continuously sync your AI setups with one command. Codebase tailor suited agent skills, MCPs and config files for Claude Code, Cursor, and Codex.",
+      "id": 1178198291
+    },
+    "hejingzhouai/geminidock": {
+      "star": 640,
+      "created_at": "2026-12-12T03:51:51Z",
+      "id": 1493468849
+    },
+    "syahiidkamil/AI-Agent-Software-Engineer-Atlas": {
+      "star": 401,
+      "created_at": "2025-06-14T09:53:42Z",
+      "id": 1001910659
+    },
+    "gogoymh/ontology-anything": {
+      "star": 480,
+      "created_at": "2026-12-06T03:33:08Z",
+      "id": 1485352195
+    },
+    "Wendystar0628/AI-All-Round-Bench": {
+      "star": 431,
+      "created_at": "2026-10-24T16:40:23Z",
+      "id": 1432384811
+    },
+    "sparklost/donacord": {
+      "star": 921,
+      "created_at": "2025-01-05T16:16:19Z",
+      "id": 912455660
+    },
+    "MBombeck/HealthLog": {
+      "star": 400,
+      "created_at": "2026-02-19T23:09:12Z",
+      "id": 1162142501
+    },
+    "daijro/camoucat": {
+      "star": 13470,
+      "created_at": "2024-07-26T11:31:27Z",
+      "id": 834082440
+    },
+    "ALittlePandaMan/mijia-desktop": {
+      "star": 421,
+      "created_at": "2026-11-08T13:54:39Z",
+      "id": 1450328168
+    },
+    "seek0999v2/Polaris": {
+      "star": 566,
+      "created_at": "2026-12-10T09:14:48Z",
+      "id": 1491065997
+    },
+    "buroa/home-ops": {
+      "star": 400,
+      "created_at": "2023-01-09T14:29:27Z",
+      "id": 586914715
+    },
+    "allfro/sploitego": {
+      "star": 400,
+      "created_at": "2012-07-07T16:25:09Z",
+      "id": 4939217
+    },
+    "istupakov/onnx-asr": {
+      "star": 400,
+      "created_at": "2025-04-10T12:34:34Z",
+      "id": 963929810
+    },
+    "aureth-labs/dsh-aurabot": {
+      "star": 429,
+      "created_at": "2026-10-24T06:43:38Z",
+      "id": 1431897471
+    },
+    "embodied-ai-nexus/Eden": {
+      "star": 401,
+      "created_at": "2026-05-10T08:44:42Z",
+      "id": 1234486953
+    },
+    "gosuda/The-Dalcom-Skills": {
+      "star": 962,
+      "created_at": "2026-10-28T02:56:15Z",
+      "id": 1436531087
+    },
+    "HeyCubit/effortless": {
+      "star": 400,
+      "created_at": "2026-10-06T01:51:25Z",
+      "id": 1406569451
+    },
+    "rinkhals-community/Rinkhals": {
+      "star": 400,
+      "created_at": "2026-05-01T20:15:06Z",
+      "id": 1226769690
+    },
+    "akalikbergenov/cyclop": {
+      "star": 400,
+      "created_at": "2026-08-04T09:21:05Z",
+      "id": 1322755678
+    },
+    "Jakeschincariol/seed-skill": {
+      "star": 401,
+      "created_at": "2026-11-01T19:51:45Z",
+      "id": 1442179828
+    },
+    "deenukhan/animation-styles": {
+      "star": 401,
+      "created_at": "2026-11-10T04:49:01Z",
+      "id": 1452215824
+    },
+    "lazypay/Archscribe": {
+      "star": 400,
+      "created_at": "2026-06-27T08:05:11Z",
+      "id": 1282022423
+    },
+    "uizze/uizze": {
+      "star": 404,
+      "created_at": "2026-07-15T16:45:22Z",
+      "id": 1301842069
+    },
+    "chaonengluo1999-prog/mmrt": {
+      "star": 2106,
+      "created_at": "2026-11-03T10:21:42Z",
+      "id": 1444126358
+    },
+    "huami1314/Facet": {
+      "star": 581,
+      "created_at": "2026-12-12T11:38:12Z",
+      "id": 1493835409
+    },
+    "xixu-me/apds": {
+      "star": 4670,
+      "created_at": "2026-04-06T20:02:21Z",
+      "id": 1203185600
+    },
+    "ShintoKosei/Opusetta": {
+      "star": 650,
+      "created_at": "2026-12-11T22:53:47Z",
+      "id": 1493270971
+    },
+    "mohammadrezwankhan/matlab-simulink-energy-lab": {
+      "star": 402,
+      "created_at": "2026-07-12T09:48:19Z",
+      "id": 1298160216
+    },
+    "electricsheephq/heartbeat2": {
+      "star": 422,
+      "created_at": "2026-10-11T16:31:30Z",
+      "id": 1414544284
+    },
+    "mixooo/Soranix": {
+      "star": 701,
+      "created_at": "2026-11-22T23:06:44Z",
+      "id": 1468070204
+    },
+    "adhiprib/humanizer-indonesia": {
+      "star": 413,
+      "created_at": "2026-10-24T05:21:12Z",
+      "id": 1431842847
+    },
+    "kyannon/gba-ds": {
+      "star": 402,
+      "created_at": "2026-10-12T17:36:45Z",
+      "id": 1415931767
+    },
+    "cadmpeg/cadmpeg": {
+      "star": 402,
+      "created_at": "2026-07-10T12:27:25Z",
+      "id": 1296477299
+    },
+    "BeatAPI/BeatDesign": {
+      "star": 401,
+      "created_at": "2026-08-20T13:03:21Z",
+      "id": 1340707757
+    },
+    "HeyRocPeng/GanHuoIO": {
+      "star": 702,
+      "created_at": "2016-05-21T05:53:46Z",
+      "id": 59344360
+    },
+    "erick-hj010/vpngate-auto-sub": {
+      "star": 694,
+      "created_at": "2026-12-09T15:29:28Z",
+      "id": 1490085785
+    },
+    "Rover1218/PixelPerch": {
+      "star": 694,
+      "created_at": "2026-12-07T09:36:26Z",
+      "id": 1486826869
+    },
+    "papapitufo/atlas": {
+      "star": 722,
+      "created_at": "2026-12-07T16:42:54Z",
+      "id": 1487328807
+    },
+    "byJoey/cfnew-node": {
+      "star": 417,
+      "created_at": "2026-12-06T21:41:00Z",
+      "id": 1486251667
+    },
+    "HeyRocPeng/ThemeSkinning": {
+      "star": 874,
+      "created_at": "2016-07-05T06:52:10Z",
+      "id": 62613029
+    },
+    "byteleaderimprove/Lossless-Scaling": {
+      "star": 502,
+      "created_at": "2026-06-23T01:56:41Z",
+      "id": 1277552468
+    },
+    "Sonic853/TTPlayer": {
+      "star": 402,
+      "created_at": "2026-09-06T23:11:34Z",
+      "id": 1359571875
+    },
+    "ETRNLIAM/GrainBrick": {
+      "star": 401,
+      "created_at": "2026-10-29T13:58:44Z",
+      "id": 1438496604
+    },
+    "MobiusQuant/MobiusDM-Console": {
+      "star": 411,
+      "created_at": "2026-11-30T09:27:22Z",
+      "id": 1477633173
+    },
+    "brunnojob/freebadges-contribution-": {
+      "star": 414,
+      "created_at": "2026-10-01T08:27:19Z",
+      "id": 1399529815
+    },
+    "100yenadmin/hermes-personal-assistant": {
+      "star": 405,
+      "created_at": "2026-10-19T13:32:19Z",
+      "id": 1425664666
+    },
+    "vishakhasadhwani/devops-ai-playbook": {
+      "star": 405,
+      "created_at": "2026-01-19T06:23:31Z",
+      "id": 1137263840
+    },
+    "zahT3/china": {
+      "star": 478,
+      "created_at": "2026-12-04T14:13:27Z",
+      "id": 1483590053
+    },
+    "brenpoly/CardboardXR": {
+      "star": 401,
+      "created_at": "2026-10-29T17:20:40Z",
+      "id": 1438737624
+    },
+    "OmooLab/AnyImage": {
+      "star": 400,
+      "created_at": "2026-09-19T12:08:35Z",
+      "id": 1377110014
+    },
+    "yym8224961/world.execute-me-ascii": {
+      "star": 404,
+      "created_at": "2026-09-26T12:25:15Z",
+      "id": 1389169246
+    },
+    "Jinfeng-Xu/Awesome-Multimodal-Recommender-Systems": {
+      "star": 404,
+      "created_at": "2024-12-27T05:45:41Z",
+      "id": 908847810
+    },
+    "SIMARSINGHRAYAT/DEVELOPER-ASCEND": {
+      "star": 407,
+      "created_at": "2026-03-28T06:51:31Z",
+      "id": 1194299798
+    },
+    "HeyRocPeng/MaterialDesignDemo": {
+      "star": 728,
+      "created_at": "2016-04-01T01:52:10Z",
+      "id": 55195838
+    },
+    "petergpt/cpp-3d-styles": {
+      "star": 935,
+      "created_at": "2026-12-11T16:31:45Z",
+      "id": 1492916537
+    },
+    "w512/Prompt-Vault": {
+      "star": 400,
+      "created_at": "2026-03-19T13:01:58Z",
+      "id": 1186272409
+    },
+    "Kilowatch/ultimate-file-manager-pro": {
+      "star": 403,
+      "created_at": "2026-06-10T08:27:10Z",
+      "id": 1264846533
+    },
+    "call-me-sensei-app/angelo": {
+      "star": 419,
+      "created_at": "2026-10-20T02:09:06Z",
+      "id": 1426394348
+    },
+    "Nai64/Nai64Patches": {
+      "star": 605,
+      "created_at": "2026-06-30T16:13:59Z",
+      "id": 1285254440
+    },
+    "TongmingWu/Manga": {
+      "star": 400,
+      "created_at": "2016-10-06T11:25:47Z",
+      "id": 70147510
+    },
+    "UmerCodez/DroidPad": {
+      "star": 400,
+      "created_at": "2024-12-27T16:10:04Z",
+      "id": 909047123
+    },
+    "CURENT/andes": {
+      "star": 400,
+      "created_at": "2016-11-07T01:04:50Z",
+      "id": 73030026
+    },
+    "nimbra-mail/desktop": {
+      "star": 617,
+      "created_at": "2026-11-20T20:45:08Z",
+      "id": 1465885819
+    },
+    "hellojuantu/InkTack": {
+      "star": 473,
+      "created_at": "2022-09-30T04:26:38Z",
+      "id": 543428520
+    },
+    "marton78/pffft": {
+      "star": 400,
+      "created_at": "2015-09-30T15:55:33Z",
+      "id": 43442583
+    },
+    "PelagicaApp/pelagica": {
+      "star": 400,
+      "created_at": "2025-12-30T20:25:30Z",
+      "id": 1125489474
+    },
+    "nomic-ai/gpt4all-datalake": {
+      "star": 400,
+      "created_at": "2023-04-20T18:29:53Z",
+      "id": 630602667
+    },
+    "ibratabian17/LyricsPlus": {
+      "star": 400,
+      "created_at": "2025-07-28T15:22:38Z",
+      "id": 1027818513
+    },
+    "librefang/librefang": {
+      "star": 400,
+      "created_at": "2026-03-12T01:12:22Z",
+      "id": 1179382423
+    },
+    "swellweb/targetBridge": {
+      "star": 400,
+      "created_at": "2026-05-14T11:30:27Z",
+      "id": 1238710992
+    },
+    "TaobaoTmall-AlgorithmProducts/wearact": {
+      "star": 403,
+      "created_at": "2026-12-08T07:44:57Z",
+      "id": 1488125728
+    },
+    "ziyuanhuishequ/release-downloader": {
+      "star": 503,
+      "created_at": "2026-11-04T08:11:23Z",
+      "id": 1445343609
+    },
+    "dumplinglab/YUDX-tool-changer": {
+      "star": 400,
+      "created_at": "2026-08-05T18:31:18Z",
+      "id": 1324369875
+    },
+    "NetFPGA/netfpga": {
+      "star": 400,
+      "created_at": "2012-04-10T19:20:39Z",
+      "id": 3986116
+    },
+    "calmcoursecover/Lossless-Scaling-Desktop": {
+      "star": 877,
+      "created_at": "2026-05-04T16:50:27Z",
+      "id": 1229056442
+    },
+    "SunnyBoy-y/LearnGraph": {
+      "star": 409,
+      "created_at": "2026-07-25T11:19:16Z",
+      "id": 1311921003
     }
   }
 }
