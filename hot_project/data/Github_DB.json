@@ -253376,25 +253376,6 @@
       "gh_desc": "Create boxes in the terminal",
       "id": 48394154
     },
-    "IBM/openapi-to-graphql": {
-      "star": 1645,
-      "created_at": "2018-09-05T18:52:16Z",
-      "desc": "",
-      "language": "TypeScript",
-      "topics": [
-        "graphql",
-        "oas-to-graphql",
-        "openapi-specification",
-        "openapi-to-graphql",
-        "rest-api",
-        "swagger",
-        "swagger-to-graphql",
-        "translation",
-        "wrapper"
-      ],
-      "gh_desc": "Translate APIs described by OpenAPI Specifications (OAS) into GraphQL",
-      "id": 147564967
-    },
     "takuseno/d3rlpy": {
       "star": 1674,
       "created_at": "2020-05-23T15:51:51Z",
@@ -381010,17 +380991,6 @@
       "gh_desc": "Semi-direct Visual Odometry",
       "id": 17672262
     },
-    "IBM/css-gridish": {
-      "star": 2222,
-      "created_at": "2018-01-23T01:39:08Z",
-      "desc": "",
-      "language": "CSS",
-      "topics": [
-        "design"
-      ],
-      "gh_desc": "Automatically build your grid design’s CSS Grid code, CSS Flexbox fallback code, Sketch artboards, and Chrome extension.",
-      "id": 118540522
-    },
     "edobashira/speech-language-processing": {
       "star": 2227,
       "created_at": "2014-07-30T20:18:53Z",
@@ -498285,20 +498255,6 @@
       "gh_desc": "快速上手AI理论及应用实战：基础知识、Transformer、NLP、ML、DL、竞赛。含大量注释及数据集，力求每一位能看懂并复现。",
       "id": 307009244
     },
-    "kuprel/min-dalle": {
-      "star": 3496,
-      "created_at": "2022-06-27T15:53:59Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "artificial-intelligence",
-        "deep-learning",
-        "pytorch",
-        "text-to-image"
-      ],
-      "gh_desc": "min(DALL·E) is a fast, minimal port of DALL·E Mini to PyTorch",
-      "id": 507972385
-    },
     "alibaba/designable": {
       "star": 3529,
       "created_at": "2021-05-25T01:51:33Z",
@@ -565868,33 +565824,6 @@
       "gh_desc": "Bootloader for macOS, Windows and Linux in UEFI and in legacy mode",
       "id": 205810121
     },
-    "Sophia-Community/SophiApp": {
-      "star": 5111,
-      "created_at": "2021-03-22T17:10:30Z",
-      "desc": "",
-      "language": "C#",
-      "topics": [
-        "22h2",
-        "23h2",
-        "debloat",
-        "debloater",
-        "debloating",
-        "gui",
-        "insider",
-        "insiders",
-        "optimization",
-        "sophia",
-        "sophiapp",
-        "tweaker",
-        "tweaking",
-        "windows",
-        "windows-10",
-        "windows-debloat",
-        "windows11"
-      ],
-      "gh_desc": ":zap: The most powerful open source tweaker on GitHub for fine-tuning Windows 10 & Windows 11",
-      "id": 350426188
-    },
     "sindresorhus/eslint-plugin-unicorn": {
       "star": 5206,
       "created_at": "2016-04-09T07:48:04Z",
@@ -571232,23 +571161,6 @@
       "topics": [],
       "gh_desc": "Customizable and privacy-conscious open-source keyboard",
       "id": 467842934
-    },
-    "XRPLF/rippled": {
-      "star": 5175,
-      "created_at": "2011-11-07T04:40:15Z",
-      "desc": "",
-      "language": "C++",
-      "topics": [
-        "blockchain",
-        "c-plus-plus",
-        "cplusplus",
-        "cryptography",
-        "xrp",
-        "xrp-ledger",
-        "xrpl"
-      ],
-      "gh_desc": "Decentralized cryptocurrency blockchain daemon implementing the XRP Ledger protocol in C++",
-      "id": 2724167
     },
     "shakacode/react_on_rails": {
       "star": 5190,
@@ -576597,28 +576509,6 @@
       ],
       "gh_desc": "a secure dotenv–from the creator of `dotenv`",
       "id": 720267554
-    },
-    "mono/SkiaSharp": {
-      "star": 5526,
-      "created_at": "2016-02-22T17:54:43Z",
-      "desc": "",
-      "language": "C#",
-      "topics": [
-        "android",
-        "cross-platform",
-        "dot-net",
-        "dotnet",
-        "graphics",
-        "hacktoberfest",
-        "ios",
-        "macos",
-        "skia",
-        "skiasharp",
-        "windows",
-        "xamarin"
-      ],
-      "gh_desc": "SkiaSharp is a cross-platform 2D graphics API for .NET platforms based on Google's Skia Graphics Library. It provides a comprehensive 2D API that can be used across mobile, server and desktop models to render images.",
-      "id": 52293126
     },
     "AnswerDotAI/nbdev": {
       "star": 5301,
@@ -646933,18 +646823,6 @@
       "gh_desc": "Vue port of shadcn-ui",
       "id": 658791894
     },
-    "stephencelis/SQLite.swift": {
-      "star": 10186,
-      "created_at": "2014-10-04T18:23:46Z",
-      "desc": "",
-      "language": "Swift",
-      "topics": [
-        "sqlite",
-        "swift"
-      ],
-      "gh_desc": "A type-safe, Swift-language layer over SQLite3.",
-      "id": 24797553
-    },
     "microsoft/vscode-copilot-chat": {
       "star": 9990,
       "created_at": "2025-06-10T16:21:19Z",
@@ -704304,23 +704182,6 @@
       "gh_desc": "hardhat deployment plugin",
       "id": 248541449
     },
-    "starknet-io/starknet.js": {
-      "star": 1260,
-      "created_at": "2021-10-18T14:48:18Z",
-      "desc": "",
-      "language": "TypeScript",
-      "topics": [
-        "ethereum",
-        "l2",
-        "starknet",
-        "starkware",
-        "zk",
-        "zk-rollup",
-        "zk-starks"
-      ],
-      "gh_desc": "JavaScript library for StarkNet",
-      "id": 418545583
-    },
     "qtumproject/qtum": {
       "star": 1211,
       "created_at": "2017-03-03T08:17:11Z",
@@ -757384,16 +757245,6 @@
       "gh_desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        garrytan /\n\n      gstack  \n\n    \n      Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
       "id": 1179264259
     },
-    "Egonex-AI/Understand-Anything": {
-      "star": 67015,
-      "created_at": "2026-03-15T02:30:51Z",
-      "desc": "项目定位与用途：Understand Anything 是一个开源项目，核心目标是把任意代码库、知识库或文档转成可交互的知识图谱，方便用户浏览、搜索并向其提问。README 明确写到它“Turn any codebase, knowledge base, or docs into an interactive knowledge graph”，并强调可配合 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等工具使用，定位偏向帮助开发者快速理解复杂项目。\n\n解决的问题：该项目主要解决“接手陌生大代码库时不知道从哪里开始”的问题。README 直接举例，一个 200,000 行的代码库会让新人难以建立整体认知，而传统阅读方式往往只能看到局部信息。Understand Anything 通过知识图谱把结构、关联和上下文组织起来，帮助用户更快理解项目全貌，降低上手成本，并支持在探索过程中继续搜索和提问。\n\n使用场景：典型场景包括新团队成员快速熟悉大型代码库、维护人员梳理复杂依赖关系，以及阅读大量文档或知识库时建立结构化理解。根据 README，它也适用于“codebase、knowledge base、docs”三类内容，因此既可用于软件工程场景，也可用于内部知识整理或资料检索。目标用户主要是开发者、技术写作者以及需要快速掌握复杂信息的人。\n\n技术架构与特性：已提供信息显示它是一个开源项目，并被描述为 Claude Code 插件，且兼容 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等多种 AI 工具。README 还提到支持交互式知识图谱、可探索、可搜索、可提问，并提供 Quick Start、Live Demo 和 MIT 许可证等信息。除此之外，当前摘录未给出更完整的实现细节，因此技术栈与内部架构只能保守确认到这些层面。",
-      "language": "TypeScript",
-      "topics": [],
-      "desc_updated_at": "2026-06-27",
-      "gh_desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Egonex-AI /\n\n      Understand-Anything  \n\n    \n      Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-      "id": 1182081931
-    },
     "OpenCut-app/OpenCut": {
       "star": 79587,
       "created_at": "2025-06-22T08:02:17Z",
@@ -758723,34 +758574,6 @@
       ],
       "gh_desc": "A JavaScript CPU trace analysis tool for agents and humans",
       "id": 127292967
-    },
-    "inkeep/open-knowledge": {
-      "star": 3162,
-      "created_at": "2026-06-03T11:12:40Z",
-      "desc": "项目定位与用途：OpenKnowledge 是一个美观的 AI 原生 Markdown 编辑器和 LLM Wiki，面向知识库、技术规格、笔记和第二大脑场景。它可直接打开本地已有的 markdown/mdx 文件夹，也支持从模板快速起步，帮助用户在同一工具中完成编辑、组织、检索与 AI 协作。根据已给信息，它兼具桌面端与网页端体验，强调“像 Notion 和 VSCode 的结合”。\n\n解决的问题：该项目主要解决 Markdown 知识内容分散、编辑体验割裂，以及人与 AI 协作成本高的问题。它把文件编辑、知识链接、搜索与 agent 能力整合在一起，使知识库不仅能被人浏览和维护，也能被 Claude、Codex 等工具直接参与编辑与检索。信息中未提供更具体的性能指标或对比数据，因此这里只能保守概括为提升知识管理与 AI 协作效率。\n\n使用场景：典型场景包括个人第二大脑、团队知识库、LLM Wiki、工程规格文档和可视化报告撰写。目标用户可包括习惯使用 Markdown/MDX 的开发者、维护 Obsidian vault 或代码仓库文档的人，以及希望把 Claude、Codex、Cursor 等接入知识库流程的团队。它也适合需要在终端、桌面应用或浏览器中切换工作的用户。\n\n技术架构与特性：从 README 摘录看，OpenKnowledge 提供 macOS 桌面应用与 web UI，Linux、Windows 和 Intel Mac 可通过 CLI 作为本地网页应用运行。核心特性包括真 WYSIWYG Markdown 编辑、文件导航、搜索、标签页、图谱式 wiki 链接视图、内置 TUI，以及通过 MCP、skills 和 agentic search 支持 LLM Wikis 和知识图谱。另有团队共享、Git/GitHub 自动同步、可嵌入 HTML 与富组件等能力。",
-      "language": "TypeScript",
-      "topics": [
-        "2nd-brain",
-        "agent-skills",
-        "claude",
-        "codex",
-        "docs",
-        "knowledge-base",
-        "knowledge-management",
-        "llm",
-        "llm-wiki",
-        "markdown",
-        "markdown-editor",
-        "md",
-        "mdx",
-        "notes",
-        "pkm",
-        "second-brain",
-        "skills"
-      ],
-      "desc_updated_at": "2026-06-14",
-      "gh_desc": "Beautiful, AI-native markdown editor and LLM Wiki",
-      "id": 1258203278
     },
     "CoreBunch/Instatic": {
       "star": 6487,
@@ -770422,11 +770245,6 @@
       "created_at": "2026-03-17T17:16:38Z",
       "id": 1184530491
     },
-    "atlassdk/atlas": {
-      "star": 515,
-      "created_at": "2017-03-21T17:31:43Z",
-      "id": 85733285
-    },
     "firecrawl/web-agent": {
       "star": 1144,
       "created_at": "2026-03-27T21:25:42Z",
@@ -771111,11 +770929,6 @@
       "star": 581,
       "created_at": "2025-11-08T18:16:13Z",
       "id": 1092492342
-    },
-    "aeonfun/aeon": {
-      "star": 580,
-      "created_at": "2026-03-04T19:44:49Z",
-      "id": 1172886754
     },
     "omnuron/omniclaw": {
       "star": 574,
@@ -788185,11 +787998,6 @@
       "star": 1158,
       "created_at": "2018-05-22T00:51:39Z",
       "id": 134340876
-    },
-    "dzzzzzy/Nestjs-Learning": {
-      "star": 1118,
-      "created_at": "2018-05-10T14:59:52Z",
-      "id": 132916053
     },
     "BenLorantfy/nestjs-zod": {
       "star": 1102,
@@ -834604,11 +834412,6 @@
       "created_at": "2016-12-08T05:10:43Z",
       "id": 75905215
     },
-    "MicrosoftDocs/power-platform": {
-      "star": 509,
-      "created_at": "2019-11-05T15:43:39Z",
-      "id": 219781945
-    },
     "Azure/login": {
       "star": 538,
       "created_at": "2019-09-25T08:50:18Z",
@@ -841649,11 +841452,6 @@
       "star": 816,
       "created_at": "2019-07-05T08:18:55Z",
       "id": 195369404
-    },
-    "sinavm/sinavm": {
-      "star": 840,
-      "created_at": "2025-02-18T09:52:40Z",
-      "id": 934721960
     },
     "joshsymonds/nix-config": {
       "star": 830,
@@ -850502,11 +850300,6 @@
       "created_at": "2018-08-02T20:29:44Z",
       "id": 143342045
     },
-    "MicrosoftDocs/powerapps-docs": {
-      "star": 592,
-      "created_at": "2017-11-09T19:58:45Z",
-      "id": 110160116
-    },
     "DjangoCRM/django-crm": {
       "star": 608,
       "created_at": "2024-06-23T13:13:53Z",
@@ -854212,11 +854005,6 @@
       "created_at": "2018-03-25T21:19:51Z",
       "id": 126741221
     },
-    "utilityai/llama-cpp-rs": {
-      "star": 619,
-      "created_at": "2023-12-27T17:25:42Z",
-      "id": 736360890
-    },
     "oracle/oci-cli": {
       "star": 648,
       "created_at": "2016-11-04T04:49:14Z",
@@ -854261,11 +854049,6 @@
       "star": 623,
       "created_at": "2020-08-15T07:01:30Z",
       "id": 287695634
-    },
-    "inkfoundation/ink-web-app": {
-      "star": 635,
-      "created_at": "2025-01-30T17:07:36Z",
-      "id": 924797586
     },
     "hellowind777/helloagents": {
       "star": 646,
@@ -890030,11 +889813,6 @@
       "star": 1067,
       "created_at": "2016-08-04T09:29:21Z",
       "id": 64921755
-    },
-    "IBM/MAX-Image-Resolution-Enhancer": {
-      "star": 1040,
-      "created_at": "2019-03-19T16:51:25Z",
-      "id": 176559063
     },
     "zhuzilin/ring-flash-attention": {
       "star": 1039,
@@ -942582,11 +942360,6 @@
       "star": 1033,
       "created_at": "2011-07-06T19:20:43Z",
       "id": 2008376
-    },
-    "trotsky1997/MathBlackBox": {
-      "star": 1033,
-      "created_at": "2024-06-13T06:21:58Z",
-      "id": 814499551
     },
     "btrask/stronglink": {
       "star": 1033,
@@ -1020838,11 +1020611,6 @@
       "created_at": "2014-07-10T00:02:21Z",
       "id": 21672939
     },
-    "starknet-io/starknet-website": {
-      "star": 632,
-      "created_at": "2022-11-08T12:52:53Z",
-      "id": 563355926
-    },
     "ktap/ktap": {
       "star": 632,
       "created_at": "2013-01-17T09:32:12Z",
@@ -1080228,11 +1079996,6 @@
       "created_at": "2016-11-25T15:46:59Z",
       "id": 74770697
     },
-    "MichaelSolati/geofirestore-js": {
-      "star": 507,
-      "created_at": "2018-03-11T07:49:32Z",
-      "id": 124734843
-    },
     "nx10/httpgd": {
       "star": 507,
       "created_at": "2020-05-18T17:54:42Z",
@@ -1110164,11 +1109927,6 @@
       "created_at": "2026-03-23T15:20:22Z",
       "id": 1189694983
     },
-    "GizClaw/flowcraft": {
-      "star": 484,
-      "created_at": "2026-04-14T07:49:44Z",
-      "id": 1210223349
-    },
     "arnabbagxd/Brand-building-skills": {
       "star": 450,
       "created_at": "2026-06-11T06:12:55Z",
@@ -1111628,11 +1111386,6 @@
       "star": 491,
       "created_at": "2019-08-06T21:22:20Z",
       "id": 200926208
-    },
-    "astronomer/astronomer": {
-      "star": 490,
-      "created_at": "2018-01-15T21:09:14Z",
-      "id": 117595674
     },
     "fluent/helm-charts": {
       "star": 470,
@@ -1115972,11 +1115725,6 @@
       "created_at": "2017-03-03T21:55:21Z",
       "id": 83845012
     },
-    "directus/rstore": {
-      "star": 434,
-      "created_at": "2025-01-03T13:56:38Z",
-      "id": 911642373
-    },
     "profilecity/vidur": {
       "star": 428,
       "created_at": "2024-06-13T17:21:00Z",
@@ -1117297,11 +1117045,6 @@
       "created_at": "2025-05-14T20:05:14Z",
       "id": 983717795
     },
-    "Optane002/ZPhisher": {
-      "star": 421,
-      "created_at": "2020-10-22T18:58:08Z",
-      "id": 306432653
-    },
     "mrusme/reader": {
       "star": 409,
       "created_at": "2022-02-20T00:34:07Z",
@@ -1117471,11 +1117214,6 @@
       "star": 409,
       "created_at": "2025-12-10T07:02:48Z",
       "id": 1113577240
-    },
-    "GuanhuaYe/codex-tmux-scroll": {
-      "star": 401,
-      "created_at": "2026-06-09T11:38:48Z",
-      "id": 1263914195
     },
     "mgree/ffs": {
       "star": 495,
@@ -1119006,11 +1118744,6 @@
       "created_at": "2026-03-18T12:28:01Z",
       "id": 1185283077
     },
-    "NeoLi00/memX": {
-      "star": 469,
-      "created_at": "2026-05-08T08:27:34Z",
-      "id": 1232750479
-    },
     "andrew-shwetzer/career-ops-plugin-do-not-fork-currently-updating-v2-": {
       "star": 460,
       "created_at": "2026-04-06T04:48:56Z",
@@ -1119210,11 +1118943,6 @@
       "star": 477,
       "created_at": "2023-05-11T18:58:54Z",
       "id": 639580679
-    },
-    "LeonGaoHaining/opencowork": {
-      "star": 472,
-      "created_at": "2026-03-28T16:38:45Z",
-      "id": 1194655729
     },
     "ritik-prog/n8n-automation-templates-5000": {
       "star": 461,
@@ -1122471,11 +1122199,6 @@
       "created_at": "2024-09-18T11:20:40Z",
       "id": 859263991
     },
-    "Jandsome/CCKM": {
-      "star": 477,
-      "created_at": "2025-04-18T09:23:24Z",
-      "id": 968546706
-    },
     "DLLXW/objectDetectionDatasets": {
       "star": 476,
       "created_at": "2020-09-19T11:29:13Z",
@@ -1123495,11 +1123218,6 @@
       "star": 476,
       "created_at": "2022-02-12T19:36:23Z",
       "id": 458620980
-    },
-    "a9876543245/DEEPFOLD-SOLVER": {
-      "star": 476,
-      "created_at": "2026-04-22T09:27:41Z",
-      "id": 1217851213
     },
     "asadahimeka/pixiv-viewer-app": {
       "star": 473,
@@ -1139195,11 +1138913,6 @@
       "created_at": "2025-10-03T21:15:44Z",
       "id": 1069387436
     },
-    "deepagent-ltd/deepagent-code": {
-      "star": 417,
-      "created_at": "2026-06-23T12:41:42Z",
-      "id": 1278071262
-    },
     "jfernandez/mdserve": {
       "star": 415,
       "created_at": "2025-09-22T04:15:44Z",
@@ -1147761,11 +1147474,6 @@
       "created_at": "2017-11-03T10:55:40Z",
       "id": 109385349
     },
-    "openwallet-foundation/acapy": {
-      "star": 488,
-      "created_at": "2019-06-24T18:12:14Z",
-      "id": 193556007
-    },
     "taibeled/JetLagHideAndSeek": {
       "star": 488,
       "created_at": "2025-01-26T21:05:50Z",
@@ -1148215,11 +1147923,6 @@
       "star": 449,
       "created_at": "2018-07-18T13:42:52Z",
       "id": 141440350
-    },
-    "IBM/mac-ibm-enrollment-app": {
-      "star": 449,
-      "created_at": "2018-10-17T19:55:09Z",
-      "id": 153515504
     },
     "flcontainers/guacamole": {
       "star": 449,
@@ -1153315,11 +1153018,6 @@
       "star": 428,
       "created_at": "2018-12-15T03:48:26Z",
       "id": 161867312
-    },
-    "sinavm/SVM": {
-      "star": 428,
-      "created_at": "2025-05-02T11:32:47Z",
-      "id": 976588569
     },
     "brigand/babel-plugin-flow-react-proptypes": {
       "star": 428,
@@ -1171930,11 +1171628,6 @@
       "created_at": "2015-12-10T21:11:36Z",
       "id": 47787689
     },
-    "IBM/nicedoc.io": {
-      "star": 473,
-      "created_at": "2018-12-26T08:40:02Z",
-      "id": 163157146
-    },
     "theeko74/pdfc": {
       "star": 473,
       "created_at": "2017-03-06T23:11:59Z",
@@ -1183650,11 +1183343,6 @@
       "created_at": "2011-10-08T15:16:53Z",
       "id": 2538582
     },
-    "solo-xin/SOLO-Builders": {
-      "star": 473,
-      "created_at": "2026-05-07T09:07:20Z",
-      "id": 1231764379
-    },
     "differentrain/Delapp": {
       "star": 473,
       "created_at": "2023-05-17T17:48:18Z",
@@ -1188484,11 +1188172,6 @@
       "star": 489,
       "created_at": "2021-10-17T04:20:28Z",
       "id": 418017082
-    },
-    "yourdadisco/hotspot_analysis": {
-      "star": 489,
-      "created_at": "2026-04-19T11:35:29Z",
-      "id": 1215027194
     },
     "hyunbinseo/holidays-kr": {
       "star": 489,
@@ -1200834,11 +1200517,6 @@
       "star": 447,
       "created_at": "2020-07-23T10:06:44Z",
       "id": 281916889
-    },
-    "paohaijiao/jquick-java": {
-      "star": 447,
-      "created_at": "2025-06-21T14:43:20Z",
-      "id": 1006121948
     },
     "netzpirat/openclaw-trading-agent": {
       "star": 447,
@@ -1219740,11 +1219418,6 @@
       "created_at": "2022-06-16T06:06:14Z",
       "id": 504032359
     },
-    "erthorpabar/pabar_agent_runtime": {
-      "star": 485,
-      "created_at": "2026-05-31T05:56:19Z",
-      "id": 1254889363
-    },
     "heiehiehi/XinghuisamaBlogs": {
       "star": 485,
       "created_at": "2026-04-27T06:42:48Z",
@@ -1233205,11 +1232878,6 @@
       "created_at": "2014-11-20T23:19:14Z",
       "id": 26936578
     },
-    "kepengxu/RealRep": {
-      "star": 492,
-      "created_at": "2025-12-02T13:04:36Z",
-      "id": 1108442184
-    },
     "IceClear/CLIP-IQA": {
       "star": 492,
       "created_at": "2022-07-14T06:50:27Z",
@@ -1236336,11 +1236004,6 @@
       "star": 400,
       "created_at": "2011-10-05T19:13:34Z",
       "id": 2521416
-    },
-    "dormitory219/ChatKit": {
-      "star": 400,
-      "created_at": "2016-03-31T10:38:59Z",
-      "id": 55142591
     },
     "mvantellingen/localshop": {
       "star": 400,
@@ -1249726,11 +1249389,6 @@
       "gh_desc": "🔥 Insanely fast native C++, Swift or Kotlin modules with a statically compiled binding layer to JSI",
       "id": 814092544
     },
-    "GamePhanesStudio/GamePhanes": {
-      "star": 527,
-      "created_at": "2026-08-21T02:57:42Z",
-      "id": 1341340606
-    },
     "daimon3332/OutlookRegister": {
       "star": 683,
       "created_at": "2026-07-23T12:38:50Z",
@@ -1251842,11 +1251500,6 @@
       "created_at": "2022-09-05T16:29:27Z",
       "id": 532978667
     },
-    "voyag-commits/Open-Source-Astra-Alternative": {
-      "star": 547,
-      "created_at": "2026-05-25T05:49:36Z",
-      "id": 1248859071
-    },
     "Farama-Foundation/Shimmy": {
       "star": 471,
       "created_at": "2022-10-06T21:24:05Z",
@@ -1253296,11 +1252949,6 @@
       "created_at": "2021-10-04T21:37:48Z",
       "id": 413590596
     },
-    "IatomicreactorI/FOVEA": {
-      "star": 426,
-      "created_at": "2026-05-07T09:40:59Z",
-      "id": 1231792772
-    },
     "anysearch-team/anysearch-dsh": {
       "star": 403,
       "created_at": "2026-08-13T15:10:10Z",
@@ -1253366,36 +1253014,6 @@
       "created_at": "2018-01-03T16:54:14Z",
       "id": 116160820
     },
-    "spec-kitty/spec-kitty": {
-      "star": 1452,
-      "created_at": "2025-10-09T12:29:47Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "agentic-coding",
-        "ai-agents",
-        "ai-coding-workflow",
-        "ai-development-dashboard",
-        "ai-jira",
-        "ai-progress-tracking",
-        "claude-code",
-        "code-workflow",
-        "coding-agent-orchestration",
-        "cursor-agent",
-        "development-kanban",
-        "gemini-cli",
-        "github-copilot",
-        "kanban-workflow",
-        "multi-agent-support",
-        "spec-driven-development",
-        "spec-workflow-automation",
-        "structured-development",
-        "teams",
-        "windsurf"
-      ],
-      "gh_desc": "Spec-Driven Development for serious software developers. Spec Coding with with Claude, Cursor, Gemini, Codex. Kanban dashboard, git worktrees, auto-merge and more.",
-      "id": 1072945981
-    },
     "vastsa/PI-Desktop": {
       "star": 824,
       "created_at": "2023-03-22T14:23:39Z",
@@ -1253427,11 +1253045,6 @@
       "star": 419,
       "created_at": "2026-08-13T13:36:57Z",
       "id": 1333156486
-    },
-    "zeraix/zeraix": {
-      "star": 400,
-      "created_at": "2026-07-14T03:12:28Z",
-      "id": 1299952233
     },
     "james-see/ltx-video-mac": {
       "star": 400,
@@ -1253722,11 +1253335,6 @@
       "star": 419,
       "created_at": "2026-06-23T03:07:25Z",
       "id": 1277597194
-    },
-    "IatomicreactorI/CSGOTrading": {
-      "star": 541,
-      "created_at": "2025-12-30T06:33:11Z",
-      "id": 1125102409
     },
     "chrissotraidis/kartpad": {
       "star": 402,
@@ -1255873,11 +1255481,6 @@
       "created_at": "2026-05-02T13:30:32Z",
       "id": 1227290349
     },
-    "pis10/TraceSurface": {
-      "star": 400,
-      "created_at": "2026-08-07T01:56:16Z",
-      "id": 1326089811
-    },
     "radleylewis/zsh": {
       "star": 400,
       "created_at": "2026-05-14T00:44:19Z",
@@ -1257456,11 +1257059,6 @@
       "star": 917,
       "created_at": "2025-01-13T18:33:55Z",
       "id": 916252207
-    },
-    "Iwtbs27/collab-agent": {
-      "star": 405,
-      "created_at": "2026-08-28T11:05:25Z",
-      "id": 1349514211
     },
     "Will-hxw/drawio-diagram-builder": {
       "star": 403,
@@ -1261841,11 +1261439,6 @@
       "created_at": "2026-08-07T15:30:20Z",
       "id": 1326836323
     },
-    "sxwangsxwang1/chatpassport": {
-      "star": 504,
-      "created_at": "2026-08-26T16:42:22Z",
-      "id": 1347568509
-    },
     "HelpCode-ai/anythingmcp": {
       "star": 440,
       "created_at": "2026-02-28T12:01:26Z",
@@ -1265319,11 +1264912,6 @@
       "created_at": "2026-10-05T08:57:44Z",
       "id": 1405454424
     },
-    "2b-t/linux-realtime": {
-      "star": 400,
-      "created_at": "2022-03-30T20:33:15Z",
-      "id": 476042347
-    },
     "moguzbulbul/blueprint-animation": {
       "star": 408,
       "created_at": "2026-09-27T21:48:33Z",
@@ -1265764,13 +1265352,6 @@
       "created_at": "2026-09-08T05:07:25Z",
       "id": 1360946079
     },
-    "nightly-labs/openbot": {
-      "star": 417,
-      "created_at": "2026-08-12T21:32:03Z",
-      "id": 1332461149,
-      "desc": "项目定位与用途:\nOpenBot是一款本地优先的桌面端工作区，专为持久化AI智能体协作设计。它通过统一界面集成Codex、Claude Code、Grok、Gemini、Cursor及Cline等多种AI工具，为每个智能体分配独立的工作空间与对话记录。项目旨在提供本地消息队列、文件传输、内置浏览器及智能体间通信功能，使用户能在单一桌面应用中高效管理并调度多个AI助手，实现跨平台AI能力的集中化与持久化运行。\n\n解决的问题:\n当前AI工具生态分散，各平台独立运行且对话上下文易丢失，用户难以在本地统一调度多模型协作。OpenBot通过本地优先架构解决上下文碎片化与跨平台管理割裂的痛点，提供持久化会话与独立工作区，避免云端依赖导致的数据隐私风险。同时，其内置队列管理与自动上下文压缩机制，有效缓解长线程消耗模型窗口的问题，保障复杂任务链的稳定执行与智能体间的无缝协同。\n\n使用场景:\n适用于依赖多AI工具进行开发、自动化任务与复杂研究的开发者及高级用户。典型场景包括：利用持久化智能体执行长周期代码编写与调试、通过内置浏览器进行网页自动化操作、在多智能体间传递文件与消息以完成协同任务，以及通过共享桌面频道进行任务委派与历史追溯。项目支持macOS、Windows与Linux系统，满足需要本地数据管控与跨平台AI工作流整合的用户需求。\n\n技术架构与特性:\n项目采用本地优先架构，基于ACP协议对接主流AI提供商与本地模型服务器。核心特性包含提示词驱动的智能体创建、每智能体独立的上下文监控与自动压缩、具备崩溃恢复能力的FIFO消息队列、智能体间通信与文件传输、共享桌面频道及任务状态控制。内置可被智能体控制的嵌入式浏览器，支持通过cua-driver实现跨平台Computer Use。数据本地存储，可选配基于Cloudflare Workers的账户同步，近期迭代持续优化侧边线程交互与上下文状态展示。",
-      "desc_updated_at": "2026-10-28"
-    },
     "BigKunLun/Agent-Interview-100": {
       "star": 404,
       "created_at": "2026-03-13T01:19:52Z",
@@ -1265938,11 +1265519,6 @@
       "star": 401,
       "created_at": "2026-04-22T18:35:30Z",
       "id": 1218305232
-    },
-    "DotHarness/dotcraft": {
-      "star": 401,
-      "created_at": "2026-05-28T12:24:06Z",
-      "id": 1252338417
     },
     "kunchenguid/kun": {
       "star": 407,
@@ -1270558,11 +1270134,6 @@
       "created_at": "2026-03-18T23:30:18Z",
       "id": 1185768353
     },
-    "agentty-org/agentty": {
-      "star": 648,
-      "created_at": "2026-04-17T12:44:40Z",
-      "id": 1213491458
-    },
     "OpenMOSS/MOSS-Image": {
       "star": 475,
       "created_at": "2026-10-16T01:18:13Z",
@@ -1270872,11 +1270443,6 @@
       "star": 400,
       "created_at": "2026-01-09T08:53:23Z",
       "id": 1130951023
-    },
-    "PinelliaChill/Operant": {
-      "star": 430,
-      "created_at": "2026-07-18T02:15:02Z",
-      "id": 1304529563
     },
     "alpunlu12-commits/jarvis": {
       "star": 403,
@@ -1271894,11 +1271460,6 @@
       "star": 400,
       "created_at": "2025-12-11T18:23:38Z",
       "id": 1114684264
-    },
-    "neeek2303/EMOPortraits": {
-      "star": 400,
-      "created_at": "2024-04-29T21:45:20Z",
-      "id": 793789591
     },
     "ALIGN-analoglayout/ALIGN-public": {
       "star": 400,
@@ -1276250,11 +1275811,6 @@
       "desc": "项目定位与用途:\n该项目是一个开源的企业数据上下文层服务，旨在辅助AI智能体更准确地处理企业数据。它通过编译数据库元数据生成本体，将业务术语映射至数据表字段，并整合经过人工审核的SQL度量指标与表间关系。智能体通过查询该本体获取数据，用户则可通过Web界面或API进行审查与管理。其核心定位是作为现有语义模型的补充，为智能体提供结构化、可验证的数据上下文，从而提升企业级数据分析的可靠性。\n\n解决的问题:\n传统做法是将数据库模式直接粘贴至智能体上下文窗口，导致令牌消耗随表列增加而膨胀，且智能体只能依赖列名自行推断含义，容易编造关联关系与度量逻辑。面对无法回答的问题时，智能体常给出自信但错误的答案。该项目通过提供统一的本体定义与可验证的查询路径，解决智能体在复杂企业数据中缺乏准确业务语义、难以判断问题可答性以及生成不可靠SQL的核心痛点，确保数据交付的准确性。\n\n使用场景:\n适用于需要部署企业级数据分析智能体的开发团队与数据工程师。典型场景包括：从现有数据库自动生成语义图谱并导入已有语义模型；为多表多库环境下的业务概念提供统一映射与定义；通过可视化界面或API对业务术语定义进行人工审核与认证；在智能体执行查询前验证问题可答性并返回执行步骤与SQL；以及通过MCP协议或REST接口将上下文暴露给各类智能体框架使用。\n\n技术架构与特性:\n项目采用服务化架构，部署于数据库旁侧，核心特性涵盖发现、定义、认证、验证与暴露五大模块。支持从数据库元数据自动生成本体，并允许导入外部语义模型。提供Web界面与API供人工审查编辑，内置可答性检查机制以拦截无效查询。上下文暴露支持MCP协议、智能体技能及REST接口。近期提交显示项目已集成特定模型默认配置，并优化了测试与文档，整体架构注重确定性验证与模块化扩展。",
       "desc_updated_at": "2026-11-04"
     },
-    "GPUOpen-LibrariesAndSDKs/BlenderUSDHydraAddon": {
-      "star": 400,
-      "created_at": "2020-10-22T15:48:30Z",
-      "id": 306386316
-    },
     "chasem-dev/sms-launcher": {
       "star": 400,
       "created_at": "2026-09-27T02:51:16Z",
@@ -1277878,13 +1277434,6 @@
       "star": 434,
       "created_at": "2026-10-15T19:38:17Z",
       "id": 1421242802
-    },
-    "paipiange/nvzhuang": {
-      "star": 425,
-      "created_at": "2026-10-29T06:08:00Z",
-      "id": 1438018242,
-      "desc": "项目定位与用途:\n本项目是一个深色主题的纯净服装参考图集网站，专注于收录并展示AI生成的人物不入镜纯服装图像。核心定位为提供高质量、多维度的服装视觉参考库，涵盖写实与动漫双图库，支持中英文双语浏览与分类检索。同时集成AI虚拟换装功能，允许上传人像与选定服装，通过大模型实现面容保留与衣物迁移合成，为设计参考提供一站式浏览与试穿服务。\n\n解决的问题:\n针对创作者在寻找高质量服装参考图时面临的资源分散、人物入镜遮挡细节及缺乏直观试穿效果等痛点，本项目提供了集中化管理的纯净图集。传统素材常因背景杂乱影响观察，该项目通过AI生成纯服装图像并支持一键换装，有效解决了参考匹配度低、试穿成本高及风格转换难的问题，大幅降低了服装搭配验证与视觉创作门槛。\n\n使用场景:\n主要面向服装设计师、插画师、AI绘画创作者及二次元爱好者。典型场景包括日常搭配灵感搜集、AI生图工作流中的服饰素材调用、虚拟试衣与形象改造体验。用户可通过关键词检索定位特定风格，结合人像进行写实或动漫风格换装测试，亦可与姿势参考库联动，用于角色设定、商业设计参考及个性化创意内容生成。\n\n技术架构与特性:\n项目采用纯前端静态架构驱动基础浏览，支持在线免部署使用。换装功能依赖GoFrame后端，可灵活对接GPT Image 2、豆包Seedream或Gemini等第三方API。核心特性涵盖双图库无缝切换、中英双语检索、本地CORS支持、ComfyUI直连选项及跨源安全修复。整体基于MIT协议开源，资源完全开放，支持自由商用与二次开发。",
-      "desc_updated_at": "2026-11-04"
     },
     "orkunisitmak/nashi-app": {
       "star": 417,
@@ -1279621,11 +1279170,6 @@
       "created_at": "2026-01-18T19:57:03Z",
       "id": 1137038093
     },
-    "MiaAI-Lab/DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks": {
-      "star": 400,
-      "created_at": "2026-10-18T18:10:59Z",
-      "id": 1424672984
-    },
     "wainmann/agent-manager": {
       "star": 411,
       "created_at": "2026-07-15T16:27:33Z",
@@ -1280316,11 +1279860,6 @@
       "created_at": "2026-10-01T11:49:36Z",
       "id": 1399868919
     },
-    "Yu9191/wloc": {
-      "star": 10371,
-      "created_at": "2026-06-24T06:15:30Z",
-      "id": 1278830624
-    },
     "op7418/dsh-guizang-design": {
       "star": 400,
       "created_at": "2026-10-30T14:45:30Z",
@@ -1281009,11 +1280548,6 @@
       "star": 429,
       "created_at": "2026-06-11T03:34:56Z",
       "id": 1265744051
-    },
-    "MAX-API-Next/MAX-API": {
-      "star": 406,
-      "created_at": "2026-06-15T13:20:59Z",
-      "id": 1270187094
     },
     "scriptin/jmdict-simplified": {
       "star": 400,
@@ -1286484,11 +1286018,6 @@
       "created_at": "2021-11-26T09:03:44Z",
       "id": 432115011
     },
-    "yanring/jianzhi-Offer-Leetcode": {
-      "star": 400,
-      "created_at": "2020-03-13T07:01:09Z",
-      "id": 247007831
-    },
     "dogadmin/windodws-logs-analysis": {
       "star": 400,
       "created_at": "2020-03-18T09:40:00Z",
@@ -1287911,11 +1287440,6 @@
       "star": 2230,
       "created_at": "2026-11-12T23:49:03Z",
       "id": 1455952445
-    },
-    "NYLLON-SOFTWARE/SignuDoc": {
-      "star": 2268,
-      "created_at": "2026-03-26T01:25:59Z",
-      "id": 1192193764
     },
     "ReceitaFederal/calculadora-rtc-simples-nacional": {
       "star": 522,
@@ -1289629,11 +1289153,6 @@
       "created_at": "2026-06-06T08:04:43Z",
       "id": 1261084877
     },
-    "yolorouter/yolorouter": {
-      "star": 405,
-      "created_at": "2026-07-21T06:53:52Z",
-      "id": 1307376509
-    },
     "obendidi/trackflow": {
       "star": 522,
       "created_at": "2017-07-26T11:05:56Z",
@@ -1290891,11 +1290410,6 @@
       "created_at": "2026-09-05T04:46:01Z",
       "id": 1357833506
     },
-    "scottsturrock/mate-wayland-desktop": {
-      "star": 439,
-      "created_at": "2026-11-16T03:12:11Z",
-      "id": 1459485844
-    },
     "DiscoveryH2/wallpaper-engine-native": {
       "star": 419,
       "created_at": "2026-11-12T03:09:15Z",
@@ -1292142,11 +1291656,6 @@
       "star": 400,
       "created_at": "2026-09-27T13:37:27Z",
       "id": 1390893456
-    },
-    "EMERGE-Policy/EMERGE-Policy": {
-      "star": 400,
-      "created_at": "2026-08-28T14:11:31Z",
-      "id": 1349675679
     },
     "L4bF0x/PhishingPretexts": {
       "star": 400,
@@ -1294866,11 +1294375,6 @@
       "created_at": "2026-11-03T15:27:10Z",
       "id": 1444474482
     },
-    "paipiange/uncensored-nsfw-ai-zh": {
-      "star": 987,
-      "created_at": "2026-12-01T11:45:03Z",
-      "id": 1479234983
-    },
     "NebuSec/ArtexPot": {
       "star": 471,
       "created_at": "2026-11-30T23:33:35Z",
@@ -1295328,11 +1294832,6 @@
       "created_at": "2026-11-22T18:54:13Z",
       "id": 1467883937
     },
-    "shhivv/hench": {
-      "star": 400,
-      "created_at": "2026-09-19T13:29:41Z",
-      "id": 1377189665
-    },
     "xbox/cli": {
       "star": 493,
       "created_at": "2026-10-21T18:05:35Z",
@@ -1295599,11 +1295098,6 @@
       "star": 882,
       "created_at": "2026-11-30T11:52:19Z",
       "id": 1477787589
-    },
-    "cmliussss2024/CF-Workers-checkin": {
-      "star": 400,
-      "created_at": "2024-10-28T11:49:09Z",
-      "id": 879697655
     },
     "hassancs91/claude-youtube-editor": {
       "star": 400,
@@ -1295966,11 +1295460,6 @@
       "created_at": "2023-06-05T08:06:17Z",
       "id": 649592364
     },
-    "equalang/equalang-zotero-plugin": {
-      "star": 404,
-      "created_at": "2026-10-27T09:25:48Z",
-      "id": 1435511420
-    },
     "Ernket/CodeScan-Artex": {
       "star": 401,
       "created_at": "2026-10-14T15:35:51Z",
@@ -1296265,11 +1295754,6 @@
       "star": 416,
       "created_at": "2026-11-25T00:49:15Z",
       "id": 1471039351
-    },
-    "viante-ai/free-face-recognition": {
-      "star": 456,
-      "created_at": "2026-12-04T16:13:10Z",
-      "id": 1483727280
     },
     "echoVic/risso": {
       "star": 478,
@@ -1297168,13 +1296652,6 @@
       "created_at": "2026-11-27T10:40:59Z",
       "id": 1474301945
     },
-    "larpcity/larp": {
-      "star": 3205,
-      "created_at": "2026-12-05T11:09:19Z",
-      "id": 1484590534,
-      "desc": "项目定位与用途:\n该项目是一个名为LarpCity的独立兼容性层工具，基于VIctory修改而来。其核心用途是将原本仅面向Xbox Series主机的游戏，通过用户自行提供的游戏文件，在Windows操作系统上原生运行。项目保持原有的程序命名与目录结构，不包含任何游戏本体或资源文件，旨在为PC用户提供一套完整的跨平台运行解决方案。\n\n解决的问题:\n主要解决Xbox Series独占游戏无法在Windows PC上直接运行的兼容性问题。通过兼容性层技术，项目处理了底层图形接口转换、显存管理、输入设备映射以及常见崩溃代码的修复。同时提供详细的设置指南与排错文档，帮助用户解决安装配置、存档迁移及特定硬件的适配痛点。\n\n使用场景:\n适用于已拥有Xbox Series版本游戏文件，但希望在Windows PC上体验该游戏的玩家与开发者。典型场景包括PC端游戏移植适配、手柄与键鼠输入配置、DLSS帧生成与画质预设调整，以及针对特定错误代码的故障排查。目标用户涵盖普通玩家、模组爱好者及需要进行跨平台兼容性测试的技术人员。\n\n技术架构与特性:\n项目采用兼容性层架构，底层涉及D3D12模块识别、GPU显存流量监控与渲染管线优化。特性包括原生支持DualSense手柄与Raw Input鼠标捕获、提供详细的配置文件、内置着色器编译流水线管理，并配备CI持续集成与Radicle P2P镜像备份。代码提交记录显示其对性能工具、实时请求优先级及帧间隔排序进行了持续优化。",
-      "desc_updated_at": "2026-12-09"
-    },
     "achun1107/xianyu-auto-listing": {
       "star": 408,
       "created_at": "2026-11-13T04:48:32Z",
@@ -1297314,11 +1296791,6 @@
       "created_at": "2021-08-22T12:05:13Z",
       "id": 398789578
     },
-    "LeoChen-CoreMind/UDX710-TOOLS": {
-      "star": 400,
-      "created_at": "2025-12-11T03:56:51Z",
-      "id": 1114210634
-    },
     "nicsure/QuanshengDock": {
       "star": 400,
       "created_at": "2024-01-05T08:31:34Z",
@@ -1297453,11 +1296925,6 @@
       "star": 406,
       "created_at": "2026-06-05T19:51:35Z",
       "id": 1260718927
-    },
-    "liebridunin1973/meshmuse": {
-      "star": 443,
-      "created_at": "2026-12-07T01:16:07Z",
-      "id": 1486392858
     },
     "wrong-nebula/sculta": {
       "star": 2054,
@@ -1297656,11 +1297123,6 @@
       "star": 1676,
       "created_at": "2026-12-05T06:13:39Z",
       "id": 1484365786
-    },
-    "NYLLON-SOFTWARE/ember": {
-      "star": 754,
-      "created_at": "2026-10-12T20:06:17Z",
-      "id": 1416079060
     },
     "atomsprout/vphone-windows": {
       "star": 998,
@@ -1298722,11 +1298184,6 @@
       "created_at": "2026-01-21T16:12:57Z",
       "id": 1139177212
     },
-    "deemo0666/pallas-agent": {
-      "star": 409,
-      "created_at": "2026-11-14T23:18:17Z",
-      "id": 1458270293
-    },
     "FaceOnLive/Face-Recognition-SDK-Android": {
       "star": 499,
       "created_at": "2021-10-04T16:11:29Z",
@@ -1298821,11 +1298278,6 @@
       "star": 403,
       "created_at": "2026-05-20T11:54:54Z",
       "id": 1244578046
-    },
-    "FaceOnLive/ID-Card-Passport-Recognition-SDK-Android": {
-      "star": 426,
-      "created_at": "2021-11-03T02:19:42Z",
-      "id": 424064379
     },
     "nobell001/YES-BD2": {
       "star": 402,
@@ -1299927,11 +1299379,6 @@
       "created_at": "2016-05-24T22:33:54Z",
       "id": 59613168
     },
-    "vinceliuice/WhiteSur-cursors": {
-      "star": 400,
-      "created_at": "2020-08-12T08:02:09Z",
-      "id": 286953849
-    },
     "juniorrojas/algovivo": {
       "star": 412,
       "created_at": "2023-04-21T16:35:02Z",
@@ -1299946,11 +1299393,6 @@
       "star": 726,
       "created_at": "2025-07-08T14:18:54Z",
       "id": 1016122840
-    },
-    "cvlab-kaist/CAT-Seg": {
-      "star": 400,
-      "created_at": "2023-03-21T12:09:44Z",
-      "id": 616949984
     },
     "YuuLuo/spirenet": {
       "star": 400,
@@ -1300099,11 +1299541,6 @@
       "star": 400,
       "created_at": "2023-08-29T14:35:53Z",
       "id": 684632484
-    },
-    "410979729/scope-recall-hermes": {
-      "star": 541,
-      "created_at": "2026-05-15T10:56:00Z",
-      "id": 1239699520
     },
     "ANDRETRIPOL/OpenGhost": {
       "star": 420,
@@ -1300335,11 +1299772,6 @@
       "created_at": "2026-10-24T08:46:11Z",
       "id": 1431988078
     },
-    "Androtim/MiniXS": {
-      "star": 428,
-      "created_at": "2026-11-26T15:13:55Z",
-      "id": 1473325811
-    },
     "whovian64/pocket-native": {
       "star": 408,
       "created_at": "2026-10-16T02:40:20Z",
@@ -1300549,11 +1299981,6 @@
       "star": 813,
       "created_at": "2022-09-11T15:37:27Z",
       "id": 535342676
-    },
-    "larpcity/larpcity-neo": {
-      "star": 435,
-      "created_at": "2026-12-08T21:07:39Z",
-      "id": 1489033976
     },
     "Minglink/dsh-infinite-gen-n": {
       "star": 409,
@@ -1301054,11 +1300481,6 @@
       "created_at": "2026-12-12T12:06:44Z",
       "id": 1493860624
     },
-    "Sunhaiy/Reflex": {
-      "star": 402,
-      "created_at": "2026-02-01T12:34:53Z",
-      "id": 1147236349
-    },
     "baidu-netdisk/bdpan-storage": {
       "star": 400,
       "created_at": "2026-03-12T10:16:30Z",
@@ -1301070,11 +1300492,6 @@
       "id": 1411873195,
       "desc": "项目定位与用途:\n该项目是一个基于GitHub原生机制构建的Issue模板仓库，核心定位为标准化项目问题追踪与反馈管理工具。通过提供结构化的配置文件，该项目旨在为关联仓库或独立项目提供统一的Issue提交规范，帮助维护者与贡献者高效记录、分类和跟踪软件缺陷及功能需求，提升开源协作与项目管理的整体效率。\n\n解决的问题:\n传统Issue提交往往缺乏统一格式，导致缺陷描述模糊、复现步骤缺失或需求背景不清，严重拖慢排查与开发进度。本项目通过预设标准化的YAML表单模板，强制规范用户提交Bug报告与功能请求时的必填字段与排版结构，有效解决信息碎片化与沟通成本高的问题，确保问题描述具备可复现性与可执行性。\n\n使用场景:\n适用于各类开源软件项目、内部开发团队或独立开发者维护的代码库。当项目需要接收外部贡献者的反馈、收集用户功能建议或系统化记录线上运行时产生的异常时，可直接引用该仓库的模板配置。目标用户涵盖项目维护者、测试工程师及普通终端用户，便于在Issue界面快速生成格式统一的反馈表单。\n\n技术架构与特性:\n项目基于GitHub原生Issue Forms机制构建，采用YAML格式定义表单结构。核心文件包含bug_report.yml与feature_request.yml，分别针对缺陷报告与功能需求设计专属字段与验证规则。架构轻量且无外部依赖，通过仓库级配置直接生效，具备即插即用、格式校验与自动渲染等特性，确保模板在不同仓库中保持一致的交互体验。",
       "desc_updated_at": "2026-10-28"
-    },
-    "benjsicam/full-stack-react-nestjs-rest-microservices": {
-      "star": 466,
-      "created_at": "2020-02-09T04:34:51Z",
-      "id": 239247095
     },
     "ThinkOffApp/tensorfold-iphone": {
       "star": 400,
@@ -1301250,11 +1300667,6 @@
       "created_at": "2026-03-25T17:05:22Z",
       "id": 1191871839
     },
-    "philschmidd/veyra-wallet": {
-      "star": 721,
-      "created_at": "2026-12-14T12:56:57Z",
-      "id": 1496333395
-    },
     "derekfuture/livebook": {
       "star": 885,
       "created_at": "2026-10-28T10:38:10Z",
@@ -1301400,11 +1300812,6 @@
       "created_at": "2023-09-11T20:49:43Z",
       "id": 690253082
     },
-    "Yu9191/Rewrite": {
-      "star": 400,
-      "created_at": "2024-08-12T02:24:40Z",
-      "id": 841242255
-    },
     "NJUAgent/Lab-RoadMap": {
       "star": 400,
       "created_at": "2025-08-22T01:54:37Z",
@@ -1301539,6 +1300946,900 @@
       "star": 400,
       "created_at": "2022-10-19T08:02:34Z",
       "id": 554077340
+    },
+    "walidboulanouar/freefall": {
+      "star": 5131,
+      "created_at": "2026-12-15T00:03:35Z",
+      "id": 1497050842
+    },
+    "clipy-recorder/clipy-mcp": {
+      "star": 476,
+      "created_at": "2026-07-04T08:11:06Z",
+      "id": 1289004047
+    },
+    "GuqierMcl/MailX": {
+      "star": 462,
+      "created_at": "2026-10-14T00:22:07Z",
+      "id": 1418165328
+    },
+    "open-kitty/spec-kitty": {
+      "star": 1452,
+      "created_at": "2025-10-09T12:29:47Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [
+        "agentic-coding",
+        "ai-agents",
+        "ai-coding-workflow",
+        "ai-development-dashboard",
+        "ai-jira",
+        "ai-progress-tracking",
+        "claude-code",
+        "code-workflow",
+        "coding-agent-orchestration",
+        "cursor-agent",
+        "development-kanban",
+        "gemini-cli",
+        "github-copilot",
+        "kanban-workflow",
+        "multi-agent-support",
+        "spec-driven-development",
+        "spec-workflow-automation",
+        "structured-development",
+        "teams",
+        "windsurf"
+      ],
+      "gh_desc": "Spec-Driven Development for serious software developers. Spec Coding with with Claude, Cursor, Gemini, Codex. Kanban dashboard, git worktrees, auto-merge and more.",
+      "id": 1072945981
+    },
+    "BotHarness/DeepSeekBot": {
+      "star": 1112,
+      "created_at": "2026-09-16T22:02:12Z",
+      "id": 1373676024
+    },
+    "KnowifyLab/Understand-Anything": {
+      "star": 67015,
+      "created_at": "2026-03-15T02:30:51Z",
+      "desc": "项目定位与用途：Understand Anything 是一个开源项目，核心目标是把任意代码库、知识库或文档转成可交互的知识图谱，方便用户浏览、搜索并向其提问。README 明确写到它“Turn any codebase, knowledge base, or docs into an interactive knowledge graph”，并强调可配合 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等工具使用，定位偏向帮助开发者快速理解复杂项目。\n\n解决的问题：该项目主要解决“接手陌生大代码库时不知道从哪里开始”的问题。README 直接举例，一个 200,000 行的代码库会让新人难以建立整体认知，而传统阅读方式往往只能看到局部信息。Understand Anything 通过知识图谱把结构、关联和上下文组织起来，帮助用户更快理解项目全貌，降低上手成本，并支持在探索过程中继续搜索和提问。\n\n使用场景：典型场景包括新团队成员快速熟悉大型代码库、维护人员梳理复杂依赖关系，以及阅读大量文档或知识库时建立结构化理解。根据 README，它也适用于“codebase、knowledge base、docs”三类内容，因此既可用于软件工程场景，也可用于内部知识整理或资料检索。目标用户主要是开发者、技术写作者以及需要快速掌握复杂信息的人。\n\n技术架构与特性：已提供信息显示它是一个开源项目，并被描述为 Claude Code 插件，且兼容 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等多种 AI 工具。README 还提到支持交互式知识图谱、可探索、可搜索、可提问，并提供 Quick Start、Live Demo 和 MIT 许可证等信息。除此之外，当前摘录未给出更完整的实现细节，因此技术栈与内部架构只能保守确认到这些层面。",
+      "language": "TypeScript",
+      "topics": [],
+      "desc_updated_at": "2026-06-27",
+      "gh_desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Egonex-AI /\n\n      Understand-Anything  \n\n    \n      Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+      "id": 1182081931
+    },
+    "openbot-hub/openbot": {
+      "star": 417,
+      "created_at": "2026-08-12T21:32:03Z",
+      "id": 1332461149,
+      "desc": "项目定位与用途:\nOpenBot是一款本地优先的桌面端工作区，专为持久化AI智能体协作设计。它通过统一界面集成Codex、Claude Code、Grok、Gemini、Cursor及Cline等多种AI工具，为每个智能体分配独立的工作空间与对话记录。项目旨在提供本地消息队列、文件传输、内置浏览器及智能体间通信功能，使用户能在单一桌面应用中高效管理并调度多个AI助手，实现跨平台AI能力的集中化与持久化运行。\n\n解决的问题:\n当前AI工具生态分散，各平台独立运行且对话上下文易丢失，用户难以在本地统一调度多模型协作。OpenBot通过本地优先架构解决上下文碎片化与跨平台管理割裂的痛点，提供持久化会话与独立工作区，避免云端依赖导致的数据隐私风险。同时，其内置队列管理与自动上下文压缩机制，有效缓解长线程消耗模型窗口的问题，保障复杂任务链的稳定执行与智能体间的无缝协同。\n\n使用场景:\n适用于依赖多AI工具进行开发、自动化任务与复杂研究的开发者及高级用户。典型场景包括：利用持久化智能体执行长周期代码编写与调试、通过内置浏览器进行网页自动化操作、在多智能体间传递文件与消息以完成协同任务，以及通过共享桌面频道进行任务委派与历史追溯。项目支持macOS、Windows与Linux系统，满足需要本地数据管控与跨平台AI工作流整合的用户需求。\n\n技术架构与特性:\n项目采用本地优先架构，基于ACP协议对接主流AI提供商与本地模型服务器。核心特性包含提示词驱动的智能体创建、每智能体独立的上下文监控与自动压缩、具备崩溃恢复能力的FIFO消息队列、智能体间通信与文件传输、共享桌面频道及任务状态控制。内置可被智能体控制的嵌入式浏览器，支持通过cua-driver实现跨平台Computer Use。数据本地存储，可选配基于Cloudflare Workers的账户同步，近期迭代持续优化侧边线程交互与上下文状态展示。",
+      "desc_updated_at": "2026-10-28"
+    },
+    "inkeep/openknowledge": {
+      "star": 3162,
+      "created_at": "2026-06-03T11:12:40Z",
+      "desc": "项目定位与用途：OpenKnowledge 是一个美观的 AI 原生 Markdown 编辑器和 LLM Wiki，面向知识库、技术规格、笔记和第二大脑场景。它可直接打开本地已有的 markdown/mdx 文件夹，也支持从模板快速起步，帮助用户在同一工具中完成编辑、组织、检索与 AI 协作。根据已给信息，它兼具桌面端与网页端体验，强调“像 Notion 和 VSCode 的结合”。\n\n解决的问题：该项目主要解决 Markdown 知识内容分散、编辑体验割裂，以及人与 AI 协作成本高的问题。它把文件编辑、知识链接、搜索与 agent 能力整合在一起，使知识库不仅能被人浏览和维护，也能被 Claude、Codex 等工具直接参与编辑与检索。信息中未提供更具体的性能指标或对比数据，因此这里只能保守概括为提升知识管理与 AI 协作效率。\n\n使用场景：典型场景包括个人第二大脑、团队知识库、LLM Wiki、工程规格文档和可视化报告撰写。目标用户可包括习惯使用 Markdown/MDX 的开发者、维护 Obsidian vault 或代码仓库文档的人，以及希望把 Claude、Codex、Cursor 等接入知识库流程的团队。它也适合需要在终端、桌面应用或浏览器中切换工作的用户。\n\n技术架构与特性：从 README 摘录看，OpenKnowledge 提供 macOS 桌面应用与 web UI，Linux、Windows 和 Intel Mac 可通过 CLI 作为本地网页应用运行。核心特性包括真 WYSIWYG Markdown 编辑、文件导航、搜索、标签页、图谱式 wiki 链接视图、内置 TUI，以及通过 MCP、skills 和 agentic search 支持 LLM Wikis 和知识图谱。另有团队共享、Git/GitHub 自动同步、可嵌入 HTML 与富组件等能力。",
+      "language": "TypeScript",
+      "topics": [
+        "2nd-brain",
+        "agent-skills",
+        "claude",
+        "codex",
+        "docs",
+        "knowledge-base",
+        "knowledge-management",
+        "llm",
+        "llm-wiki",
+        "markdown",
+        "markdown-editor",
+        "md",
+        "mdx",
+        "notes",
+        "pkm",
+        "second-brain",
+        "skills"
+      ],
+      "desc_updated_at": "2026-06-14",
+      "gh_desc": "Beautiful, AI-native markdown editor and LLM Wiki",
+      "id": 1258203278
+    },
+    "acvnace/awesome-vibe-coding-resources": {
+      "star": 403,
+      "created_at": "2025-03-28T02:06:28Z",
+      "id": 956285215
+    },
+    "PopostAI/popost": {
+      "star": 1076,
+      "created_at": "2026-11-19T07:20:33Z",
+      "id": 1463802251
+    },
+    "DicSeek/gemlatch": {
+      "star": 408,
+      "created_at": "2026-11-30T11:27:43Z",
+      "id": 1477761073
+    },
+    "StanislavV01/pdfctx": {
+      "star": 436,
+      "created_at": "2026-11-27T01:20:32Z",
+      "id": 1473841698
+    },
+    "owoevan-dev/music-skill": {
+      "star": 447,
+      "created_at": "2026-11-02T10:25:32Z",
+      "id": 1442818066
+    },
+    "dialai-ca/llama-cpp-rs": {
+      "star": 619,
+      "created_at": "2023-12-27T17:25:42Z",
+      "id": 736360890
+    },
+    "RitOnchain/awesome-free-fable": {
+      "star": 404,
+      "created_at": "2026-12-14T10:48:45Z",
+      "id": 1496188667
+    },
+    "Gradiated/grad": {
+      "star": 982,
+      "created_at": "2026-11-26T23:13:51Z",
+      "id": 1473762585
+    },
+    "jberkel/SQLite.swift": {
+      "star": 10186,
+      "created_at": "2014-10-04T18:23:46Z",
+      "desc": "",
+      "language": "Swift",
+      "topics": [
+        "sqlite",
+        "swift"
+      ],
+      "gh_desc": "A type-safe, Swift-language layer over SQLite3.",
+      "id": 24797553
+    },
+    "LarkinCove/Nestjs-Learning": {
+      "star": 1118,
+      "created_at": "2018-05-10T14:59:52Z",
+      "id": 132916053
+    },
+    "omerxx/tmux-sessionx": {
+      "star": 1415,
+      "created_at": "2023-12-05T05:28:11Z",
+      "id": 727560685
+    },
+    "omerxx/tmux-floax": {
+      "star": 902,
+      "created_at": "2024-05-05T21:09:09Z",
+      "id": 796410974
+    },
+    "XRPLF/xrpld": {
+      "star": 5175,
+      "created_at": "2011-11-07T04:40:15Z",
+      "desc": "",
+      "language": "C++",
+      "topics": [
+        "blockchain",
+        "c-plus-plus",
+        "cplusplus",
+        "cryptography",
+        "xrp",
+        "xrp-ledger",
+        "xrpl"
+      ],
+      "gh_desc": "Decentralized cryptocurrency blockchain daemon implementing the XRP Ledger protocol in C++",
+      "id": 2724167
+    },
+    "openfilm/openfilm": {
+      "star": 10756,
+      "created_at": "2026-10-04T09:29:07Z",
+      "id": 1404197626
+    },
+    "DevDock-AI/claude-unlimited": {
+      "star": 400,
+      "created_at": "2026-08-21T16:16:37Z",
+      "id": 1342002767
+    },
+    "BioVista-ai/free-face-recognition": {
+      "star": 456,
+      "created_at": "2026-12-04T16:13:10Z",
+      "id": 1483727280
+    },
+    "future-agi/omega": {
+      "star": 833,
+      "created_at": "2026-12-10T07:24:56Z",
+      "id": 1490952445
+    },
+    "xibe-ai/xibe": {
+      "star": 648,
+      "created_at": "2026-04-17T12:44:40Z",
+      "id": 1213491458
+    },
+    "clipy-recorder/clipy-cli": {
+      "star": 484,
+      "created_at": "2026-07-05T06:57:04Z",
+      "id": 1289757999
+    },
+    "RustXNG/RustXNG": {
+      "star": 998,
+      "created_at": "2026-10-18T03:06:52Z",
+      "id": 1423942292
+    },
+    "christopherowen/spark-ds41f": {
+      "star": 409,
+      "created_at": "2026-09-20T08:58:33Z",
+      "id": 1378140600
+    },
+    "vllm-project/humming": {
+      "star": 400,
+      "created_at": "2026-02-11T10:55:17Z",
+      "id": 1155296313
+    },
+    "ml4bio/RNA-FM": {
+      "star": 400,
+      "created_at": "2022-07-10T15:49:01Z",
+      "id": 512474951
+    },
+    "farag2/SophiApp-for-Windows": {
+      "star": 5111,
+      "created_at": "2021-03-22T17:10:30Z",
+      "desc": "",
+      "language": "C#",
+      "topics": [
+        "22h2",
+        "23h2",
+        "debloat",
+        "debloater",
+        "debloating",
+        "gui",
+        "insider",
+        "insiders",
+        "optimization",
+        "sophia",
+        "sophiapp",
+        "tweaker",
+        "tweaking",
+        "windows",
+        "windows-10",
+        "windows-debloat",
+        "windows11"
+      ],
+      "gh_desc": ":zap: The most powerful open source tweaker on GitHub for fine-tuning Windows 10 & Windows 11",
+      "id": 350426188
+    },
+    "mit-han-lab/EvolvingInfra": {
+      "star": 451,
+      "created_at": "2026-11-10T02:39:11Z",
+      "id": 1452124646
+    },
+    "zju3dv/INTACT-JEPA": {
+      "star": 473,
+      "created_at": "2026-07-28T14:57:30Z",
+      "id": 1315107360
+    },
+    "Akryum/rstore": {
+      "star": 434,
+      "created_at": "2025-01-03T13:56:38Z",
+      "id": 911642373
+    },
+    "benjsicam/react-nestjs-rest-microservices": {
+      "star": 466,
+      "created_at": "2020-02-09T04:34:51Z",
+      "id": 239247095
+    },
+    "ShawTim/gemini-app2api": {
+      "star": 428,
+      "created_at": "2026-11-12T08:41:18Z",
+      "id": 1455038393
+    },
+    "littlektframework/littlekt": {
+      "star": 400,
+      "created_at": "2021-12-28T00:46:57Z",
+      "id": 442309478
+    },
+    "lollipopkit/llmbox": {
+      "star": 400,
+      "created_at": "2023-12-25T03:24:30Z",
+      "id": 735466167
+    },
+    "brunnojob/reporelief": {
+      "star": 406,
+      "created_at": "2026-11-06T10:48:53Z",
+      "id": 1448144176
+    },
+    "brunnojob/cifuse": {
+      "star": 401,
+      "created_at": "2026-11-07T19:24:34Z",
+      "id": 1449671412
+    },
+    "saadkamal/opensky": {
+      "star": 723,
+      "created_at": "2026-12-14T22:23:08Z",
+      "id": 1496974666
+    },
+    "FatelessAI/SkyrimNet-GamePlugin": {
+      "star": 400,
+      "created_at": "2025-05-05T21:32:27Z",
+      "id": 978358332
+    },
+    "scope-recall/scope-recall-hermes": {
+      "star": 541,
+      "created_at": "2026-05-15T10:56:00Z",
+      "id": 1239699520
+    },
+    "clipy-recorder/video-to-markdown": {
+      "star": 453,
+      "created_at": "2026-12-06T09:09:07Z",
+      "id": 1485579515
+    },
+    "yzsind/wodenbase": {
+      "star": 415,
+      "created_at": "2026-11-16T22:52:44Z",
+      "id": 1460661203
+    },
+    "serialport/electron-serialport": {
+      "star": 400,
+      "created_at": "2016-12-27T01:46:18Z",
+      "id": 77417241
+    },
+    "starknet-foundation/starknet.js": {
+      "star": 1260,
+      "created_at": "2021-10-18T14:48:18Z",
+      "desc": "",
+      "language": "TypeScript",
+      "topics": [
+        "ethereum",
+        "l2",
+        "starknet",
+        "starkware",
+        "zk",
+        "zk-rollup",
+        "zk-starks"
+      ],
+      "gh_desc": "JavaScript library for StarkNet",
+      "id": 418545583
+    },
+    "shhivv/third-hand": {
+      "star": 400,
+      "created_at": "2026-09-19T13:29:41Z",
+      "id": 1377189665
+    },
+    "3dneweraai/3d-new-era-ai": {
+      "star": 403,
+      "created_at": "2026-09-13T21:49:57Z",
+      "id": 1368938383
+    },
+    "codeWithNitish01/OpenUltron": {
+      "star": 495,
+      "created_at": "2026-11-28T06:10:41Z",
+      "id": 1475266930
+    },
+    "makushingu/harness-maxxing": {
+      "star": 412,
+      "created_at": "2026-10-22T06:29:49Z",
+      "id": 1429337520
+    },
+    "dotnet/SkiaSharp": {
+      "star": 5526,
+      "created_at": "2016-02-22T17:54:43Z",
+      "desc": "",
+      "language": "C#",
+      "topics": [
+        "android",
+        "cross-platform",
+        "dot-net",
+        "dotnet",
+        "graphics",
+        "hacktoberfest",
+        "ios",
+        "macos",
+        "skia",
+        "skiasharp",
+        "windows",
+        "xamarin"
+      ],
+      "gh_desc": "SkiaSharp is a cross-platform 2D graphics API for .NET platforms based on Google's Skia Graphics Library. It provides a comprehensive 2D API that can be used across mobile, server and desktop models to render images.",
+      "id": 52293126
+    },
+    "Kuprel/min-dalle": {
+      "star": 3496,
+      "created_at": "2022-06-27T15:53:59Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [
+        "artificial-intelligence",
+        "deep-learning",
+        "pytorch",
+        "text-to-image"
+      ],
+      "gh_desc": "min(DALL·E) is a fast, minimal port of DALL·E Mini to PyTorch",
+      "id": 507972385
+    },
+    "HACKER2025998/cvedeck": {
+      "star": 441,
+      "created_at": "2026-12-05T08:42:29Z",
+      "id": 1484474139
+    },
+    "mcncarl/Mote": {
+      "star": 429,
+      "created_at": "2026-06-20T03:04:54Z",
+      "id": 1274912120
+    },
+    "knutwurst/ps5-patchdl": {
+      "star": 416,
+      "created_at": "2026-06-23T05:52:26Z",
+      "id": 1277702124
+    },
+    "df8oe/UHSDR": {
+      "star": 400,
+      "created_at": "2015-08-18T09:38:18Z",
+      "id": 40963472
+    },
+    "JensHeitmann/humanizer-stack": {
+      "star": 414,
+      "created_at": "2026-07-23T15:47:07Z",
+      "id": 1310109196
+    },
+    "pqthangv/AutoInternshipClaude": {
+      "star": 412,
+      "created_at": "2026-10-30T08:35:21Z",
+      "id": 1439471802
+    },
+    "Butter-Creatives/wrap-anything": {
+      "star": 400,
+      "created_at": "2026-11-30T13:09:34Z",
+      "id": 1477874497
+    },
+    "Intelfy-Co/virality-skills": {
+      "star": 545,
+      "created_at": "2026-12-11T05:19:36Z",
+      "id": 1492224522
+    },
+    "liuliuya2333/LiLite": {
+      "star": 425,
+      "created_at": "2026-11-17T02:31:25Z",
+      "id": 1460819812
+    },
+    "Alto-R/nature-figure-craft": {
+      "star": 406,
+      "created_at": "2026-08-28T05:05:09Z",
+      "id": 1349219837
+    },
+    "tomatoparkdao/omniailab-ai-director": {
+      "star": 401,
+      "created_at": "2026-09-28T13:25:38Z",
+      "id": 1392786360
+    },
+    "graphed-inc/marketing-skills": {
+      "star": 463,
+      "created_at": "2026-08-09T12:56:30Z",
+      "id": 1328802617
+    },
+    "OpenSparX/OAK-Forge": {
+      "star": 430,
+      "created_at": "2026-11-01T12:32:19Z",
+      "id": 1441799027
+    },
+    "Setups-Works/getfoss": {
+      "star": 428,
+      "created_at": "2026-12-07T05:56:17Z",
+      "id": 1486609802
+    },
+    "vyralcontent/content-skills": {
+      "star": 403,
+      "created_at": "2026-06-17T07:46:14Z",
+      "id": 1272004366
+    },
+    "IBM-Labs/openapi-to-graphql": {
+      "star": 1645,
+      "created_at": "2018-09-05T18:52:16Z",
+      "desc": "",
+      "language": "TypeScript",
+      "topics": [
+        "graphql",
+        "oas-to-graphql",
+        "openapi-specification",
+        "openapi-to-graphql",
+        "rest-api",
+        "swagger",
+        "swagger-to-graphql",
+        "translation",
+        "wrapper"
+      ],
+      "gh_desc": "Translate APIs described by OpenAPI Specifications (OAS) into GraphQL",
+      "id": 147564967
+    },
+    "omerxx/dotfiles": {
+      "star": 3738,
+      "created_at": "2016-12-22T23:01:16Z",
+      "id": 77181461
+    },
+    "nyllon-software/SignuDoc": {
+      "star": 2268,
+      "created_at": "2026-03-26T01:25:59Z",
+      "id": 1192193764
+    },
+    "0xff-ai/ael": {
+      "star": 422,
+      "created_at": "2026-12-02T09:08:10Z",
+      "id": 1480483702
+    },
+    "clipy-recorder/claude-code-screen-recorder": {
+      "star": 488,
+      "created_at": "2026-12-06T09:05:16Z",
+      "id": 1485576533
+    },
+    "IBM-Labs/MAX-Image-Resolution-Enhancer": {
+      "star": 1040,
+      "created_at": "2019-03-19T16:51:25Z",
+      "id": 176559063
+    },
+    "Dgkncn/antigravity-breakarmor": {
+      "star": 513,
+      "created_at": "2026-12-12T02:50:44Z",
+      "id": 1493426783
+    },
+    "digital-credential-frameworks/acapy": {
+      "star": 488,
+      "created_at": "2019-06-24T18:12:14Z",
+      "id": 193556007
+    },
+    "shuo4476-ship-it/muse-active-learning": {
+      "star": 408,
+      "created_at": "2026-12-06T03:28:19Z",
+      "id": 1485349213
+    },
+    "iranl/harmony-ng": {
+      "star": 408,
+      "created_at": "2026-10-19T13:20:05Z",
+      "id": 1425649187
+    },
+    "IBM-Labs/mac-ibm-enrollment-app": {
+      "star": 449,
+      "created_at": "2018-10-17T19:55:09Z",
+      "id": 153515504
+    },
+    "DhananjayBhosale/hilight-studio": {
+      "star": 401,
+      "created_at": "2026-08-19T07:48:31Z",
+      "id": 1339264385
+    },
+    "sahib453/WinMac": {
+      "star": 411,
+      "created_at": "2026-12-09T17:22:00Z",
+      "id": 1490223392
+    },
+    "vanwayplus/open_solved_jepa": {
+      "star": 468,
+      "created_at": "2026-12-14T12:38:15Z",
+      "id": 1496311588
+    },
+    "aeonfun/diel-cloud": {
+      "star": 580,
+      "created_at": "2026-03-04T19:44:49Z",
+      "id": 1172886754
+    },
+    "mate-wayland/mate-wayland-desktop": {
+      "star": 439,
+      "created_at": "2026-11-16T03:12:11Z",
+      "id": 1459485844
+    },
+    "steelbrain/metal2vulkan": {
+      "star": 401,
+      "created_at": "2026-07-22T10:15:04Z",
+      "id": 1308673914
+    },
+    "opensatelliteproject/OpenSatelliteProject": {
+      "star": 401,
+      "created_at": "2017-03-12T02:46:59Z",
+      "id": 84694964
+    },
+    "RicerBoy/DropItLikeItsHot": {
+      "star": 413,
+      "created_at": "2026-11-24T18:30:20Z",
+      "id": 1470619518
+    },
+    "businiaoyo/paperfly-stage": {
+      "star": 411,
+      "created_at": "2026-11-14T14:37:15Z",
+      "id": 1457841752
+    },
+    "starknet-foundation/starknet-website": {
+      "star": 632,
+      "created_at": "2022-11-08T12:52:53Z",
+      "id": 563355926
+    },
+    "MichaelSolati/geofirestore": {
+      "star": 507,
+      "created_at": "2018-03-11T07:49:32Z",
+      "id": 124734843
+    },
+    "IBM-Labs/css-gridish": {
+      "star": 2222,
+      "created_at": "2018-01-23T01:39:08Z",
+      "desc": "",
+      "language": "CSS",
+      "topics": [
+        "design"
+      ],
+      "gh_desc": "Automatically build your grid design’s CSS Grid code, CSS Flexbox fallback code, Sketch artboards, and Chrome extension.",
+      "id": 118540522
+    },
+    "mdlayher/vsock": {
+      "star": 401,
+      "created_at": "2017-03-09T23:19:05Z",
+      "id": 84497781
+    },
+    "anomalyco/baku": {
+      "star": 726,
+      "created_at": "2026-12-08T14:52:28Z",
+      "id": 1488610675
+    },
+    "google/mecari": {
+      "star": 468,
+      "created_at": "2026-10-23T17:04:53Z",
+      "id": 1431326201
+    },
+    "dev-Armaan/satellites": {
+      "star": 401,
+      "created_at": "2026-11-08T03:16:54Z",
+      "id": 1449934469
+    },
+    "polinalamponi/emias-slot-hunter": {
+      "star": 400,
+      "created_at": "2026-09-24T19:19:57Z",
+      "id": 1386234556
+    },
+    "googlecolab/colab-vscode": {
+      "star": 400,
+      "created_at": "2024-11-25T21:00:45Z",
+      "id": 894150355
+    },
+    "codemerx/CodemerxDecompile": {
+      "star": 400,
+      "created_at": "2020-06-11T18:51:42Z",
+      "id": 271623910
+    },
+    "bharinosha/portfolio-analysis": {
+      "star": 483,
+      "created_at": "2026-12-13T23:27:31Z",
+      "id": 1495597443
+    },
+    "WayneJinOSU/Fastcall": {
+      "star": 413,
+      "created_at": "2026-11-09T03:24:54Z",
+      "id": 1450892449
+    },
+    "libukai/awesome-deepseek-harness": {
+      "star": 400,
+      "created_at": "2026-08-13T13:47:48Z",
+      "id": 1333167552
+    },
+    "eez-open/modular-psu": {
+      "star": 400,
+      "created_at": "2018-08-24T10:44:20Z",
+      "id": 145979479
+    },
+    "novalagung/dasarpemrogramanrust": {
+      "star": 400,
+      "created_at": "2022-07-27T07:23:22Z",
+      "id": 518352497
+    },
+    "grimmdude/MidiPlayerJS": {
+      "star": 400,
+      "created_at": "2016-09-18T02:10:18Z",
+      "id": 68489554
+    },
+    "Jakiboy/ReVens": {
+      "star": 400,
+      "created_at": "2023-04-01T13:22:39Z",
+      "id": 622217911
+    },
+    "SaFo-Lab/AutoDAN-Turbo": {
+      "star": 400,
+      "created_at": "2024-02-25T21:57:48Z",
+      "id": 763230384
+    },
+    "degenview/degenview": {
+      "star": 400,
+      "created_at": "2026-10-10T06:52:49Z",
+      "id": 1412869635
+    },
+    "tommitytom/RetroPlug": {
+      "star": 400,
+      "created_at": "2019-05-07T09:23:48Z",
+      "id": 185368230
+    },
+    "unseen1980/awesome-travel": {
+      "star": 400,
+      "created_at": "2016-04-19T08:54:54Z",
+      "id": 56581014
+    },
+    "JibsouX/firefox-proton-anti-nova-theme": {
+      "star": 403,
+      "created_at": "2026-11-20T12:27:40Z",
+      "id": 1465403925
+    },
+    "xikhar/papertrails": {
+      "star": 403,
+      "created_at": "2026-11-17T14:35:37Z",
+      "id": 1461533106
+    },
+    "clipy-recorder/claude-watch-video": {
+      "star": 435,
+      "created_at": "2026-12-06T09:08:40Z",
+      "id": 1485579153
+    },
+    "arecformat/arec": {
+      "star": 467,
+      "created_at": "2026-10-30T20:45:09Z",
+      "id": 1440214589
+    },
+    "OrchardLinux/omarchy-a": {
+      "star": 427,
+      "created_at": "2026-10-25T14:43:27Z",
+      "id": 1433298987
+    },
+    "Amagicsoft-NTFS/NTFS-for-Mac": {
+      "star": 475,
+      "created_at": "2026-12-01T03:18:16Z",
+      "id": 1478741570
+    },
+    "xcfem/xc": {
+      "star": 400,
+      "created_at": "2015-06-21T08:39:19Z",
+      "id": 37802367
+    },
+    "xixu-me/xget-now": {
+      "star": 400,
+      "created_at": "2025-07-09T09:59:28Z",
+      "id": 1016639935
+    },
+    "xaitax/x-account-location-device": {
+      "star": 400,
+      "created_at": "2025-11-23T20:34:39Z",
+      "id": 1102645503
+    },
+    "upb-lea/awesome-open-source-power-electronics": {
+      "star": 400,
+      "created_at": "2021-12-15T10:23:52Z",
+      "id": 438586397
+    },
+    "irori-app/irori": {
+      "star": 400,
+      "created_at": "2026-10-23T17:51:55Z",
+      "id": 1431373952
+    },
+    "meoker/pagger": {
+      "star": 400,
+      "created_at": "2023-01-14T15:29:46Z",
+      "id": 588951024
+    },
+    "zhiqiang21/blog": {
+      "star": 400,
+      "created_at": "2015-08-31T02:32:16Z",
+      "id": 41651670
+    },
+    "TauCetiProject/TauCeti": {
+      "star": 400,
+      "created_at": "2026-06-02T07:00:12Z",
+      "id": 1256881326
+    },
+    "marselnenaj/tachyon": {
+      "star": 406,
+      "created_at": "2026-12-09T12:31:06Z",
+      "id": 1489865387
+    },
+    "t59688/newsnook": {
+      "star": 415,
+      "created_at": "2026-08-02T06:08:48Z",
+      "id": 1319873617
+    },
+    "5S6/Roblox-Group-Finder": {
+      "star": 1038,
+      "created_at": "2021-07-22T02:03:37Z",
+      "id": 388299119
+    },
+    "MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks": {
+      "star": 400,
+      "created_at": "2026-10-18T18:10:59Z",
+      "id": 1424672984
+    },
+    "HRuiCcc/RuiC-MusicDock": {
+      "star": 426,
+      "created_at": "2026-12-07T08:19:05Z",
+      "id": 1486744672
+    },
+    "nyllon-software/ember": {
+      "star": 754,
+      "created_at": "2026-10-12T20:06:17Z",
+      "id": 1416079060
+    },
+    "IBM-Labs/nicedoc.io": {
+      "star": 473,
+      "created_at": "2018-12-26T08:40:02Z",
+      "id": 163157146
+    },
+    "never88gone/THLRedGuo": {
+      "star": 403,
+      "created_at": "2026-10-14T03:06:36Z",
+      "id": 1418290969
+    },
+    "macoj/phd": {
+      "star": 400,
+      "created_at": "2017-03-17T11:16:05Z",
+      "id": 85303573
+    },
+    "splitshotz/Vice": {
+      "star": 400,
+      "created_at": "2026-03-08T20:55:12Z",
+      "id": 1176270334
+    },
+    "stumpwm/mahogany": {
+      "star": 400,
+      "created_at": "2018-09-14T19:11:51Z",
+      "id": 148831489
+    },
+    "GoldHEN/henloader_lp": {
+      "star": 400,
+      "created_at": "2025-11-21T14:14:06Z",
+      "id": 1101325742
+    },
+    "kerneldroid/Nightzuku": {
+      "star": 400,
+      "created_at": "2026-05-05T18:42:10Z",
+      "id": 1230170521
+    },
+    "daslearning-org/OpenSMS": {
+      "star": 400,
+      "created_at": "2026-09-11T10:08:53Z",
+      "id": 1365824803
+    },
+    "lewagon/wait-on-check-action": {
+      "star": 400,
+      "created_at": "2020-05-11T14:09:36Z",
+      "id": 263061178
+    },
+    "Sienci-Labs/gsender": {
+      "star": 400,
+      "created_at": "2020-11-30T15:20:20Z",
+      "id": 317263595
+    },
+    "nuxshed/dotfiles": {
+      "star": 400,
+      "created_at": "2021-07-09T07:19:05Z",
+      "id": 384355271
+    },
+    "Alorse/pinescript-strategies": {
+      "star": 400,
+      "created_at": "2021-09-15T15:16:36Z",
+      "id": 406819645
+    },
+    "openJiuwen-ai/sciencediscovery": {
+      "star": 400,
+      "created_at": "2026-08-14T09:38:06Z",
+      "id": 1334022816
+    },
+    "clipy-recorder/codex-screen-recorder": {
+      "star": 435,
+      "created_at": "2026-12-06T09:08:54Z",
+      "id": 1485579319
+    },
+    "B00merang-Project/Windows-10-Dark": {
+      "star": 406,
+      "created_at": "2017-02-07T13:05:02Z",
+      "id": 81208961
+    },
+    "NBrangerF/China-Textbook-New": {
+      "star": 446,
+      "created_at": "2026-11-01T06:29:42Z",
+      "id": 1441548706
+    },
+    "VGLALALA/vodka-rdna": {
+      "star": 406,
+      "created_at": "2026-12-11T18:28:51Z",
+      "id": 1493041586
+    },
+    "OOIUa/hongguo-android": {
+      "star": 406,
+      "created_at": "2026-10-23T13:12:31Z",
+      "id": 1431065734
     }
   }
 }
