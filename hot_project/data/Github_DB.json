@@ -433368,15 +433368,6 @@
       "gh_desc": "To the programmer's open source and free books collection  给程序员的开源、免费书籍收集，图书集合。",
       "id": 26222871
     },
-    "Rich-Harris/magic-string": {
-      "star": 2760,
-      "created_at": "2014-11-03T23:10:14Z",
-      "desc": "",
-      "language": "JavaScript",
-      "topics": [],
-      "gh_desc": "Manipulate strings like a wizard",
-      "id": 26143240
-    },
     "mkkellogg/GaussianSplats3D": {
       "star": 2845,
       "created_at": "2023-09-26T01:15:29Z",
@@ -561747,28 +561738,6 @@
       "topics": [],
       "gh_desc": "Fork of tagtraum industries' GCViewer. Tagtraum stopped development in 2008, I aim to improve support for Sun's / Oracle's java 1.6+ garbage collector logs (including G1 collector)",
       "id": 2629978
-    },
-    "WorldBrain/Memex": {
-      "star": 4704,
-      "created_at": "2017-04-01T20:33:06Z",
-      "desc": "",
-      "language": "TypeScript",
-      "topics": [
-        "annotate",
-        "annotation",
-        "annotations",
-        "browser-extension",
-        "chrome-extension",
-        "firefox-addon",
-        "full-text-search",
-        "javascript",
-        "note-taking",
-        "research",
-        "typescript",
-        "web-extension"
-      ],
-      "gh_desc": "Browser extension to curate, annotate, and discuss the most valuable content and ideas on the web. As individuals, teams and communities.",
-      "id": 86941132
     },
     "testing-library/jest-dom": {
       "star": 4596,
@@ -754488,15 +754457,6 @@
       "gh_desc": "Fast, portable, non-Turing complete expression evaluation with gradual typing (Go)",
       "id": 124602093
     },
-    "renrenio/linktoken": {
-      "star": 2993,
-      "created_at": "2018-01-29T13:25:43Z",
-      "desc": "",
-      "language": "",
-      "topics": [],
-      "gh_desc": "LinkToken is an open-source token manager that provides token transfer, statistics, and management services.",
-      "id": 119385664
-    },
     "diffusionstudio/lottie": {
       "star": 4994,
       "created_at": "2026-06-04T13:39:32Z",
@@ -823770,11 +823730,6 @@
       "created_at": "2019-04-03T12:50:34Z",
       "id": 179289151
     },
-    "KitsunePie/AppErrorsTracking": {
-      "star": 712,
-      "created_at": "2022-05-06T17:25:03Z",
-      "id": 489438980
-    },
     "heiher/sockstun": {
       "star": 718,
       "created_at": "2023-02-15T05:30:00Z",
@@ -827539,11 +827494,6 @@
       "star": 873,
       "created_at": "2024-08-01T18:53:49Z",
       "id": 836883359
-    },
-    "anaconda/docker-images": {
-      "star": 857,
-      "created_at": "2014-07-03T19:24:05Z",
-      "id": 21474301
     },
     "MicrosoftLearning/PL-300-Microsoft-Power-BI-Data-Analyst": {
       "star": 865,
@@ -862542,11 +862492,6 @@
       "created_at": "2018-09-03T17:51:48Z",
       "id": 147236836
     },
-    "IBM/Dromedary": {
-      "star": 1138,
-      "created_at": "2023-05-03T18:50:14Z",
-      "id": 635924825
-    },
     "mozilla/inclusion": {
       "star": 1117,
       "created_at": "2017-01-03T15:09:52Z",
@@ -874738,11 +874683,6 @@
       "star": 1008,
       "created_at": "2019-11-12T10:37:11Z",
       "id": 221192652
-    },
-    "google/transit": {
-      "star": 1021,
-      "created_at": "2015-07-15T18:03:46Z",
-      "id": 39152525
     },
     "sunpy/sunpy": {
       "star": 1029,
@@ -995286,11 +995226,6 @@
       "created_at": "2015-01-21T21:25:45Z",
       "id": 29616337
     },
-    "davidshariff/computer-science": {
-      "star": 860,
-      "created_at": "2013-10-02T12:17:46Z",
-      "id": 13270266
-    },
     "delebedev/DLIntrospection": {
       "star": 860,
       "created_at": "2013-01-02T13:52:41Z",
@@ -1039391,11 +1039326,6 @@
       "created_at": "2016-08-06T11:25:25Z",
       "id": 65079440
     },
-    "czz1233/GBByPass": {
-      "star": 768,
-      "created_at": "2022-03-16T09:14:19Z",
-      "id": 470508573
-    },
     "veorq/SipHash": {
       "star": 768,
       "created_at": "2014-03-23T09:51:00Z",
@@ -1074225,11 +1074155,6 @@
       "star": 867,
       "created_at": "2015-02-03T13:19:36Z",
       "id": 30243570
-    },
-    "mobomo/stately": {
-      "star": 1097,
-      "created_at": "2012-10-31T20:50:44Z",
-      "id": 6480488
     },
     "jasnig/ZJScrollPageView": {
       "star": 1097,
@@ -1111787,11 +1111712,6 @@
       "created_at": "2020-12-26T07:37:32Z",
       "id": 324505913
     },
-    "eclipse-streamsheets/streamsheets": {
-      "star": 480,
-      "created_at": "2019-10-04T09:44:32Z",
-      "id": 212782392
-    },
     "RSKriegs/finnhub-streaming-data-pipeline": {
       "star": 438,
       "created_at": "2022-11-28T12:39:44Z",
@@ -1112066,11 +1111986,6 @@
       "star": 417,
       "created_at": "2019-06-10T18:09:30Z",
       "id": 191221181
-    },
-    "erika-e/dbt-tips": {
-      "star": 406,
-      "created_at": "2021-05-23T14:53:10Z",
-      "id": 370080434
     },
     "Velir/dbt-ga4": {
       "star": 400,
@@ -1121014,11 +1120929,6 @@
       "created_at": "2021-03-27T13:12:50Z",
       "id": 352076475
     },
-    "nicosandller/easy-floorplan": {
-      "star": 417,
-      "created_at": "2026-05-21T05:05:04Z",
-      "id": 1245294334
-    },
     "irshu355/Android-WYSIWYG-Editor": {
       "star": 412,
       "created_at": "2016-04-30T07:30:18Z",
@@ -1121948,11 +1121858,6 @@
       "star": 405,
       "created_at": "2021-08-22T16:42:23Z",
       "id": 398849559
-    },
-    "brownie-mix/aave-flashloan-mix": {
-      "star": 401,
-      "created_at": "2020-05-06T10:06:56Z",
-      "id": 261721109
     },
     "ConsenSys-archive/truffle-hdwallet-provider": {
       "star": 400,
@@ -1132651,11 +1132556,6 @@
       "created_at": "2015-02-09T23:01:13Z",
       "id": 30563524
     },
-    "IBM/zshot": {
-      "star": 400,
-      "created_at": "2022-02-11T13:13:08Z",
-      "id": 458192293
-    },
     "zpm-zsh/zpm": {
       "star": 400,
       "created_at": "2015-03-21T16:21:44Z",
@@ -1142526,11 +1142426,6 @@
       "star": 492,
       "created_at": "2019-05-30T22:18:53Z",
       "id": 189489748
-    },
-    "Shrey113/Adb-Device-Manager-2": {
-      "star": 492,
-      "created_at": "2025-11-10T15:29:00Z",
-      "id": 1093596767
     },
     "PoojaB26/ParsingJSON-Flutter": {
       "star": 491,
@@ -1167773,11 +1167668,6 @@
       "created_at": "2017-10-13T03:05:39Z",
       "id": 106771696
     },
-    "MorFansLab/LiteWebChat_Frame": {
-      "star": 401,
-      "created_at": "2018-12-07T18:01:12Z",
-      "id": 160858447
-    },
     "siqichen-usc/LeetCode-SQL-Summary": {
       "star": 401,
       "created_at": "2020-03-21T00:25:08Z",
@@ -1179383,11 +1179273,6 @@
       "created_at": "2025-01-20T21:26:43Z",
       "id": 919707465
     },
-    "WeiChiaChang/easter-egg-collection": {
-      "star": 401,
-      "created_at": "2017-07-27T16:10:21Z",
-      "id": 98556801
-    },
     "natashaklingenbrunn/Transformer-Time-Series-Forecasting": {
       "star": 401,
       "created_at": "2021-02-22T13:15:31Z",
@@ -1179937,11 +1179822,6 @@
       "star": 405,
       "created_at": "2020-10-26T15:37:31Z",
       "id": 307420604
-    },
-    "pazguille/aload": {
-      "star": 405,
-      "created_at": "2013-07-02T11:56:21Z",
-      "id": 11123919
     },
     "BitgetLimited/proof-of-reserves": {
       "star": 457,
@@ -1185542,11 +1185422,6 @@
       "star": 494,
       "created_at": "2018-08-17T19:52:18Z",
       "id": 145160844
-    },
-    "DockYard/elixir-mail": {
-      "star": 494,
-      "created_at": "2016-02-09T16:43:15Z",
-      "id": 51380778
     },
     "Ceiridge/Chrome-Developer-Mode-Extension-Warning-Patcher": {
       "star": 494,
@@ -1193142,11 +1193017,6 @@
       "star": 407,
       "created_at": "2014-06-16T18:40:45Z",
       "id": 20896145
-    },
-    "IBM/molformer": {
-      "star": 407,
-      "created_at": "2022-11-07T18:48:17Z",
-      "id": 563024131
     },
     "zhaoyun0071/roop-windows-GUI": {
       "star": 407,
@@ -1236420,11 +1236290,6 @@
       "created_at": "2024-07-14T09:55:10Z",
       "id": 828487049
     },
-    "TortugaResearch/DotNet-ORM-Cookbook": {
-      "star": 402,
-      "created_at": "2016-10-27T00:43:53Z",
-      "id": 72056946
-    },
     "doitlikejustin/amazon-wish-lister": {
       "star": 402,
       "created_at": "2011-09-07T05:47:25Z",
@@ -1236664,11 +1236529,6 @@
       "star": 426,
       "created_at": "2018-06-25T19:55:03Z",
       "id": 138643111
-    },
-    "parallelbgls/Modbus.Net": {
-      "star": 426,
-      "created_at": "2014-07-23T05:44:06Z",
-      "id": 22133223
     },
     "PacktPublishing/Mastering-Python-Design-Patterns-Second-Edition": {
       "star": 426,
@@ -1242940,11 +1242800,6 @@
       "created_at": "2017-03-24T11:10:33Z",
       "id": 86059571
     },
-    "menloresearch/asimov-v0": {
-      "star": 774,
-      "created_at": "2026-01-27T03:30:43Z",
-      "id": 1142971312
-    },
     "fabio-rovai/open-ontologies": {
       "star": 401,
       "created_at": "2026-03-09T09:08:58Z",
@@ -1244789,11 +1244644,6 @@
       "star": 697,
       "created_at": "2022-01-02T22:03:10Z",
       "id": 443879524
-    },
-    "RadishXN/run-abroad": {
-      "star": 416,
-      "created_at": "2026-08-12T02:54:15Z",
-      "id": 1331550659
     },
     "odgrillo/Snap.swift": {
       "star": 416,
@@ -1247048,11 +1246898,6 @@
       "created_at": "2026-07-11T15:39:30Z",
       "id": 1297568442
     },
-    "ant-research/4DAnyone": {
-      "star": 528,
-      "created_at": "2026-08-10T07:46:06Z",
-      "id": 1329561971
-    },
     "RealXiaoze/humanoid-motion-intelligence": {
       "star": 401,
       "created_at": "2026-07-19T13:30:01Z",
@@ -1247221,11 +1247066,6 @@
       "star": 402,
       "created_at": "2026-02-02T07:13:32Z",
       "id": 1147763519
-    },
-    "chaseai-yt/claudex-loop": {
-      "star": 909,
-      "created_at": "2026-06-05T00:51:06Z",
-      "id": 1259888079
     },
     "zenstory-ai/drama-skills": {
       "star": 414,
@@ -1248899,11 +1248739,6 @@
       "star": 401,
       "created_at": "2026-02-26T13:58:09Z",
       "id": 1167623648
-    },
-    "KaleidonKep99/OmniMIDI": {
-      "star": 401,
-      "created_at": "2016-01-22T22:39:59Z",
-      "id": 50211957
     },
     "open-condo-software/condo": {
       "star": 401,
@@ -1252015,11 +1251850,6 @@
       "id": 1334897143,
       "desc": "项目定位与用途:AutoResearch 是一个面向 AI 和机器学习研究的开源智能体工作流，目标是把研究想法推进到“可用于写论文的证据包”。它既可以接收已有研究想法，也可以从近期论文、开发者社区和开源趋势中发掘方向，覆盖从构想到结果沉淀的完整流程。  \n\n解决的问题:它主要解决研究过程中从“灵感”到“可验证证据”之间流程分散、重复试错多、结论难以复核的问题。项目强调减少幻觉，依靠实验、独立评审和盲审来校验结果，并把计划、代码、日志、指标和失败原因落盘，方便研究者追踪、接手或中止。  \n\n使用场景:适合需要系统化开展 AI/ML 课题探索的研究人员、工程师和团队。既可用于尚无明确题目的方向发现，也可直接执行已有想法，输出实验代码、运行记录、结果分析和独立评审；也适合希望把研究过程整理成论文前期证据包的场景。  \n\n技术架构与特性:项目采用有状态、可恢复的工作流，支持基于试验结果持续迭代，并结合独立评审推进下一轮执行。其核心特性包括跨领域想法生成、至少三种不同模型参与的独立多模型评审，以及把研究计划、运行日志、指标、批判报告和盲审结果写入磁盘。项目为 Apache-2.0 许可，支持 Python 3.10+。",
       "desc_updated_at": "2026-09-09"
-    },
-    "hotdata-dev/hotdata-cli": {
-      "star": 579,
-      "created_at": "2026-03-03T18:51:54Z",
-      "id": 1171918649
     },
     "Pikapika260214/rw-consulting-ppt": {
       "star": 402,
@@ -1261103,11 +1260933,6 @@
       "created_at": "2026-07-26T22:34:10Z",
       "id": 1313210641
     },
-    "kydlikebtc/awesome-jev": {
-      "star": 437,
-      "created_at": "2026-09-22T02:22:54Z",
-      "id": 1380762959
-    },
     "TypeLLM/TypeLLM": {
       "star": 654,
       "created_at": "2026-09-17T12:41:27Z",
@@ -1263064,11 +1262889,6 @@
       "created_at": "2023-08-04T07:40:16Z",
       "id": 674542361
     },
-    "OpSafari/hypoarena": {
-      "star": 546,
-      "created_at": "2026-09-30T03:35:45Z",
-      "id": 1396918266
-    },
     "soevai/MetaSword": {
       "star": 400,
       "created_at": "2024-08-26T03:18:01Z",
@@ -1263857,11 +1263677,6 @@
       "desc": "项目定位与用途:\nDroidDeck是一款将Valve SteamOS体验移植至Android平台的开源项目。它主要在搭载Adreno GPU的Android掌机上运行Valve的Steam客户端Big Picture模式，并借助ARM64 Proton技术支持运行Windows游戏。项目旨在为Android设备提供完整的Steam游戏库访问能力，同时集成桌面环境、模拟器及Linux应用安装功能，打造一体化的移动端游戏与计算平台。\n\n解决的问题:\n该项目主要解决Android掌机缺乏原生SteamOS体验及Windows游戏运行环境的问题。传统Android设备无法直接运行PC游戏或Valve官方客户端，而DroidDeck通过底层兼容层与运行时环境，免Root即可在Android系统上启动Steam Big Picture。它填补了移动端掌机在跨平台游戏兼容、桌面级应用管理及Linux软件生态接入方面的空白，降低了玩家获取PC游戏库的门槛。\n\n使用场景:\n适用于运行Android 9及以上系统且配备Adreno 730或更新型号GPU的掌机用户。典型场景包括：在Android设备上直接启动Steam Big Picture游玩Windows游戏；通过内置桌面环境进行文件管理或运行模拟器；利用Flatpak或AppImage安装Linux应用；以及需要跨平台游戏串流或本地运行的移动游戏玩家。目标用户为Android掌机持有者及希望拓展移动端游戏库的PC玩家。\n\n技术架构与特性:\n项目基于Android 9+环境构建，无需Root权限。核心依赖ARM64 Proton实现Windows游戏兼容，集成PulseAudio 13.0处理音频输出，并通过Flatpak支持ARM64 Linux应用安装。桌面合成采用软件渲染，内置文件管理器、多语言本地化及会话日志调试功能。近期更新修复了音频爆音、适配Adreno 650显卡及优化屏幕输出尺寸。项目采用GPL-3.0协议，支持Docker本地编译。",
       "desc_updated_at": "2026-10-07"
     },
-    "samwhosung/benilla": {
-      "star": 497,
-      "created_at": "2026-07-24T05:31:27Z",
-      "id": 1310665103
-    },
     "dsda-org/dsda-doom": {
       "star": 493,
       "created_at": "2021-01-15T23:13:58Z",
@@ -1264348,11 +1264163,6 @@
       "id": 1385896447,
       "desc": "项目定位与用途:\n本项目是专为 dsh 生态设计的免费模型插件。其核心定位是为用户提供无需登录、注册或配置 API Key 即可直接调用的免费模型通道。插件通过纯挂载方式运行，模型清单会跟随上游数据自动刷新，并内置一个 OpenAI 兼容的本地转发端口，旨在降低大模型接口的使用门槛，让用户在 dsh 环境中快速接入可用的免费算力资源。\n\n解决的问题:\n该项目主要解决大模型接口访问门槛高、配置繁琐及依赖付费或账号认证的问题。传统使用方式往往需要用户自行注册平台账号、申请并维护 API Key，且常受限于网络环境或地区限制。本插件通过内置的免费车道与本地转发机制，免去了繁琐的鉴权流程，同时以真实计算预算替代提示词伪装来控制模型思考强度，有效缓解了开发者与个人用户在获取稳定、低成本 AI 推理资源时的痛点。\n\n使用场景:\n该项目适用于希望零成本、零配置体验大模型能力的个人开发者、学生及研究人员。典型场景包括在 dsh 框架内进行 AI 辅助编程、本地代码审查与生成、日常问答与知识检索，以及作为 OpenAI 兼容接口的测试环境。目标用户主要为受限于网络出口条件、不愿承担 API 订阅费用或希望快速验证模型效果的群体，尤其适合需要频繁调用多模型进行对比实验或轻量级开发的场景。\n\n技术架构与特性:\n项目采用纯插件架构，完全兼容 dsh 0.1.5 至 0.2.2-rc.5 内核版本，具备零依赖与无构建步骤的特性。技术层面通过渠道网关中继机制实现请求转发，近期提交持续优化截断响应处理与 CORS 跨域配置。核心特性包括模型清单自动同步上游、基于真实计算预算下发思考强度、提供 OpenAI 兼容本地端口，并以 MIT 协议开源。整体架构轻量，状态处于 Beta 阶段，服务可用性依赖用户本地网络出口实测。",
       "desc_updated_at": "2026-12-09"
-    },
-    "IBM/AMLSim": {
-      "star": 400,
-      "created_at": "2018-12-18T16:14:56Z",
-      "id": 162314529
     },
     "PrismorSec/prismor": {
       "star": 401,
@@ -1269195,11 +1269005,6 @@
       "created_at": "2026-10-09T03:21:52Z",
       "id": 1411225475
     },
-    "serfend/pydumpck": {
-      "star": 400,
-      "created_at": "2022-05-22T14:47:25Z",
-      "id": 495088788
-    },
     "Blueforcer/awtrix-ng": {
       "star": 400,
       "created_at": "2026-08-03T12:26:07Z",
@@ -1272299,11 +1272104,6 @@
       "created_at": "2026-10-18T02:21:29Z",
       "id": 1423919056
     },
-    "yldm-tech/taptapgo-app": {
-      "star": 884,
-      "created_at": "2016-04-02T03:47:39Z",
-      "id": 55276445
-    },
     "microsoft/XStudio": {
       "star": 1028,
       "created_at": "2022-04-28T09:18:16Z",
@@ -1272353,11 +1272153,6 @@
       "star": 733,
       "created_at": "2024-01-13T13:37:19Z",
       "id": 742825291
-    },
-    "yldm-tech/forma": {
-      "star": 854,
-      "created_at": "2022-12-07T03:37:33Z",
-      "id": 575234714
     },
     "CloudWave818/ieee-skills": {
       "star": 401,
@@ -1279922,11 +1279717,6 @@
       "created_at": "2025-05-06T21:49:57Z",
       "id": 979020187
     },
-    "zhbhun/rmbg": {
-      "star": 400,
-      "created_at": "2023-12-03T15:53:52Z",
-      "id": 726856524
-    },
     "dstrml/wu": {
       "star": 400,
       "created_at": "2026-08-28T07:47:50Z",
@@ -1284084,11 +1283874,6 @@
       "created_at": "2026-02-26T05:54:25Z",
       "id": 1167278921
     },
-    "shing-yu/7mao-novel-downloader": {
-      "star": 400,
-      "created_at": "2023-11-04T11:35:44Z",
-      "id": 714257871
-    },
     "luobinger/PerkRadar": {
       "star": 427,
       "created_at": "2026-11-08T08:22:48Z",
@@ -1285050,11 +1284835,6 @@
       "star": 400,
       "created_at": "2026-09-27T05:56:44Z",
       "id": 1390234592
-    },
-    "orwa-mahmoud/nightshift": {
-      "star": 449,
-      "created_at": "2026-07-14T09:23:55Z",
-      "id": 1300273081
     },
     "makepad/relax": {
       "star": 514,
@@ -1292145,11 +1291925,6 @@
       "created_at": "2014-11-23T13:39:15Z",
       "id": 27033552
     },
-    "buildasaurs/XcodeServerSDK": {
-      "star": 400,
-      "created_at": "2015-06-12T05:22:23Z",
-      "id": 37303571
-    },
     "LyraVoid/FinaSU": {
       "star": 400,
       "created_at": "2026-02-02T11:54:17Z",
@@ -1292706,11 +1292481,6 @@
       "star": 400,
       "created_at": "2022-06-17T13:49:57Z",
       "id": 504551955
-    },
-    "x4gpanell/JinX-X4G": {
-      "star": 400,
-      "created_at": "2026-10-06T07:17:50Z",
-      "id": 1406870811
     },
     "Rohansi/Mond": {
       "star": 400,
@@ -1293399,11 +1293169,6 @@
       "created_at": "2019-11-11T21:41:38Z",
       "id": 221075328
     },
-    "antfu/img-auto-parallax": {
-      "star": 611,
-      "created_at": "2026-11-30T07:59:14Z",
-      "id": 1477542128
-    },
     "Erriez/ESPHomePCPowerControlHomeAssistant": {
       "star": 400,
       "created_at": "2021-05-24T12:47:52Z",
@@ -1293438,11 +1293203,6 @@
       ],
       "gh_desc": "A WeChat alternative. Written in Swift 5.",
       "id": 52660585
-    },
-    "hackersandslackers/flask-sqlalchemy-tutorial": {
-      "star": 400,
-      "created_at": "2019-02-06T05:40:52Z",
-      "id": 169360484
     },
     "margelo/nitro-sqlite": {
       "star": 560,
@@ -1294930,11 +1294690,6 @@
       "star": 400,
       "created_at": "2026-07-19T06:27:45Z",
       "id": 1305475918
-    },
-    "M2Team/Privexec": {
-      "star": 400,
-      "created_at": "2017-06-03T14:16:07Z",
-      "id": 93252561
     },
     "fiatjaf/nos2x": {
       "star": 400,
@@ -1297220,11 +1296975,6 @@
       "created_at": "2021-12-16T06:58:01Z",
       "id": 438890605
     },
-    "iffiX/neutrino": {
-      "star": 407,
-      "created_at": "2026-08-30T03:41:52Z",
-      "id": 1351080076
-    },
     "OfficialKango/KANGO-XMD-V3": {
       "star": 739,
       "created_at": "2025-07-02T13:52:37Z",
@@ -1299065,11 +1298815,6 @@
       "created_at": "2025-01-24T02:30:38Z",
       "id": 921473983
     },
-    "ndbeals/winssh-pageant": {
-      "star": 400,
-      "created_at": "2020-07-22T02:14:45Z",
-      "id": 281551487
-    },
     "humanplane/homunculus": {
       "star": 400,
       "created_at": "2026-01-18T12:00:45Z",
@@ -1299669,11 +1299414,6 @@
       "created_at": "2026-08-07T18:32:36Z",
       "id": 1327036967
     },
-    "guilryder/clavier-plus": {
-      "star": 400,
-      "created_at": "2015-03-07T21:45:43Z",
-      "id": 31828630
-    },
     "Visual-Studio-Code/.github": {
       "star": 400,
       "created_at": "2022-10-12T21:21:58Z",
@@ -1299683,11 +1299423,6 @@
       "star": 407,
       "created_at": "2026-09-06T10:00:14Z",
       "id": 1359010097
-    },
-    "dellacmatt/sass-css3-mixins": {
-      "star": 529,
-      "created_at": "2011-07-03T07:54:53Z",
-      "id": 1990410
     },
     "DAGroup-PKU/PyRUA-Lean": {
       "star": 416,
@@ -1300390,11 +1300125,6 @@
       "star": 483,
       "created_at": "2026-11-25T15:50:24Z",
       "id": 1472008874
-    },
-    "YUCLing/open-orpheus": {
-      "star": 401,
-      "created_at": "2026-03-04T20:47:39Z",
-      "id": 1172926830
     },
     "Bush2021/edge_installer": {
       "star": 400,
@@ -1301440,11 +1301170,6 @@
       "created_at": "2024-11-25T21:00:45Z",
       "id": 894150355
     },
-    "codemerx/CodemerxDecompile": {
-      "star": 400,
-      "created_at": "2020-06-11T18:51:42Z",
-      "id": 271623910
-    },
     "bharinosha/portfolio-analysis": {
       "star": 483,
       "created_at": "2026-12-13T23:27:31Z",
@@ -1302071,6 +1301796,471 @@
       "star": 429,
       "created_at": "2026-10-11T13:54:46Z",
       "id": 1414394343
+    },
+    "lymvista/DeskDive": {
+      "star": 1450,
+      "created_at": "2026-12-15T09:45:49Z",
+      "id": 1497571407
+    },
+    "4ier/neo": {
+      "star": 756,
+      "created_at": "2025-11-03T13:53:10Z",
+      "id": 1088816938
+    },
+    "isaiahagi/roblox-ai": {
+      "star": 400,
+      "created_at": "2026-10-18T07:14:55Z",
+      "id": 1424095754
+    },
+    "StaysUp/agentbus": {
+      "star": 767,
+      "created_at": "2026-11-06T20:23:23Z",
+      "id": 1448712866
+    },
+    "IBM-Labs/AMLSim": {
+      "star": 400,
+      "created_at": "2018-12-18T16:14:56Z",
+      "id": 162314529
+    },
+    "eclipse-archived/streamsheets": {
+      "star": 480,
+      "created_at": "2019-10-04T09:44:32Z",
+      "id": 212782392
+    },
+    "asimovinc/asimov-v0": {
+      "star": 774,
+      "created_at": "2026-01-27T03:30:43Z",
+      "id": 1142971312
+    },
+    "acryldev/acryl": {
+      "star": 557,
+      "created_at": "2026-08-25T15:53:56Z",
+      "id": 1346337331
+    },
+    "mizaawa/ZakoProxyCLI": {
+      "star": 407,
+      "created_at": "2026-10-15T13:50:55Z",
+      "id": 1420806989
+    },
+    "MinghaoFu/lewam": {
+      "star": 403,
+      "created_at": "2026-06-24T06:32:44Z",
+      "id": 1278844214
+    },
+    "irori-org/easy-floorplan": {
+      "star": 417,
+      "created_at": "2026-05-21T05:05:04Z",
+      "id": 1245294334
+    },
+    "inikolax/remiqora": {
+      "star": 400,
+      "created_at": "2026-09-17T13:09:15Z",
+      "id": 1374457005
+    },
+    "mirabase/mirabase": {
+      "star": 412,
+      "created_at": "2026-12-07T09:34:39Z",
+      "id": 1486824926
+    },
+    "IBM-Labs/zshot": {
+      "star": 400,
+      "created_at": "2022-02-11T13:13:08Z",
+      "id": 458192293
+    },
+    "arvindrk/extract-design-system": {
+      "star": 403,
+      "created_at": "2026-03-22T18:03:40Z",
+      "id": 1188886556
+    },
+    "made-in-common/img-auto-parallax": {
+      "star": 611,
+      "created_at": "2026-11-30T07:59:14Z",
+      "id": 1477542128
+    },
+    "nexu-io/opentv": {
+      "star": 638,
+      "created_at": "2026-12-14T16:35:31Z",
+      "id": 1496612577
+    },
+    "chaseai-yt/council": {
+      "star": 909,
+      "created_at": "2026-06-05T00:51:06Z",
+      "id": 1259888079
+    },
+    "xy-tuoren/MSnip": {
+      "star": 485,
+      "created_at": "2026-11-12T06:40:07Z",
+      "id": 1454926200
+    },
+    "SparkofSpike/Brain4Agent": {
+      "star": 411,
+      "created_at": "2026-11-08T01:38:31Z",
+      "id": 1449883565
+    },
+    "cv-cat/LarkAgentX": {
+      "star": 400,
+      "created_at": "2025-04-16T10:11:15Z",
+      "id": 967347483
+    },
+    "AnnenkovLabs/girl-agent": {
+      "star": 400,
+      "created_at": "2026-05-04T17:58:06Z",
+      "id": 1229111282
+    },
+    "knulli-cfw/knulli-linux": {
+      "star": 401,
+      "created_at": "2025-09-12T00:53:27Z",
+      "id": 1055227210
+    },
+    "catcrm-ai/aicrm": {
+      "star": 2993,
+      "created_at": "2018-01-29T13:25:43Z",
+      "desc": "",
+      "language": "",
+      "topics": [],
+      "gh_desc": "LinkToken is an open-source token manager that provides token transfer, statistics, and management services.",
+      "id": 119385664
+    },
+    "memexgarden/memex-legacy": {
+      "star": 4704,
+      "created_at": "2017-04-01T20:33:06Z",
+      "desc": "",
+      "language": "TypeScript",
+      "topics": [
+        "annotate",
+        "annotation",
+        "annotations",
+        "browser-extension",
+        "chrome-extension",
+        "firefox-addon",
+        "full-text-search",
+        "javascript",
+        "note-taking",
+        "research",
+        "typescript",
+        "web-extension"
+      ],
+      "gh_desc": "Browser extension to curate, annotate, and discuss the most valuable content and ideas on the web. As individuals, teams and communities.",
+      "id": 86941132
+    },
+    "Shrey113/Adb-Device-Manager": {
+      "star": 492,
+      "created_at": "2025-11-10T15:29:00Z",
+      "id": 1093596767
+    },
+    "devswha/patina": {
+      "star": 400,
+      "created_at": "2026-02-24T06:59:15Z",
+      "id": 1165440411
+    },
+    "Jonnyhlkw/muse-xkit": {
+      "star": 445,
+      "created_at": "2026-12-10T06:37:54Z",
+      "id": 1490907058
+    },
+    "radareorg/radare2-mcp": {
+      "star": 400,
+      "created_at": "2025-03-22T22:34:03Z",
+      "id": 953244333
+    },
+    "CodelyTV/agent-harness": {
+      "star": 400,
+      "created_at": "2026-04-07T12:59:16Z",
+      "id": 1203856939
+    },
+    "hyscaler/HyCanvas": {
+      "star": 400,
+      "created_at": "2026-06-21T12:55:24Z",
+      "id": 1276025294
+    },
+    "nodeloc/yunamo": {
+      "star": 465,
+      "created_at": "2026-11-20T04:52:45Z",
+      "id": 1464994633
+    },
+    "robbyant-research/4DAnyone": {
+      "star": 528,
+      "created_at": "2026-08-10T07:46:06Z",
+      "id": 1329561971
+    },
+    "Zen-Labs-Corp/hatamoto-sdk": {
+      "star": 485,
+      "created_at": "2026-10-21T21:33:13Z",
+      "id": 1428953354
+    },
+    "naklecha/caramel-2": {
+      "star": 502,
+      "created_at": "2026-12-16T01:37:29Z",
+      "id": 1498578373
+    },
+    "anaconda-graveyard/docker-images": {
+      "star": 857,
+      "created_at": "2014-07-03T19:24:05Z",
+      "id": 21474301
+    },
+    "MobilityData/gtfs": {
+      "star": 1021,
+      "created_at": "2015-07-15T18:03:46Z",
+      "id": 39152525
+    },
+    "Z-Anatomy/Models-of-human-anatomy": {
+      "star": 425,
+      "created_at": "2024-06-07T14:55:19Z",
+      "id": 811915955
+    },
+    "andrewtimberlake/elixir-mail": {
+      "star": 494,
+      "created_at": "2016-02-09T16:43:15Z",
+      "id": 51380778
+    },
+    "IBM-Labs/Dromedary": {
+      "star": 1138,
+      "created_at": "2023-05-03T18:50:14Z",
+      "id": 635924825
+    },
+    "made-in-common/magic-string": {
+      "star": 2760,
+      "created_at": "2014-11-03T23:10:14Z",
+      "desc": "",
+      "language": "JavaScript",
+      "topics": [],
+      "gh_desc": "Manipulate strings like a wizard",
+      "id": 26143240
+    },
+    "yldm-ai/taptapgo-app": {
+      "star": 884,
+      "created_at": "2016-04-02T03:47:39Z",
+      "id": 55276445
+    },
+    "hotdata-dev/cli": {
+      "star": 579,
+      "created_at": "2026-03-03T18:51:54Z",
+      "id": 1171918649
+    },
+    "KitsunePie/AppErrorTracker": {
+      "star": 712,
+      "created_at": "2022-05-06T17:25:03Z",
+      "id": 489438980
+    },
+    "chasmlol/reflex2-framewarp-reshade": {
+      "star": 422,
+      "created_at": "2026-12-11T00:44:54Z",
+      "id": 1492012323
+    },
+    "xuxiaoxiang0721-tech/javmem": {
+      "star": 411,
+      "created_at": "2026-11-20T09:33:08Z",
+      "id": 1465236985
+    },
+    "parallelbgls/transport": {
+      "star": 426,
+      "created_at": "2014-07-23T05:44:06Z",
+      "id": 22133223
+    },
+    "Sleeping888/DA-PG-SHWATCN": {
+      "star": 401,
+      "created_at": "2026-11-23T07:00:46Z",
+      "id": 1468404958
+    },
+    "HZDavy/MoteDeck": {
+      "star": 402,
+      "created_at": "2026-10-24T14:16:56Z",
+      "id": 1432254978
+    },
+    "BugeStudioTeam/Buge-App-Manager": {
+      "star": 402,
+      "created_at": "2026-03-02T11:54:06Z",
+      "id": 1170682294
+    },
+    "Mobomo-Archive/stately": {
+      "star": 1097,
+      "created_at": "2012-10-31T20:50:44Z",
+      "id": 6480488
+    },
+    "dkaraush/tinyasr": {
+      "star": 407,
+      "created_at": "2026-11-09T11:36:19Z",
+      "id": 1451288212
+    },
+    "madrays/trackferry": {
+      "star": 403,
+      "created_at": "2026-11-24T03:09:47Z",
+      "id": 1469586948
+    },
+    "upipes/PipeNet-Expansion": {
+      "star": 403,
+      "created_at": "2026-02-05T14:27:57Z",
+      "id": 1150649463
+    },
+    "benilla-dev/benilla": {
+      "star": 497,
+      "created_at": "2026-07-24T05:31:27Z",
+      "id": 1310665103
+    },
+    "dellacmatt/sass-css-mixins": {
+      "star": 529,
+      "created_at": "2011-07-03T07:54:53Z",
+      "id": 1990410
+    },
+    "yldm-ai/forma": {
+      "star": 854,
+      "created_at": "2022-12-07T03:37:33Z",
+      "id": 575234714
+    },
+    "skydeadpeng/hongguo-android-cast": {
+      "star": 410,
+      "created_at": "2026-10-24T11:47:38Z",
+      "id": 1432126971
+    },
+    "ATIpiu/PiuLink-Community": {
+      "star": 430,
+      "created_at": "2026-11-24T14:53:43Z",
+      "id": 1470315111
+    },
+    "portable-markdown/pmd-rs": {
+      "star": 403,
+      "created_at": "2026-12-11T18:45:28Z",
+      "id": 1493057936
+    },
+    "lexifina/lean-us-law": {
+      "star": 401,
+      "created_at": "2026-12-05T00:45:54Z",
+      "id": 1484161144
+    },
+    "tth05/obsidian-completr": {
+      "star": 401,
+      "created_at": "2021-11-25T15:16:46Z",
+      "id": 431889583
+    },
+    "11charts/11charts-app": {
+      "star": 834,
+      "created_at": "2026-12-12T16:47:27Z",
+      "id": 1494133523
+    },
+    "azakhary/humanoit": {
+      "star": 981,
+      "created_at": "2026-12-15T16:09:30Z",
+      "id": 1498030094
+    },
+    "Playmate111/Playmate": {
+      "star": 410,
+      "created_at": "2025-04-28T06:14:43Z",
+      "id": 974016903
+    },
+    "geohot0199/JEPA": {
+      "star": 465,
+      "created_at": "2026-12-15T12:19:44Z",
+      "id": 1497743556
+    },
+    "Brainitech/Brain_Shell": {
+      "star": 401,
+      "created_at": "2026-02-17T09:18:42Z",
+      "id": 1159876704
+    },
+    "xenios-jp/XeniOS": {
+      "star": 401,
+      "created_at": "2026-03-07T09:47:31Z",
+      "id": 1175147635
+    },
+    "stanford-cs336/assignment2-systems": {
+      "star": 400,
+      "created_at": "2025-04-17T06:11:09Z",
+      "id": 967870804
+    },
+    "Housz/awesome-simulation": {
+      "star": 400,
+      "created_at": "2022-05-30T14:05:33Z",
+      "id": 497968955
+    },
+    "cbingb666/115master": {
+      "star": 1059,
+      "created_at": "2025-01-24T18:44:49Z",
+      "id": 921857502
+    },
+    "ElloboDK/KeyCat": {
+      "star": 403,
+      "created_at": "2026-11-23T02:46:10Z",
+      "id": 1468208330
+    },
+    "AKolenda/openxplorer": {
+      "star": 403,
+      "created_at": "2026-09-12T19:54:30Z",
+      "id": 1367645542
+    },
+    "libukai/awesome-deepseek-harness": {
+      "star": 400,
+      "created_at": "2026-08-13T13:47:48Z",
+      "id": 1333167552
+    },
+    "kenzok8/openwrt-clashoo": {
+      "star": 400,
+      "created_at": "2026-04-04T06:11:58Z",
+      "id": 1201045044
+    },
+    "anthropics/claude-code-monitoring-guide": {
+      "star": 400,
+      "created_at": "2025-07-29T02:20:23Z",
+      "id": 1028078990
+    },
+    "PostHog/tastelab": {
+      "star": 409,
+      "created_at": "2026-12-09T00:20:38Z",
+      "id": 1489185904
+    },
+    "Ivorisnoob/Koda": {
+      "star": 400,
+      "created_at": "2025-12-03T11:43:56Z",
+      "id": 1109136457
+    },
+    "viromedia/virocore": {
+      "star": 400,
+      "created_at": "2017-11-15T05:52:05Z",
+      "id": 110789560
+    },
+    "Awis13/liberty-pro-max": {
+      "star": 400,
+      "created_at": "2026-11-02T00:23:18Z",
+      "id": 1442347368
+    },
+    "IBM-Labs/molformer": {
+      "star": 407,
+      "created_at": "2022-11-07T18:48:17Z",
+      "id": 563024131
+    },
+    "opencap-org/opencap-core": {
+      "star": 400,
+      "created_at": "2022-10-04T18:44:36Z",
+      "id": 545650997
+    },
+    "femga/rdr3_discoveries": {
+      "star": 400,
+      "created_at": "2020-02-16T03:57:59Z",
+      "id": 240828106
+    },
+    "RROrg/fn-apps": {
+      "star": 400,
+      "created_at": "2025-11-25T07:13:14Z",
+      "id": 1103668420
+    },
+    "huangder/Lumi_Books": {
+      "star": 400,
+      "created_at": "2026-06-28T16:13:23Z",
+      "id": 1283168520
+    },
+    "exeldro/obs-audio-monitor": {
+      "star": 400,
+      "created_at": "2021-01-19T12:47:11Z",
+      "id": 330977464
+    },
+    "ThunderVVV/HaWoR": {
+      "star": 400,
+      "created_at": "2024-12-27T15:09:04Z",
+      "id": 909025653
+    },
+    "diegobruegger-prog/cablepeek": {
+      "star": 400,
+      "created_at": "2026-11-24T19:27:24Z",
+      "id": 1470698555
     }
   }
 }
