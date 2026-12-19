@@ -13946,21 +13946,6 @@
       "gh_desc": "Comprehensive paid advertising audit & optimization skill for Claude Code. 250+ checks across Google, Meta, YouTube, LinkedIn, TikTok, Microsoft & Apple Ads with weighted scoring, parallel agents, industry templates, and AI creative generation.",
       "id": 1155383451
     },
-    "michaelshimeles/ralphy": {
-      "star": 2951,
-      "created_at": "2026-01-15T21:23:21Z",
-      "desc": "",
-      "language": "TypeScript",
-      "topics": [
-        "claude-code",
-        "opencode",
-        "ralph-loop",
-        "ralph-wiggum",
-        "ralphy"
-      ],
-      "gh_desc": "My Ralph Wiggum setup, an autonomous bash script that runs Claude Code, Codex, OpenCode, Cursor agent, Qwen & Droid in a loop until your PRD is complete.",
-      "id": 1135260262
-    },
     "peteromallet/desloppify": {
       "star": 3004,
       "created_at": "2026-02-11T17:27:42Z",
@@ -250170,15 +250155,6 @@
       "topics": [],
       "gh_desc": "A curated list of engineering blogs of startup and enterprise companies",
       "id": 26743136
-    },
-    "zs1083339604/FaceWinUnlock-Tauri": {
-      "star": 1857,
-      "created_at": "2026-01-02T06:12:06Z",
-      "desc": "",
-      "language": "Vue",
-      "topics": [],
-      "gh_desc": "一款基于 Tauri 框架开发的现代化 Windows 面容识别解锁增强软件。它通过自定义 Credential Provider (DLL) 注入 Windows 登录界面，结合前端 Vue 3 和后端 OpenCV 人脸识别算法，为用户提供类似 Windows Hello 的解锁体验。",
-      "id": 1126550681
     },
     "actions/stale": {
       "star": 1694,
@@ -760691,20 +760667,6 @@
       "gh_desc": "The Rails adapter for Inertia.js.",
       "id": 207580518
     },
-    "openchoreo/openchoreo": {
-      "star": 1279,
-      "created_at": "2025-02-28T14:34:35Z",
-      "desc": "",
-      "language": "Go",
-      "topics": [
-        "developer-platform",
-        "hacktoberfest",
-        "internal-developer-platform",
-        "openchoreo"
-      ],
-      "gh_desc": "OpenChoreo is a developer platform for Kubernetes",
-      "id": 940640976
-    },
     "siderolabs/omni": {
       "star": 1251,
       "created_at": "2024-02-29T13:12:09Z",
@@ -773903,11 +773865,6 @@
       "star": 822,
       "created_at": "2024-03-26T19:36:33Z",
       "id": 777941000
-    },
-    "arcadeai-labs/smithery-cli": {
-      "star": 811,
-      "created_at": "2024-12-22T04:43:16Z",
-      "id": 906846835
     },
     "cyberkaida/reverse-engineering-assistant": {
       "star": 795,
@@ -878374,11 +878331,6 @@
       "created_at": "2014-09-07T21:04:40Z",
       "id": 23770986
     },
-    "Rishabh-creator601/Books": {
-      "star": 993,
-      "created_at": "2025-06-15T09:08:58Z",
-      "id": 1002344498
-    },
     "sasa1977/boundary": {
       "star": 980,
       "created_at": "2019-08-11T11:06:19Z",
@@ -942245,11 +942197,6 @@
       "star": 1021,
       "created_at": "2020-06-02T14:00:40Z",
       "id": 268816662
-    },
-    "zepen/predict_Lottery_ticket": {
-      "star": 1021,
-      "created_at": "2018-04-24T09:09:39Z",
-      "id": 130827252
     },
     "masonlr/obsidian-starter-templates": {
       "star": 1021,
@@ -1114055,11 +1114002,6 @@
       "created_at": "2025-06-18T22:04:29Z",
       "id": 1004596753
     },
-    "NASA-IMPACT/hls-foundation-os": {
-      "star": 404,
-      "created_at": "2023-07-11T15:05:32Z",
-      "id": 665159107
-    },
     "Tavris1/AI-Toolkit-Easy-Install": {
       "star": 494,
       "created_at": "2025-06-17T17:25:34Z",
@@ -1138036,11 +1137978,6 @@
       "created_at": "2022-01-08T12:04:48Z",
       "id": 445808007
     },
-    "ethereum/ethereum-org": {
-      "star": 401,
-      "created_at": "2015-03-17T16:35:38Z",
-      "id": 32406040
-    },
     "yippee-ki-yay/eth-dev-reading-list": {
       "star": 401,
       "created_at": "2017-10-12T06:42:34Z",
@@ -1155078,11 +1155015,6 @@
       "created_at": "2017-03-22T11:23:21Z",
       "id": 85819475
     },
-    "divyanshub024/AndroidDraw": {
-      "star": 449,
-      "created_at": "2018-05-17T16:34:39Z",
-      "id": 133841401
-    },
     "alyssaxuu/figma-platformer-engine": {
       "star": 449,
       "created_at": "2019-03-09T18:52:02Z",
@@ -1158062,11 +1157994,6 @@
       "star": 437,
       "created_at": "2012-11-17T23:03:30Z",
       "id": 6741148
-    },
-    "Uniswap/v2-subgraph": {
-      "star": 437,
-      "created_at": "2020-01-28T18:48:44Z",
-      "id": 236812560
     },
     "xym-ee/electronics": {
       "star": 437,
@@ -1200248,11 +1200175,6 @@
       "created_at": "2013-08-12T22:03:02Z",
       "id": 12067343
     },
-    "j-w-yun/optimizer-visualization": {
-      "star": 401,
-      "created_at": "2018-02-05T01:16:48Z",
-      "id": 120239124
-    },
     "rpetit3/fastq-dl": {
       "star": 401,
       "created_at": "2019-10-10T13:02:30Z",
@@ -1202982,11 +1202904,6 @@
       "star": 418,
       "created_at": "2017-04-08T13:13:18Z",
       "id": 87634891
-    },
-    "tinybirdco/web-analytics-starter-kit": {
-      "star": 418,
-      "created_at": "2022-09-02T11:11:18Z",
-      "id": 531893014
     },
     "ericzzj1989/Awesome-Image-Matching": {
       "star": 418,
@@ -1225478,11 +1225395,6 @@
       "created_at": "2026-03-19T19:57:32Z",
       "id": 1186603824
     },
-    "antfu/qr-scanner-wechat": {
-      "star": 400,
-      "created_at": "2023-07-19T19:55:16Z",
-      "id": 668435109
-    },
     "murtaza-nasir/pdf3md": {
       "star": 400,
       "created_at": "2025-05-26T21:37:34Z",
@@ -1241419,11 +1241331,6 @@
       "star": 838,
       "created_at": "2021-10-23T23:56:58Z",
       "id": 420548535
-    },
-    "kui123456789/free-account-tool": {
-      "star": 1041,
-      "created_at": "2026-06-27T15:00:12Z",
-      "id": 1282277298
     },
     "pvpgn/pvpgn-server": {
       "star": 641,
@@ -1257968,11 +1257875,6 @@
       "created_at": "2026-08-23T07:04:50Z",
       "id": 1343476178
     },
-    "GaoSSR/Kiri": {
-      "star": 434,
-      "created_at": "2026-05-22T12:15:19Z",
-      "id": 1246655746
-    },
     "Mak5er/AirCard": {
       "star": 443,
       "created_at": "2026-09-16T22:20:15Z",
@@ -1259630,11 +1259532,6 @@
       "gh_desc": "A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.",
       "id": 945551361
     },
-    "qiz029/dscode": {
-      "star": 425,
-      "created_at": "2026-09-11T09:40:02Z",
-      "id": 1365776373
-    },
     "AgriciDaniel/compass": {
       "star": 506,
       "created_at": "2026-08-26T18:00:16Z",
@@ -1260344,11 +1260241,6 @@
       "star": 421,
       "created_at": "2026-09-21T00:00:02Z",
       "id": 1378880709
-    },
-    "pgp00/beadrelief": {
-      "star": 411,
-      "created_at": "2026-08-29T06:03:08Z",
-      "id": 1350322368
     },
     "MorpheApp/PotHelper": {
       "star": 401,
@@ -1263221,11 +1263113,6 @@
       "created_at": "2026-09-24T23:37:44Z",
       "id": 1386487703
     },
-    "spytensor/openmozi": {
-      "star": 404,
-      "created_at": "2026-07-15T11:55:38Z",
-      "id": 1301563271
-    },
     "danieldonda/Cybersecurity101": {
       "star": 400,
       "created_at": "2023-10-18T14:37:17Z",
@@ -1263744,11 +1263631,6 @@
       "id": 1379137016,
       "desc": "项目定位与用途:\nomnirush-gui 是一款面向开发者的桌面端编程智能体应用。该项目旨在为用户提供本地化的代码辅助工作流，允许用户在自己的项目环境中直接与 AI 编程代理进行交互。应用默认集成 GPT 6 Astra 模型，并支持通过内置模型选择器切换至账户目录中的其他前沿模型。其核心定位是打造一款免费访问顶级大模型、深度集成于本地开发环境的桌面级代码协作工具，帮助用户高效完成代码编写与项目管理。\n\n解决的问题:\n传统 AI 编程助手多依赖云端网页或插件，存在上下文隔离、项目文件访问受限及调用成本高等痛点。本项目通过独立桌面客户端打破云端交互局限，使用户能在本地安全调用前沿模型。同时解决了多模型配置繁琐的问题，提供统一界面实现无缝切换。此外，针对上下文管理与交互确认机制的优化，有效降低了误操作风险，提升了本地 AI 辅助编程的稳定性与可控性，满足开发者对隐私与效率的双重需求。\n\n使用场景:\n该项目主要面向独立开发者、软件工程师及 AI 辅助编程爱好者。典型场景包括在本地代码仓库中直接请求 AI 代理进行代码生成、重构与调试；利用桌面端环境进行多模型对比测试，快速验证不同前沿模型在特定项目中的表现；在注重上下文控制或数据隐私的开发流程中，通过桌面客户端安全管理工作数据与交互记录。也适用于需频繁切换模型以适配不同编程任务的个人工作流。\n\n技术架构与特性:\n项目采用跨平台桌面应用架构，原生支持 macOS Apple Silicon 及 Linux 主流发行版（x64 与 arm64），提供 DMG、DEB、RPM、AppImage 等多种安装包格式。核心特性包含内置模型选择器，支持默认模型与账户目录模型灵活切换；针对桌面端优化的上下文包裹管理机制，提供交互确认与进度展示；配套独立命令行工具支持自动化集成。近期迭代持续聚焦桌面工作流稳定性与权限确认机制。",
       "desc_updated_at": "2026-10-07"
-    },
-    "facebookincubator/muse-gadget-sdk": {
-      "star": 944,
-      "created_at": "2026-10-02T18:21:23Z",
-      "id": 1402193143
     },
     "sahaj-b/cursor-shaders": {
       "star": 1019,
@@ -1265931,11 +1265813,6 @@
       "created_at": "2026-09-25T10:38:36Z",
       "id": 1387284767
     },
-    "xiaou61/Paideia": {
-      "star": 773,
-      "created_at": "2023-07-20T01:17:51Z",
-      "id": 668503482
-    },
     "MalvinTechInfo/MALVIN-XD": {
       "star": 1571,
       "created_at": "2025-04-05T10:39:29Z",
@@ -1267894,11 +1267771,6 @@
       "star": 589,
       "created_at": "2026-10-09T13:09:11Z",
       "id": 1411867277
-    },
-    "frankwiles/django-app-metrics": {
-      "star": 400,
-      "created_at": "2010-05-12T17:14:42Z",
-      "id": 663086
     },
     "itskonrad/tinymnist": {
       "star": 1284,
@@ -1276711,11 +1276583,6 @@
       "created_at": "2025-11-25T09:58:26Z",
       "id": 1103764049
     },
-    "OpenMOSS/EasyWAM": {
-      "star": 404,
-      "created_at": "2026-08-26T15:08:36Z",
-      "id": 1347481129
-    },
     "Anil-matcha/open-genjutsu": {
       "star": 417,
       "created_at": "2023-05-17T18:38:27Z",
@@ -1279631,11 +1279498,6 @@
       "created_at": "2026-08-08T19:30:25Z",
       "id": 1328097539
     },
-    "nv-tlabs/PixelUMM": {
-      "star": 409,
-      "created_at": "2026-09-04T21:11:02Z",
-      "id": 1357596639
-    },
     "maplibre/navara": {
       "star": 404,
       "created_at": "2023-10-18T02:54:05Z",
@@ -1281691,11 +1281553,6 @@
       "star": 434,
       "created_at": "2026-11-05T09:05:21Z",
       "id": 1446771275
-    },
-    "byted-technologies/fractalgithubreadme": {
-      "star": 525,
-      "created_at": "2026-05-19T14:29:08Z",
-      "id": 1243645673
     },
     "domsvoboda/nexus-launcher": {
       "star": 404,
@@ -1290018,11 +1289875,6 @@
       "desc": "项目定位与用途:\n本项目是一款专为 Antigravity 2.0 客户端设计的原生增强插件。它通过本地调试接口深度集成至客户端内部，旨在不修改原始安装文件的前提下，为 AI 对话交互提供全面的界面优化与数据可视化功能。核心用途包括提供多语言界面支持、实时上下文与用量统计、紧凑排版布局、会话分支编辑、多账号切换以及免 TUN 代理等，帮助用户更高效地管理与监控 AI 服务的使用状态。\n\n解决的问题:\n针对原生客户端在 AI 交互过程中缺乏直观的数据监控与灵活管理能力的痛点，该项目填补了上下文窗口拆解、请求速度趋势、双环额度限制及模型健康状态等关键信息的展示空白。同时解决了多账号额度分散管理困难、会话记录缺乏分支编辑能力、以及网络代理配置依赖 TUN 模式等复杂问题，为用户提供透明、可控且轻量级的本地化增强体验。\n\n使用场景:\n适用于高频使用 Antigravity 客户端进行 AI 对话与代码辅助的开发者与研究人员。典型场景包括需要实时监控 Token 消耗、缓存命中率与请求费用的用户；希望在紧凑界面中查看上下文拆解与进度条的创作者；需要跨设备同步会话、切换多账号额度或配置免 TUN 代理的进阶用户；以及在 WSL2 或 SSH 环境下运行客户端的技术人员。\n\n技术架构与特性:\n项目基于 Node.js 环境开发，兼容 Windows、macOS、Linux 及 WSL2 平台。架构上通过本机调试接口挂载，以只读方式解析本地 SQLite 与 JSONL 会话记录，确保不侵入客户端核心文件。核心特性涵盖 13 种界面语言、实时数据看板、3D 粒子进度球、会话分支编辑、多账号额度对齐以及底层代理与子智能体服务配置优化。",
       "desc_updated_at": "2026-12-03"
     },
-    "ksjhk/hotel-reseller": {
-      "star": 634,
-      "created_at": "2026-11-09T05:56:04Z",
-      "id": 1450989954
-    },
     "Everless321/dYm": {
       "star": 412,
       "created_at": "2026-01-27T03:50:33Z",
@@ -1294754,11 +1294606,6 @@
       "created_at": "2026-04-27T16:32:22Z",
       "id": 1222718460
     },
-    "justjake/fujimod": {
-      "star": 401,
-      "created_at": "2026-10-15T16:34:15Z",
-      "id": 1421031133
-    },
     "bookleme/bookleme": {
       "star": 420,
       "created_at": "2026-11-09T03:29:27Z",
@@ -1296335,11 +1296182,6 @@
       "star": 1224,
       "created_at": "2018-03-15T11:40:59Z",
       "id": 125358611
-    },
-    "crytic/blockchain-security-contacts": {
-      "star": 400,
-      "created_at": "2018-08-02T18:49:05Z",
-      "id": 143333116
     },
     "sidharthrajaram/walle": {
       "star": 533,
@@ -1298611,11 +1298453,6 @@
       "star": 400,
       "created_at": "2026-11-11T17:39:37Z",
       "id": 1454298955
-    },
-    "andrei1058/BedWars1058": {
-      "star": 400,
-      "created_at": "2021-10-24T16:55:40Z",
-      "id": 420742424
     },
     "yarlson/ftl": {
       "star": 400,
@@ -1301653,11 +1301490,6 @@
       "created_at": "2025-11-10T15:29:00Z",
       "id": 1093596767
     },
-    "devswha/patina": {
-      "star": 400,
-      "created_at": "2026-02-24T06:59:15Z",
-      "id": 1165440411
-    },
     "Jonnyhlkw/muse-xkit": {
       "star": 445,
       "created_at": "2026-12-10T06:37:54Z",
@@ -1302499,11 +1302331,6 @@
       "created_at": "2014-09-06T06:53:51Z",
       "id": 23728973
     },
-    "serkanyersen/dotstate": {
-      "star": 400,
-      "created_at": "2025-12-20T03:35:57Z",
-      "id": 1119888702
-    },
     "gugutab/TvOverlay": {
       "star": 400,
       "created_at": "2023-09-20T00:03:52Z",
@@ -1302578,6 +1302405,579 @@
       "star": 406,
       "created_at": "2026-10-12T02:33:29Z",
       "id": 1414967067
+    },
+    "jd-opensource/AnyDive": {
+      "star": 641,
+      "created_at": "2026-12-17T05:47:05Z",
+      "id": 1500215143
+    },
+    "DanielOu1208/stardive": {
+      "star": 444,
+      "created_at": "2026-12-16T10:20:02Z",
+      "id": 1499065266
+    },
+    "yagobski/agentleak": {
+      "star": 416,
+      "created_at": "2026-06-21T08:32:43Z",
+      "id": 1275867477
+    },
+    "rustyardorg/rustyard": {
+      "star": 443,
+      "created_at": "2026-12-14T13:17:13Z",
+      "id": 1496357476
+    },
+    "julianpatrick73/Anime-AI-Image-Video-Generator": {
+      "star": 445,
+      "created_at": "2026-12-17T18:51:24Z",
+      "id": 1501091344
+    },
+    "zfdang/remote-buddy": {
+      "star": 405,
+      "created_at": "2026-10-11T09:49:18Z",
+      "id": 1414183334
+    },
+    "AhmadHassan-BTed/MyAgentIsSchizophrenic": {
+      "star": 525,
+      "created_at": "2026-05-19T14:29:08Z",
+      "id": 1243645673
+    },
+    "51bodila/101-percent-of-astra-6.3": {
+      "star": 1072,
+      "created_at": "2026-12-17T17:43:09Z",
+      "id": 1501017030
+    },
+    "stefaniaeth2/uncensored-ai-photo-video-generator": {
+      "star": 960,
+      "created_at": "2026-12-18T16:12:00Z",
+      "id": 1502267087
+    },
+    "vipeak/vipeak-ai-intro": {
+      "star": 436,
+      "created_at": "2026-12-08T12:17:23Z",
+      "id": 1488420490
+    },
+    "lynote-ai/ai-study-agent": {
+      "star": 428,
+      "created_at": "2026-11-16T06:47:44Z",
+      "id": 1459648484
+    },
+    "zuhairhalawa/idorbite": {
+      "star": 862,
+      "created_at": "2026-11-06T13:32:30Z",
+      "id": 1448300498
+    },
+    "openriti-platform/openriti": {
+      "star": 1279,
+      "created_at": "2025-02-28T14:34:35Z",
+      "desc": "",
+      "language": "Go",
+      "topics": [
+        "developer-platform",
+        "hacktoberfest",
+        "internal-developer-platform",
+        "openchoreo"
+      ],
+      "gh_desc": "OpenChoreo is a developer platform for Kubernetes",
+      "id": 940640976
+    },
+    "hugues31/duckpad": {
+      "star": 472,
+      "created_at": "2026-10-25T07:57:16Z",
+      "id": 1432958333
+    },
+    "DeadInternetStudios/unslop-godot": {
+      "star": 1342,
+      "created_at": "2026-12-03T14:50:15Z",
+      "id": 1482277955
+    },
+    "voyager-so/physika": {
+      "star": 484,
+      "created_at": "2026-12-16T06:51:36Z",
+      "id": 1498843022
+    },
+    "RyanZhangNTU/codex-pacer": {
+      "star": 421,
+      "created_at": "2026-04-22T09:09:14Z",
+      "id": 1217835883
+    },
+    "FaceWinUnlock/FaceWinUnlock-Tauri": {
+      "star": 1857,
+      "created_at": "2026-01-02T06:12:06Z",
+      "desc": "",
+      "language": "Vue",
+      "topics": [],
+      "gh_desc": "一款基于 Tauri 框架开发的现代化 Windows 面容识别解锁增强软件。它通过自定义 Credential Provider (DLL) 注入 Windows 登录界面，结合前端 Vue 3 和后端 OpenCV 人脸识别算法，为用户提供类似 Windows Hello 的解锁体验。",
+      "id": 1126550681
+    },
+    "web-casa/divemakeup": {
+      "star": 816,
+      "created_at": "2026-12-17T04:27:51Z",
+      "id": 1500150563
+    },
+    "xuliang2024/lowb": {
+      "star": 572,
+      "created_at": "2026-12-16T14:46:24Z",
+      "id": 1499377149
+    },
+    "team-odsi/hls-foundation-os": {
+      "star": 404,
+      "created_at": "2023-07-11T15:05:32Z",
+      "id": 665159107
+    },
+    "wjq-learning/CBraMod": {
+      "star": 400,
+      "created_at": "2024-12-10T05:42:06Z",
+      "id": 901140939
+    },
+    "LightningTruss/Uncensored-AI-Generation": {
+      "star": 679,
+      "created_at": "2026-12-11T10:28:51Z",
+      "id": 1492515730
+    },
+    "aisite209-dev/ai-model": {
+      "star": 525,
+      "created_at": "2026-12-08T16:05:58Z",
+      "id": 1488704776
+    },
+    "beckettharriman/openfill": {
+      "star": 400,
+      "created_at": "2026-10-14T20:51:20Z",
+      "id": 1419838541
+    },
+    "m24927605/Nestjs30Days": {
+      "star": 400,
+      "created_at": "2017-12-01T01:35:06Z",
+      "id": 112680701
+    },
+    "emir/AIKON": {
+      "star": 401,
+      "created_at": "2026-09-26T03:40:08Z",
+      "id": 1388455733
+    },
+    "jonathanmuller/NoModem": {
+      "star": 2876,
+      "created_at": "2026-12-17T08:51:46Z",
+      "id": 1500399727
+    },
+    "Idov31/Venom": {
+      "star": 400,
+      "created_at": "2022-12-18T08:11:08Z",
+      "id": 579595956
+    },
+    "kesnsandi/Uncensored-AI-Image-Video-Generator": {
+      "star": 488,
+      "created_at": "2026-12-15T16:38:48Z",
+      "id": 1498066893
+    },
+    "ok-helloworld/vibe-pentest": {
+      "star": 400,
+      "created_at": "2026-05-20T06:55:49Z",
+      "id": 1244323702
+    },
+    "jianboding-ux/geo_faas_resilience_scheduler": {
+      "star": 438,
+      "created_at": "2026-06-07T07:22:04Z",
+      "id": 1261813475
+    },
+    "StarKnightt/golden-line": {
+      "star": 406,
+      "created_at": "2026-11-29T06:59:58Z",
+      "id": 1476348651
+    },
+    "Bitcoin-Efficient/Bitcoin-Efficient": {
+      "star": 406,
+      "created_at": "2021-03-21T00:07:05Z",
+      "id": 349862228
+    },
+    "jasersandi/AI-Girlfriend-Photo-Video-Generator": {
+      "star": 430,
+      "created_at": "2026-12-15T16:19:47Z",
+      "id": 1498042957
+    },
+    "hridaya423/kelvin": {
+      "star": 404,
+      "created_at": "2026-12-03T19:02:01Z",
+      "id": 1482564197
+    },
+    "openfugaku/openfugaku-tools": {
+      "star": 401,
+      "created_at": "2026-10-15T16:34:15Z",
+      "id": 1421031133
+    },
+    "Clever/microplane": {
+      "star": 400,
+      "created_at": "2017-10-19T20:07:27Z",
+      "id": 107593080
+    },
+    "ampm801031-ux/ninebot-tft-miui-firmware": {
+      "star": 416,
+      "created_at": "2026-12-12T23:00:54Z",
+      "id": 1494439240
+    },
+    "infinition/waveshare-watch-rs": {
+      "star": 403,
+      "created_at": "2026-04-09T19:48:40Z",
+      "id": 1206317538
+    },
+    "lefttosolve2/open-math-agents": {
+      "star": 403,
+      "created_at": "2026-11-25T15:20:46Z",
+      "id": 1471973920
+    },
+    "Shpota/skmz": {
+      "star": 400,
+      "created_at": "2020-01-19T17:20:39Z",
+      "id": 234936681
+    },
+    "AwAUI/AwAUI": {
+      "star": 401,
+      "created_at": "2026-11-22T14:19:45Z",
+      "id": 1467634637
+    },
+    "mromidev/claude-blender-skills": {
+      "star": 402,
+      "created_at": "2026-10-25T15:20:29Z",
+      "id": 1433334909
+    },
+    "infinityf4p/TiebaPure-iOS": {
+      "star": 401,
+      "created_at": "2026-07-12T19:09:12Z",
+      "id": 1298553217
+    },
+    "unharnessed-agent/Unharnessed": {
+      "star": 400,
+      "created_at": "2026-10-02T06:13:01Z",
+      "id": 1401213863
+    },
+    "anthropics/rattle": {
+      "star": 11677,
+      "created_at": "2026-12-17T15:10:54Z",
+      "id": 1500835946
+    },
+    "futantan/agent-skills.md": {
+      "star": 400,
+      "created_at": "2025-12-29T12:28:05Z",
+      "id": 1124677702
+    },
+    "rtadewald/skills": {
+      "star": 400,
+      "created_at": "2026-08-29T14:07:29Z",
+      "id": 1350634960
+    },
+    "bnlqn/overlook": {
+      "star": 400,
+      "created_at": "2026-10-28T14:13:46Z",
+      "id": 1437179792
+    },
+    "MURAD135/AgeBloom": {
+      "star": 956,
+      "created_at": "2026-12-15T13:46:53Z",
+      "id": 1497848432
+    },
+    "meta/muse-gadget-sdk": {
+      "star": 944,
+      "created_at": "2026-10-02T18:21:23Z",
+      "id": 1402193143
+    },
+    "sanqian-dev/free-account-tool": {
+      "star": 1041,
+      "created_at": "2026-06-27T15:00:12Z",
+      "id": 1282277298
+    },
+    "zlab-princeton-internal/figure-guide": {
+      "star": 1192,
+      "created_at": "2026-03-28T18:47:59Z",
+      "id": 1194740542
+    },
+    "zepen/ai-lottery-sequence-model": {
+      "star": 1021,
+      "created_at": "2018-04-24T09:09:39Z",
+      "id": 130827252
+    },
+    "bout2bus/thepiratebay-proxy-list": {
+      "star": 405,
+      "created_at": "2026-02-17T09:49:43Z",
+      "id": 1159896891
+    },
+    "guruswarupa/PearUI": {
+      "star": 401,
+      "created_at": "2026-11-25T15:36:15Z",
+      "id": 1471995211
+    },
+    "xintu1314/screenbench": {
+      "star": 401,
+      "created_at": "2026-11-30T14:56:27Z",
+      "id": 1478008136
+    },
+    "nomadoor/ComfyUI-Panorama-Stickers": {
+      "star": 401,
+      "created_at": "2026-03-01T11:35:11Z",
+      "id": 1169889447
+    },
+    "ScrollPrize/villa": {
+      "star": 402,
+      "created_at": "2024-11-19T14:03:36Z",
+      "id": 890972577
+    },
+    "CMToolbox/WARP.yaml": {
+      "star": 402,
+      "created_at": "2026-12-11T08:06:16Z",
+      "id": 1492372774
+    },
+    "amazon-far/Ora": {
+      "star": 434,
+      "created_at": "2026-12-11T05:53:37Z",
+      "id": 1492252104
+    },
+    "cyberdaddyleo/workstation-teacher": {
+      "star": 499,
+      "created_at": "2026-10-29T12:57:19Z",
+      "id": 1438422771
+    },
+    "aidenybai/tla-ts": {
+      "star": 824,
+      "created_at": "2026-10-26T08:07:52Z",
+      "id": 1434082742
+    },
+    "jianboding-ux/cloud-intrusion-cost-aware-robustness": {
+      "star": 513,
+      "created_at": "2026-05-15T07:04:07Z",
+      "id": 1239519394
+    },
+    "xiaou61/Plugento": {
+      "star": 773,
+      "created_at": "2023-07-20T01:17:51Z",
+      "id": 668503482
+    },
+    "skild-ai/steel": {
+      "star": 404,
+      "created_at": "2026-11-09T08:21:50Z",
+      "id": 1451105105
+    },
+    "fw867/hypercar": {
+      "star": 417,
+      "created_at": "2026-10-23T03:39:12Z",
+      "id": 1430539873
+    },
+    "arikw/wrappli": {
+      "star": 417,
+      "created_at": "2026-11-29T10:25:16Z",
+      "id": 1476498210
+    },
+    "anomalyco/darkline": {
+      "star": 502,
+      "created_at": "2026-12-02T21:57:58Z",
+      "id": 1481345635
+    },
+    "DeepCybo-PhysAI/360-JEPA": {
+      "star": 918,
+      "created_at": "2026-12-11T08:45:47Z",
+      "id": 1492410748
+    },
+    "A7s-AI/a7s-builder": {
+      "star": 619,
+      "created_at": "2026-12-14T15:33:41Z",
+      "id": 1496533865
+    },
+    "margbug01/OpenBar": {
+      "star": 484,
+      "created_at": "2026-10-26T07:06:27Z",
+      "id": 1434024108
+    },
+    "nesaminua/claude-code-lsp-enforcement-kit": {
+      "star": 405,
+      "created_at": "2026-04-10T11:02:12Z",
+      "id": 1206890483
+    },
+    "omonob/VW-MHI2-Wireless-Carplay-Maps": {
+      "star": 450,
+      "created_at": "2026-09-10T06:21:03Z",
+      "id": 1363609083
+    },
+    "TaoJinkai/Awesome-RSI4Science": {
+      "star": 401,
+      "created_at": "2026-12-03T15:21:02Z",
+      "id": 1482316167
+    },
+    "redditapis/reddit-rss": {
+      "star": 445,
+      "created_at": "2026-10-19T06:30:11Z",
+      "id": 1425207560
+    },
+    "lynxbase/lynxdb": {
+      "star": 510,
+      "created_at": "2026-03-03T12:48:10Z",
+      "id": 1171631123
+    },
+    "NANA7MI0/dsh-purge-go": {
+      "star": 405,
+      "created_at": "2026-11-11T09:01:30Z",
+      "id": 1453746333
+    },
+    "EvoLinkAI/Awesome-Nano-Banana-3-usecases-library": {
+      "star": 401,
+      "created_at": "2026-02-27T13:06:44Z",
+      "id": 1168494715
+    },
+    "waynebonc/iDeviceLogAnalyzer-public": {
+      "star": 401,
+      "created_at": "2020-07-19T16:25:21Z",
+      "id": 280904905
+    },
+    "praetorian-inc/nerva": {
+      "star": 400,
+      "created_at": "2026-01-25T00:48:54Z",
+      "id": 1141520429
+    },
+    "123huaiyy/LiveContainer-Ultimate": {
+      "star": 427,
+      "created_at": "2026-12-01T12:41:15Z",
+      "id": 1479296784
+    },
+    "facebookincubator/origami-oss": {
+      "star": 556,
+      "created_at": "2026-12-16T21:15:39Z",
+      "id": 1499814479
+    },
+    "ZSeven-W/craft-flow": {
+      "star": 400,
+      "created_at": "2026-12-14T08:46:08Z",
+      "id": 1496050093
+    },
+    "ACT-02/PingFangUI-VF": {
+      "star": 400,
+      "created_at": "2024-10-01T01:24:09Z",
+      "id": 865701123
+    },
+    "RichardX366/Obsidian-Google-Drive": {
+      "star": 400,
+      "created_at": "2024-11-06T08:00:58Z",
+      "id": 884137310
+    },
+    "olivierlambert/calrs": {
+      "star": 400,
+      "created_at": "2026-03-09T19:47:00Z",
+      "id": 1177199021
+    },
+    "marcoarment/flame": {
+      "star": 500,
+      "created_at": "2026-12-08T01:33:00Z",
+      "id": 1487811601
+    },
+    "NVIDIA/AutoFA": {
+      "star": 881,
+      "created_at": "2026-11-17T11:50:56Z",
+      "id": 1461338888
+    },
+    "TaekyungKi/AvatarForcing": {
+      "star": 419,
+      "created_at": "2025-11-10T13:53:06Z",
+      "id": 1093531275
+    },
+    "zuhairhalawa/AdvisoryGuard": {
+      "star": 1218,
+      "created_at": "2026-10-26T17:13:00Z",
+      "id": 1434694809
+    },
+    "felixpy/tailfin": {
+      "star": 469,
+      "created_at": "2026-12-13T13:28:57Z",
+      "id": 1495058730
+    },
+    "made-in-common/sketch-svg-match": {
+      "star": 400,
+      "created_at": "2026-12-09T10:50:34Z",
+      "id": 1489756385
+    },
+    "Marda33/SkeuoCord": {
+      "star": 400,
+      "created_at": "2020-06-05T20:46:06Z",
+      "id": 269771919
+    },
+    "RyoShiori/RecognizeMe": {
+      "star": 400,
+      "created_at": "2026-12-01T10:20:31Z",
+      "id": 1479144398
+    },
+    "alvarolorentedev/opencode-mobile": {
+      "star": 400,
+      "created_at": "2026-03-29T13:14:14Z",
+      "id": 1195271819
+    },
+    "lucaslus/LinDo": {
+      "star": 410,
+      "created_at": "2026-11-05T03:17:20Z",
+      "id": 1446476334
+    },
+    "garvitsurana271/stambha": {
+      "star": 410,
+      "created_at": "2026-11-22T06:43:09Z",
+      "id": 1467289630
+    },
+    "helloDivy/AndroidDraw": {
+      "star": 449,
+      "created_at": "2018-05-17T16:34:39Z",
+      "id": 133841401
+    },
+    "graphprotocol/uniswap-v2-subgraph": {
+      "star": 437,
+      "created_at": "2020-01-28T18:48:44Z",
+      "id": 236812560
+    },
+    "ByteCorum/DragonBurn": {
+      "star": 400,
+      "created_at": "2024-03-31T12:04:48Z",
+      "id": 779998136
+    },
+    "Ruixi-rebirth/sway-dotfiles": {
+      "star": 400,
+      "created_at": "2022-06-30T05:22:03Z",
+      "id": 508943619
+    },
+    "librefang/librefang": {
+      "star": 400,
+      "created_at": "2026-03-12T01:12:22Z",
+      "id": 1179382423
+    },
+    "tangerineturtle1/Faceship": {
+      "star": 409,
+      "created_at": "2026-12-12T21:26:34Z",
+      "id": 1494375685
+    },
+    "brady2037/hghub-plugin": {
+      "star": 406,
+      "created_at": "2026-11-19T07:20:11Z",
+      "id": 1463801893
+    },
+    "mattgodbolt/jsbeeb": {
+      "star": 400,
+      "created_at": "2011-10-10T02:03:09Z",
+      "id": 2545526
+    },
+    "magnussolution/magnusbilling": {
+      "star": 400,
+      "created_at": "2017-08-07T15:13:12Z",
+      "id": 99591197
+    },
+    "niubihu1/tvbox": {
+      "star": 406,
+      "created_at": "2023-01-17T07:20:58Z",
+      "id": 589890317
+    },
+    "openJiuwen-ai/sciencediscovery": {
+      "star": 403,
+      "created_at": "2026-08-14T09:38:06Z",
+      "id": 1334022816
+    },
+    "joranemla/hotd0g-files": {
+      "star": 409,
+      "created_at": "2026-12-14T23:03:52Z",
+      "id": 1497007252
+    },
+    "jizizr/uulan": {
+      "star": 406,
+      "created_at": "2026-12-05T17:51:35Z",
+      "id": 1484955985
     }
   }
 }
