@@ -14136,36 +14136,6 @@
       "gh_desc": "Official Code of Memento: Fine-tuning LLM Agents without Fine-tuning LLMs",
       "id": 1005555874
     },
-    "ZSeven-W/openpencil": {
-      "star": 4476,
-      "created_at": "2026-02-17T10:51:46Z",
-      "desc": "",
-      "language": "TypeScript",
-      "topics": [
-        "agent",
-        "agent-team",
-        "ai",
-        "claude",
-        "claude-code",
-        "codex",
-        "fimga",
-        "flutter",
-        "html",
-        "mcp",
-        "opencode",
-        "openpencil",
-        "pencil",
-        "react",
-        "react-native",
-        "svelte",
-        "ui",
-        "vibecoding",
-        "vibedesign",
-        "vue"
-      ],
-      "gh_desc": "The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.",
-      "id": 1159938129
-    },
     "mattzcarey/shippie": {
       "star": 2461,
       "created_at": "2023-07-06T22:15:26Z",
@@ -183183,15 +183153,6 @@
       "gh_desc": "A game server reimplementation for a certain turn-based anime game",
       "id": 703022577
     },
-    "erwincoumans/tiny-differentiable-simulator": {
-      "star": 1366,
-      "created_at": "2020-05-14T18:04:15Z",
-      "desc": "",
-      "language": "C++",
-      "topics": [],
-      "gh_desc": "Tiny Differentiable Simulator is a header-only C++ and CUDA physics library for reinforcement learning and robotics with zero dependencies.",
-      "id": 263988855
-    },
     "argenos/zotero-mdnotes": {
       "star": 1397,
       "created_at": "2020-07-28T13:11:37Z",
@@ -301674,15 +301635,6 @@
       ],
       "id": 101542172
     },
-    "liamxujia/linke": {
-      "star": 1872,
-      "created_at": "2016-07-04T16:16:46Z",
-      "desc": "",
-      "language": "Objective-C",
-      "topics": [],
-      "gh_desc": "本项目实现了作为一个直播App的基本功能，比如本地视频流采集、播放、美颜、礼物、点赞出心等。提供一个搭建思路，很久没有更新了，望谅解！🤡",
-      "id": 62574767
-    },
     "bridgetkromhout/devops-against-humanity": {
       "star": 1854,
       "created_at": "2014-05-02T00:16:04Z",
@@ -308511,25 +308463,6 @@
       "topics": [],
       "gh_desc": "Generic interface to multiple Ruby template engines",
       "id": 117302
-    },
-    "Jackpopc/DevWeekly": {
-      "star": 1899,
-      "created_at": "2020-01-22T10:04:50Z",
-      "desc": "",
-      "language": "",
-      "topics": [
-        "collections",
-        "developer-tools",
-        "development",
-        "github",
-        "go",
-        "java",
-        "javascript",
-        "python",
-        "resource-list"
-      ],
-      "gh_desc": "每周五发布，精选优质开发者内容，包括开源项目、工具资源、技术文章等方面。",
-      "id": 235545655
     },
     "danieldjohnson/biaxial-rnn-music-composition": {
       "star": 1926,
@@ -389592,17 +389525,6 @@
       "gh_desc": "The goal of this project is to allow integrated or USB-connected webcams to be accessed directly from Java. Using provided libraries users are able to read camera images and detect motion. Main project consist of several sub projects - the root one, which contains required classes, build-in webcam driver compatible with Windows, Linux and Mac OS, which can stream images as fast as your camera can serve them (up to 50 FPS). Main project can be used standalone, but user is able to replace build-in",
       "id": 4449830
     },
-    "surfbryce/beautiful-lyrics": {
-      "star": 2363,
-      "created_at": "2023-05-16T09:11:09Z",
-      "desc": "",
-      "language": "JavaScript",
-      "topics": [
-        "spicetify-extensions"
-      ],
-      "gh_desc": "Completely revolutionizes the Spotify Lyrics Experience by introducing Live Lyrics, Dynamic Backgrounds, and Immersive Views",
-      "id": 641339175
-    },
     "taamarin/box_for_magisk": {
       "star": 2474,
       "created_at": "2022-11-04T18:17:34Z",
@@ -450142,27 +450064,6 @@
       "topics": [],
       "gh_desc": "A project for managing all Pop!_OS sources",
       "id": 108445675
-    },
-    "ShadowsocksR-Live/shadowsocksr-native": {
-      "star": 2768,
-      "created_at": "2017-07-28T13:17:09Z",
-      "desc": "",
-      "language": "C",
-      "topics": [
-        "gfw",
-        "libuv",
-        "linux",
-        "macos",
-        "proxy",
-        "shadowsocks",
-        "shadowsocksr",
-        "ss",
-        "ssr",
-        "unix",
-        "windows"
-      ],
-      "gh_desc": "翻墙 从容穿越党国敏感日 ShadowsocksR (SSRoT) native implementation for all platforms, GFW terminator",
-      "id": 98651166
     },
     "xiao-zaiyi/illa-helper": {
       "star": 2872,
@@ -666419,19 +666320,6 @@
       "gh_desc": "A datepicker for twitter bootstrap (@twbs)",
       "id": 3744545
     },
-    "ShiqiYu/libfacedetection": {
-      "star": 12766,
-      "created_at": "2015-01-20T07:47:20Z",
-      "desc": "",
-      "language": "C++",
-      "topics": [
-        "arm",
-        "cnn",
-        "face-detection"
-      ],
-      "gh_desc": "An open source library for face detection in images. The face detection speed can reach 1000FPS. ",
-      "id": 29518121
-    },
     "go-admin-team/go-admin": {
       "star": 12719,
       "created_at": "2020-03-13T09:22:25Z",
@@ -799216,11 +799104,6 @@
       "created_at": "2017-04-17T06:55:56Z",
       "id": 88480811
     },
-    "leerob/next-music-player": {
-      "star": 833,
-      "created_at": "2024-09-14T20:28:29Z",
-      "id": 857504431
-    },
     "Eisa01/mpv-scripts": {
       "star": 831,
       "created_at": "2018-10-18T13:13:55Z",
@@ -842459,11 +842342,6 @@
       "star": 807,
       "created_at": "2019-11-05T09:05:52Z",
       "id": 219701790
-    },
-    "ShiqiYu/libfacedetection.train": {
-      "star": 835,
-      "created_at": "2020-03-05T07:19:23Z",
-      "id": 245094849
     },
     "jpbruyere/vkvg": {
       "star": 812,
@@ -894468,11 +894346,6 @@
       "created_at": "2022-05-11T08:03:16Z",
       "id": 491013693
     },
-    "shadcnio/react-shadcn-components": {
-      "star": 822,
-      "created_at": "2025-08-25T04:21:02Z",
-      "id": 1044019004
-    },
     "Georgegriff/react-dnd-kit-tailwind-shadcn-ui": {
       "star": 818,
       "created_at": "2023-08-18T16:29:21Z",
@@ -906495,11 +906368,6 @@
       "created_at": "2021-03-19T03:29:23Z",
       "id": 349288944
     },
-    "leerob/next-email-client": {
-      "star": 722,
-      "created_at": "2023-11-05T17:20:20Z",
-      "id": 714720263
-    },
     "garronej/tss-react": {
       "star": 722,
       "created_at": "2021-02-24T09:39:56Z",
@@ -911829,11 +911697,6 @@
       "star": 595,
       "created_at": "2025-05-22T14:16:41Z",
       "id": 988419198
-    },
-    "leerob/mastering-nextjs": {
-      "star": 593,
-      "created_at": "2019-11-03T16:31:03Z",
-      "id": 219330844
     },
     "ai-ng/swift": {
       "star": 593,
@@ -956793,11 +956656,6 @@
       "created_at": "2014-05-28T04:33:44Z",
       "id": 20245179
     },
-    "leerob/fastfeedback": {
-      "star": 604,
-      "created_at": "2020-05-31T17:15:50Z",
-      "id": 268327310
-    },
     "bitfaster/BitFaster.Caching": {
       "star": 604,
       "created_at": "2020-06-11T02:55:49Z",
@@ -988223,11 +988081,6 @@
       "created_at": "2020-08-20T08:45:40Z",
       "id": 288953414
     },
-    "4xmen/xshop": {
-      "star": 503,
-      "created_at": "2023-05-30T12:24:51Z",
-      "id": 647270127
-    },
     "lucidrains/local-attention": {
       "star": 503,
       "created_at": "2020-07-05T19:03:44Z",
@@ -995748,11 +995601,6 @@
       "created_at": "2010-06-23T00:03:32Z",
       "id": 734871
     },
-    "evelyyyyynnnnn/4.0-Decision-Intelligence-Framework": {
-      "star": 563,
-      "created_at": "2026-03-18T16:24:54Z",
-      "id": 1185485895
-    },
     "easychen/LazyPHP": {
       "star": 563,
       "created_at": "2012-03-13T05:24:03Z",
@@ -1001627,11 +1001475,6 @@
       "star": 603,
       "created_at": "2018-11-28T01:51:01Z",
       "id": 159427040
-    },
-    "ShadowsocksR-Live/iShadowsocksR": {
-      "star": 603,
-      "created_at": "2018-02-14T13:06:41Z",
-      "id": 121511748
     },
     "Trinkle23897/learning-beyond-gradients": {
       "star": 603,
@@ -1112014,11 +1111857,6 @@
       "created_at": "2017-06-06T18:17:29Z",
       "id": 93549618
     },
-    "evelyyyyynnnnn/5.0-Ai-Engineering-Toolkit": {
-      "star": 474,
-      "created_at": "2026-03-18T16:26:53Z",
-      "id": 1185487641
-    },
     "amazon-archives/data-pipeline-samples": {
       "star": 472,
       "created_at": "2015-07-17T16:16:11Z",
@@ -1170205,11 +1170043,6 @@
       "created_at": "2013-09-17T15:51:40Z",
       "id": 12899663
     },
-    "MarcosSete/awesome-free-ai-books": {
-      "star": 407,
-      "created_at": "2026-07-22T21:43:31Z",
-      "id": 1309282831
-    },
     "chrstphrknwtn/grid-clock-screensaver": {
       "star": 407,
       "created_at": "2016-11-19T16:10:40Z",
@@ -1203225,11 +1203058,6 @@
       "created_at": "2026-05-27T21:51:21Z",
       "id": 1251743578
     },
-    "jackuhan/AndroidMonitor": {
-      "star": 425,
-      "created_at": "2017-08-24T04:43:09Z",
-      "id": 101254765
-    },
     "burakorkmez/twitter-clone": {
       "star": 425,
       "created_at": "2024-04-22T16:47:14Z",
@@ -1207999,11 +1207827,6 @@
       "star": 454,
       "created_at": "2024-03-04T11:48:21Z",
       "id": 766927390
-    },
-    "ShadowsocksR-Live/overtls": {
-      "star": 454,
-      "created_at": "2022-11-03T15:23:00Z",
-      "id": 561386635
     },
     "mattn/bsky": {
       "star": 454,
@@ -1240078,11 +1239901,6 @@
       "created_at": "2026-08-02T14:03:55Z",
       "id": 1320242285
     },
-    "MarcosSete/awesome-free-ai-course-notes": {
-      "star": 460,
-      "created_at": "2026-08-03T11:36:49Z",
-      "id": 1321688525
-    },
     "deedy/qr-data-transfer": {
       "star": 417,
       "created_at": "2026-07-31T04:32:13Z",
@@ -1253012,11 +1252830,6 @@
       "star": 450,
       "created_at": "2026-06-05T17:06:20Z",
       "id": 1260601088
-    },
-    "EthanYoQ/Invoice-Downloader": {
-      "star": 402,
-      "created_at": "2026-03-02T03:40:29Z",
-      "id": 1170373459
     },
     "cifertech/TamaFi": {
       "star": 400,
@@ -1278654,11 +1278467,6 @@
       "created_at": "2026-09-24T17:37:46Z",
       "id": 1386061631
     },
-    "microsoft/mssql-django": {
-      "star": 400,
-      "created_at": "2020-10-20T23:43:05Z",
-      "id": 305859005
-    },
     "flyngmt/Nookery": {
       "star": 1353,
       "created_at": "2026-03-09T20:31:09Z",
@@ -1279888,36 +1279696,6 @@
       "star": 434,
       "created_at": "2026-07-28T19:57:47Z",
       "id": 1315384578
-    },
-    "cactus-compute/engine": {
-      "star": 5544,
-      "created_at": "2025-04-23T14:33:43Z",
-      "desc": "",
-      "language": "C",
-      "topics": [
-        "ai",
-        "android",
-        "arm",
-        "edge",
-        "edge-ai",
-        "framework",
-        "ios",
-        "llamacpp",
-        "llm",
-        "llm-inference",
-        "llms",
-        "mobile",
-        "mobile-inference",
-        "on-device-ai",
-        "quantiz",
-        "rag",
-        "smartphone",
-        "speech",
-        "transformer",
-        "whisper"
-      ],
-      "gh_desc": "Low-latency AI engine for mobile devices & wearables",
-      "id": 971447302
     },
     "wesammustafa/Claude-Code-Quest": {
       "star": 2395,
@@ -1284100,11 +1283878,6 @@
       "created_at": "2026-02-26T02:45:43Z",
       "id": 1167178106
     },
-    "mutonby/shortcast": {
-      "star": 400,
-      "created_at": "2026-05-23T12:53:38Z",
-      "id": 1247535033
-    },
     "OpenSelena/libreget": {
       "star": 401,
       "created_at": "2026-07-08T06:17:59Z",
@@ -1284186,11 +1283959,6 @@
       "star": 513,
       "created_at": "2026-11-07T20:39:55Z",
       "id": 1449722148
-    },
-    "linknimiball1974/ai-texture-forge": {
-      "star": 407,
-      "created_at": "2026-11-11T19:09:18Z",
-      "id": 1454389076
     },
     "Specy/asm-editor": {
       "star": 402,
@@ -1288789,11 +1288557,6 @@
       "created_at": "2025-02-19T03:03:00Z",
       "id": 935177929
     },
-    "iBug/This-Repo-Has-628-Stars": {
-      "star": 628,
-      "created_at": "2021-02-19T16:02:18Z",
-      "id": 340419811
-    },
     "Fei-Craft/DS-Bot": {
       "star": 428,
       "created_at": "2026-10-07T15:37:36Z",
@@ -1289768,11 +1289531,6 @@
       "star": 829,
       "created_at": "2022-02-24T16:26:20Z",
       "id": 463219310
-    },
-    "derekross/omamobile": {
-      "star": 434,
-      "created_at": "2026-10-12T02:03:22Z",
-      "id": 1414946106
     },
     "Stormlyd/PodTide": {
       "star": 413,
@@ -1291227,11 +1290985,6 @@
       "star": 400,
       "created_at": "2015-12-05T15:11:01Z",
       "id": 47460440
-    },
-    "canonical/microceph": {
-      "star": 400,
-      "created_at": "2020-10-21T16:59:01Z",
-      "id": 306091767
     },
     "mozilla/ai-dev": {
       "star": 565,
@@ -1293809,11 +1293562,6 @@
       "star": 484,
       "created_at": "2026-11-24T06:19:17Z",
       "id": 1469738055
-    },
-    "Swordpdf/ps5-mvfg": {
-      "star": 452,
-      "created_at": "2026-11-29T15:07:54Z",
-      "id": 1476748221
     },
     "rajshah6/arXivisual": {
       "star": 416,
@@ -1300807,11 +1300555,6 @@
       "created_at": "2015-06-21T08:39:19Z",
       "id": 37802367
     },
-    "xixu-me/xget-now": {
-      "star": 400,
-      "created_at": "2025-07-09T09:59:28Z",
-      "id": 1016639935
-    },
     "xaitax/x-account-location-device": {
       "star": 400,
       "created_at": "2025-11-23T20:34:39Z",
@@ -1300896,11 +1300639,6 @@
       "star": 400,
       "created_at": "2018-09-14T19:11:51Z",
       "id": 148831489
-    },
-    "GoldHEN/henloader_lp": {
-      "star": 400,
-      "created_at": "2025-11-21T14:14:06Z",
-      "id": 1101325742
     },
     "kerneldroid/Nightzuku": {
       "star": 400,
@@ -1301723,11 +1301461,6 @@
       "star": 403,
       "created_at": "2026-09-12T19:54:30Z",
       "id": 1367645542
-    },
-    "libukai/awesome-deepseek-harness": {
-      "star": 400,
-      "created_at": "2026-08-13T13:47:48Z",
-      "id": 1333167552
     },
     "kenzok8/openwrt-clashoo": {
       "star": 400,
@@ -1302914,11 +1302647,6 @@
       "created_at": "2026-11-22T06:43:09Z",
       "id": 1467289630
     },
-    "helloDivy/AndroidDraw": {
-      "star": 449,
-      "created_at": "2018-05-17T16:34:39Z",
-      "id": 133841401
-    },
     "graphprotocol/uniswap-v2-subgraph": {
       "star": 437,
       "created_at": "2020-01-28T18:48:44Z",
@@ -1302978,6 +1302706,593 @@
       "star": 406,
       "created_at": "2026-12-05T17:51:35Z",
       "id": 1484955985
+    },
+    "HiveForensics-AI/knolo-core": {
+      "star": 515,
+      "created_at": "",
+      "id": 1043885575
+    },
+    "AgentPhone-AI/skills": {
+      "star": 579,
+      "created_at": "2026-03-15T19:22:42Z",
+      "id": 1182634099
+    },
+    "AmphionTeam/AmphionLive": {
+      "star": 414,
+      "created_at": "2026-11-12T12:28:13Z",
+      "id": 1455270949
+    },
+    "ZSeven-W/op-studio": {
+      "star": 4476,
+      "created_at": "2026-02-17T10:51:46Z",
+      "desc": "",
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "agent-team",
+        "ai",
+        "claude",
+        "claude-code",
+        "codex",
+        "fimga",
+        "flutter",
+        "html",
+        "mcp",
+        "opencode",
+        "openpencil",
+        "pencil",
+        "react",
+        "react-native",
+        "svelte",
+        "ui",
+        "vibecoding",
+        "vibedesign",
+        "vue"
+      ],
+      "gh_desc": "The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.",
+      "id": 1159938129
+    },
+    "daugf2527/maiyulao-cad": {
+      "star": 610,
+      "created_at": "2026-12-09T00:13:59Z",
+      "id": 1489181077
+    },
+    "cactus-compute/jacobi": {
+      "star": 5544,
+      "created_at": "2025-04-23T14:33:43Z",
+      "desc": "",
+      "language": "C",
+      "topics": [
+        "ai",
+        "android",
+        "arm",
+        "edge",
+        "edge-ai",
+        "framework",
+        "ios",
+        "llamacpp",
+        "llm",
+        "llm-inference",
+        "llms",
+        "mobile",
+        "mobile-inference",
+        "on-device-ai",
+        "quantiz",
+        "rag",
+        "smartphone",
+        "speech",
+        "transformer",
+        "whisper"
+      ],
+      "gh_desc": "Low-latency AI engine for mobile devices & wearables",
+      "id": 971447302
+    },
+    "datamllab/LoopTitan": {
+      "star": 414,
+      "created_at": "2026-10-27T07:40:57Z",
+      "id": 1435407155
+    },
+    "TestingSpecialist999/Global-AI-API-Gateway-Rankings": {
+      "star": 508,
+      "created_at": "2026-12-18T09:07:51Z",
+      "id": 1501796371
+    },
+    "ShiqiYu/YuNet": {
+      "star": 12766,
+      "created_at": "2015-01-20T07:47:20Z",
+      "desc": "",
+      "language": "C++",
+      "topics": [
+        "arm",
+        "cnn",
+        "face-detection"
+      ],
+      "gh_desc": "An open source library for face detection in images. The face detection speed can reach 1000FPS. ",
+      "id": 29518121
+    },
+    "ShiqiYu/YuNet.train": {
+      "star": 835,
+      "created_at": "2020-03-05T07:19:23Z",
+      "id": 245094849
+    },
+    "NVIDIA/NOCA": {
+      "star": 1101,
+      "created_at": "2026-07-21T22:04:12Z",
+      "id": 1308157901
+    },
+    "Valen-Team/open-skydive": {
+      "star": 429,
+      "created_at": "2026-12-15T05:01:15Z",
+      "id": 1497285959
+    },
+    "ssesweb/local-mcp": {
+      "star": 444,
+      "created_at": "2026-12-03T04:12:36Z",
+      "id": 1481629520
+    },
+    "SyphoDev-yt/roblox-ai-skills": {
+      "star": 408,
+      "created_at": "2026-10-07T13:59:46Z",
+      "id": 1408882799
+    },
+    "zju3dv/SADL": {
+      "star": 409,
+      "created_at": "2026-11-18T21:23:52Z",
+      "id": 1463353375
+    },
+    "LynnReal-AI/LynnReal": {
+      "star": 404,
+      "created_at": "2026-11-15T05:45:18Z",
+      "id": 1458485870
+    },
+    "linsumaxwl/5.0-Ai-Engineering-Toolkit": {
+      "star": 474,
+      "created_at": "2026-03-18T16:26:53Z",
+      "id": 1185487641
+    },
+    "EschatiaLabs/reevesagents": {
+      "star": 410,
+      "created_at": "2026-05-04T10:55:56Z",
+      "id": 1228762075
+    },
+    "liamxujia/linkee-studio": {
+      "star": 1872,
+      "created_at": "2016-07-04T16:16:46Z",
+      "desc": "",
+      "language": "Objective-C",
+      "topics": [],
+      "gh_desc": "本项目实现了作为一个直播App的基本功能，比如本地视频流采集、播放、美颜、礼物、点赞出心等。提供一个搭建思路，很久没有更新了，望谅解！🤡",
+      "id": 62574767
+    },
+    "herdodp/snapgent-connector": {
+      "star": 400,
+      "created_at": "2026-10-22T23:09:29Z",
+      "id": 1430362858
+    },
+    "KhairallahA/awesome-free-ai": {
+      "star": 475,
+      "created_at": "2026-12-15T15:15:56Z",
+      "id": 1497961975
+    },
+    "alesha-pro/weird-silicon": {
+      "star": 470,
+      "created_at": "2026-12-16T18:13:13Z",
+      "id": 1499629469
+    },
+    "kitdotdev/react-shadcn-components": {
+      "star": 822,
+      "created_at": "2025-08-25T04:21:02Z",
+      "id": 1044019004
+    },
+    "RadioFoundry/RadioFoundry": {
+      "star": 400,
+      "created_at": "2026-10-24T21:43:46Z",
+      "id": 1432619215
+    },
+    "catmariusantor2/awesome-nsfw-ai-generators": {
+      "star": 1065,
+      "created_at": "2026-12-10T16:02:16Z",
+      "id": 1491531472
+    },
+    "henjicc/say-it": {
+      "star": 402,
+      "created_at": "2026-07-01T15:30:22Z",
+      "id": 1286249203
+    },
+    "TheManticoreProject/Manticore": {
+      "star": 402,
+      "created_at": "2025-05-04T18:47:50Z",
+      "id": 977684525
+    },
+    "panli-sudo/ThinkReshore-SCND": {
+      "star": 401,
+      "created_at": "2026-08-19T07:35:47Z",
+      "id": 1339250103
+    },
+    "lyric777/Book-Management-System": {
+      "star": 400,
+      "created_at": "2019-01-01T07:28:22Z",
+      "id": 163720632
+    },
+    "wildorigins/wildos": {
+      "star": 417,
+      "created_at": "2026-11-08T20:17:58Z",
+      "id": 1450629627
+    },
+    "madkmedia/Bevel95": {
+      "star": 410,
+      "created_at": "2026-11-18T15:33:58Z",
+      "id": 1462988226
+    },
+    "wassermanproductions/motion-previs-studio": {
+      "star": 400,
+      "created_at": "2026-07-06T07:30:10Z",
+      "id": 1290728896
+    },
+    "mrdulasolutions/visionclaude": {
+      "star": 401,
+      "created_at": "2026-03-21T21:42:24Z",
+      "id": 1188286471
+    },
+    "LibreCAD/LibreCAD_3": {
+      "star": 400,
+      "created_at": "2014-05-15T16:44:30Z",
+      "id": 19827343
+    },
+    "AustinZ21/cinematic-skills": {
+      "star": 407,
+      "created_at": "2026-11-12T08:16:06Z",
+      "id": 1455013998
+    },
+    "mthri/dfp-persian": {
+      "star": 400,
+      "created_at": "2021-09-02T10:07:42Z",
+      "id": 402374138
+    },
+    "Prithvi-Web/cinematic-city-blender": {
+      "star": 405,
+      "created_at": "2026-12-16T05:16:47Z",
+      "id": 1498756514
+    },
+    "lonely-dance-lab/viral-topic-distill": {
+      "star": 402,
+      "created_at": "2026-12-10T15:02:06Z",
+      "id": 1491458087
+    },
+    "Jackpopc/AIWeekly": {
+      "star": 1899,
+      "created_at": "2020-01-22T10:04:50Z",
+      "desc": "",
+      "language": "",
+      "topics": [
+        "collections",
+        "developer-tools",
+        "development",
+        "github",
+        "go",
+        "java",
+        "javascript",
+        "python",
+        "resource-list"
+      ],
+      "gh_desc": "每周五发布，精选优质开发者内容，包括开源项目、工具资源、技术文章等方面。",
+      "id": 235545655
+    },
+    "4xmen/avandora": {
+      "star": 503,
+      "created_at": "2023-05-30T12:24:51Z",
+      "id": 647270127
+    },
+    "ycnaFancy/dshlauncher": {
+      "star": 565,
+      "created_at": "2026-12-11T12:37:53Z",
+      "id": 1492645042
+    },
+    "Dreamulworship/Lossless-Scaling-2026": {
+      "star": 488,
+      "created_at": "2026-12-19T20:49:27Z",
+      "id": 1503684455
+    },
+    "sobrycen/beautiful-lyrics": {
+      "star": 2363,
+      "created_at": "2023-05-16T09:11:09Z",
+      "desc": "",
+      "language": "JavaScript",
+      "topics": [
+        "spicetify-extensions"
+      ],
+      "gh_desc": "Completely revolutionizes the Spotify Lyrics Experience by introducing Live Lyrics, Dynamic Backgrounds, and Immersive Views",
+      "id": 641339175
+    },
+    "HumpbackLab/tidesense": {
+      "star": 405,
+      "created_at": "2026-09-23T03:37:38Z",
+      "id": 1382686081
+    },
+    "brijr/gui": {
+      "star": 531,
+      "created_at": "2026-10-04T02:14:56Z",
+      "id": 1403794255
+    },
+    "csuyincs-creator/dawnui": {
+      "star": 417,
+      "created_at": "2026-12-11T20:50:02Z",
+      "id": 1493170972
+    },
+    "Send-from-my-Claude/AI-book": {
+      "star": 408,
+      "created_at": "2026-12-16T12:01:38Z",
+      "id": 1499177038
+    },
+    "bulletphysics/tiny-differentiable-simulator": {
+      "star": 1366,
+      "created_at": "2020-05-14T18:04:15Z",
+      "desc": "",
+      "language": "C++",
+      "topics": [],
+      "gh_desc": "Tiny Differentiable Simulator is a header-only C++ and CUDA physics library for reinforcement learning and robotics with zero dependencies.",
+      "id": 263988855
+    },
+    "fundotinc/joyride": {
+      "star": 639,
+      "created_at": "2026-12-16T01:03:43Z",
+      "id": 1498552509
+    },
+    "Web-lake/clo-enterprise-2026": {
+      "star": 401,
+      "created_at": "2026-12-15T22:16:56Z",
+      "id": 1498425841
+    },
+    "ucwxb/Real2Sim-Anything": {
+      "star": 404,
+      "created_at": "2026-12-10T11:31:38Z",
+      "id": 1491213478
+    },
+    "tandasat/barevisor": {
+      "star": 402,
+      "created_at": "2024-03-30T14:50:52Z",
+      "id": 779703645
+    },
+    "ashshay/TiebaFrosted": {
+      "star": 405,
+      "created_at": "2026-11-21T17:30:33Z",
+      "id": 1466791699
+    },
+    "roboquiz/roboquiz": {
+      "star": 420,
+      "created_at": "2026-11-29T08:00:03Z",
+      "id": 1476390369
+    },
+    "break-gfw/shadowsocksr-native": {
+      "star": 2768,
+      "created_at": "2017-07-28T13:17:09Z",
+      "desc": "",
+      "language": "C",
+      "topics": [
+        "gfw",
+        "libuv",
+        "linux",
+        "macos",
+        "proxy",
+        "shadowsocks",
+        "shadowsocksr",
+        "ss",
+        "ssr",
+        "unix",
+        "windows"
+      ],
+      "gh_desc": "翻墙 从容穿越党国敏感日 ShadowsocksR (SSRoT) native implementation for all platforms, GFW terminator",
+      "id": 98651166
+    },
+    "MyOwnDataCenter/Server": {
+      "star": 569,
+      "created_at": "2026-11-12T17:50:12Z",
+      "id": 1455643392
+    },
+    "daedlock/hyperbox": {
+      "star": 734,
+      "created_at": "2026-11-29T16:27:56Z",
+      "id": 1476825662
+    },
+    "gabrielbuzziv/emissor-nfse-nacional": {
+      "star": 404,
+      "created_at": "2026-11-12T23:02:35Z",
+      "id": 1455921659
+    },
+    "DRDRDRRDDRDR/huangguo-web": {
+      "star": 407,
+      "created_at": "2026-10-01T10:34:21Z",
+      "id": 1399756446
+    },
+    "hg552/magpie-armor": {
+      "star": 538,
+      "created_at": "2026-12-10T08:32:12Z",
+      "id": 1491020673
+    },
+    "tarqmamdouh/agent-theater": {
+      "star": 561,
+      "created_at": "2026-11-20T21:41:37Z",
+      "id": 1465928965
+    },
+    "Swordpdf/ps5-fgng": {
+      "star": 452,
+      "created_at": "2026-11-29T15:07:54Z",
+      "id": 1476748221
+    },
+    "Zer0TheObserver/MDL3-preview": {
+      "star": 440,
+      "created_at": "2026-11-10T03:28:52Z",
+      "id": 1452160207
+    },
+    "GoldensHQ/GoldenNugget": {
+      "star": 401,
+      "created_at": "2026-08-09T09:36:04Z",
+      "id": 1328647472
+    },
+    "hkproj/transformer-from-scratch-notes": {
+      "star": 401,
+      "created_at": "2023-05-25T00:22:03Z",
+      "id": 645109895
+    },
+    "Vnnc1/MK8-online": {
+      "star": 401,
+      "created_at": "2026-11-07T16:30:52Z",
+      "id": 1449536336
+    },
+    "the-shop/mitnc": {
+      "star": 3667,
+      "created_at": "2026-12-19T13:24:49Z",
+      "id": 1503277210
+    },
+    "challmy/Sharkode": {
+      "star": 430,
+      "created_at": "2026-12-17T04:55:58Z",
+      "id": 1500173203
+    },
+    "VlcekM/MeitouClient": {
+      "star": 430,
+      "created_at": "2026-10-06T13:09:25Z",
+      "id": 1407326870
+    },
+    "guilryder/clavier-plus": {
+      "star": 400,
+      "created_at": "2015-03-07T21:45:43Z",
+      "id": 31828630
+    },
+    "sarika-app/audio-imperia-nucleus-lite": {
+      "star": 400,
+      "created_at": "2026-12-15T22:53:35Z",
+      "id": 1498455178
+    },
+    "KrisWuli006/k-graph-saas": {
+      "star": 515,
+      "created_at": "2026-12-10T00:58:14Z",
+      "id": 1490630298
+    },
+    "Apparitioniupersist/GTA-VI-PC-PORT": {
+      "star": 543,
+      "created_at": "2026-06-10T14:00:08Z",
+      "id": 1265144347
+    },
+    "qinheming/BIoClaw": {
+      "star": 625,
+      "created_at": "2026-03-25T07:20:57Z",
+      "id": 1191378040
+    },
+    "M2Team/Privexec": {
+      "star": 400,
+      "created_at": "2017-06-03T14:16:07Z",
+      "id": 93252561
+    },
+    "Crys-Chen/ic-guide": {
+      "star": 400,
+      "created_at": "2025-08-30T05:54:11Z",
+      "id": 1047304570
+    },
+    "phforner0/Xendroid-Plus": {
+      "star": 403,
+      "created_at": "2026-09-28T03:20:46Z",
+      "id": 1391691935
+    },
+    "MirroS-Lab/EmbodiVerse": {
+      "star": 421,
+      "created_at": "2026-11-25T07:34:13Z",
+      "id": 1471428074
+    },
+    "facebookresearch/atlas-lean": {
+      "star": 400,
+      "created_at": "2026-05-26T22:31:48Z",
+      "id": 1250707188
+    },
+    "DannyBen/victor": {
+      "star": 400,
+      "created_at": "2016-05-27T14:42:49Z",
+      "id": 59841455
+    },
+    "galadran/we-have-a-problem.com": {
+      "star": 400,
+      "created_at": "2026-10-19T23:30:41Z",
+      "id": 1426287325
+    },
+    "anthropics/anthropic-sdk-java": {
+      "star": 400,
+      "created_at": "2024-11-26T00:12:20Z",
+      "id": 894206832
+    },
+    "chen9965/shift": {
+      "star": 968,
+      "created_at": "2026-11-30T17:27:36Z",
+      "id": 1478199099
+    },
+    "break-gfw/overtls": {
+      "star": 454,
+      "created_at": "2022-11-03T15:23:00Z",
+      "id": 561386635
+    },
+    "iBug/This-Repo-Has-630-Stars": {
+      "star": 628,
+      "created_at": "2021-02-19T16:02:18Z",
+      "id": 340419811
+    },
+    "modelgo/dsh-modelgo-provider": {
+      "star": 605,
+      "created_at": "2026-11-20T04:25:43Z",
+      "id": 1464974957
+    },
+    "launchaco/logo_builder": {
+      "star": 400,
+      "created_at": "2018-05-23T05:29:36Z",
+      "id": 134517929
+    },
+    "microsoft/satcheljs": {
+      "star": 400,
+      "created_at": "2016-08-01T20:24:52Z",
+      "id": 64699055
+    },
+    "unobserved-io/Furtherance": {
+      "star": 400,
+      "created_at": "2022-02-18T15:16:43Z",
+      "id": 460901189
+    },
+    "AndVM-Dev/AndVM": {
+      "star": 412,
+      "created_at": "2026-10-17T22:40:42Z",
+      "id": 1423809366
+    },
+    "omamobile/omamobile": {
+      "star": 434,
+      "created_at": "2026-10-12T02:03:22Z",
+      "id": 1414946106
+    },
+    "rockbite/localforge": {
+      "star": 400,
+      "created_at": "2025-04-22T11:48:45Z",
+      "id": 970691159
+    },
+    "break-gfw/iShadowsocksR": {
+      "star": 603,
+      "created_at": "2018-02-14T13:06:41Z",
+      "id": 121511748
+    },
+    "linsumaxwl/4.0-Decision-Intelligence-Framework": {
+      "star": 563,
+      "created_at": "2026-03-18T16:24:54Z",
+      "id": 1185485895
+    },
+    "liuxiaomingskm/datashield-lightweight-labs": {
+      "star": 652,
+      "created_at": "2025-12-28T22:07:11Z",
+      "id": 1124361008
+    },
+    "divyanshub024/AndroidDraw": {
+      "star": 449,
+      "created_at": "2018-05-17T16:34:39Z",
+      "id": 133841401
+    },
+    "cr545l/offidia": {
+      "star": 415,
+      "created_at": "2026-12-12T06:29:31Z",
+      "id": 1493585701
     }
   }
 }
