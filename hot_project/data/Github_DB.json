@@ -49760,18 +49760,6 @@
       "gh_desc": "The Things Stack, an Open Source LoRaWAN Network Server",
       "id": 165405689
     },
-    "unit-mesh/unit-minions": {
-      "star": 1110,
-      "created_at": "2023-04-01T05:05:42Z",
-      "desc": "",
-      "language": "Jupyter Notebook",
-      "topics": [
-        "llm",
-        "lora"
-      ],
-      "gh_desc": "《AI 研发提效：自己动手训练 LoRA》，包含 Llama  （Alpaca LoRA）模型、ChatGLM （ChatGLM Tuning）相关 Lora 的训练。训练内容：用户故事生成、测试代码生成、代码辅助生成、文本转 SQL、文本生成代码……",
-      "id": 622091971
-    },
     "willmiao/ComfyUI-Lora-Manager": {
       "star": 1331,
       "created_at": "2025-01-27T08:39:04Z",
@@ -178983,18 +178971,6 @@
       ],
       "gh_desc": "SwiftUI iOS component for Step Indications.  ",
       "id": 253174437
-    },
-    "t59688/arboris-novel": {
-      "star": 1529,
-      "created_at": "2025-10-11T09:39:24Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "novel"
-      ],
-      "gh_desc": "AI 写作伙伴，点亮你的创作灵感",
-      "id": 1074177872
     },
     "Drive4ik/simple-tab-groups": {
       "star": 1389,
@@ -419595,21 +419571,6 @@
       "gh_desc": "The Official Python Client for Lamini's API",
       "id": 630249429
     },
-    "VITA-MLLM/VITA": {
-      "star": 2523,
-      "created_at": "2024-08-10T10:56:32Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "large-multimodal-models",
-        "multimodal-large-language-models",
-        "omni-language-model",
-        "omni-modal-video-understanding",
-        "omni-model"
-      ],
-      "gh_desc": "✨✨[NeurIPS 2025] VITA-1.5: Towards GPT-4o Level Real-Time Vision and Speech Interaction",
-      "id": 840678954
-    },
     "lucasgomide/videos-pt.br-tecnologia": {
       "star": 2505,
       "created_at": "2018-10-31T18:40:22Z",
@@ -495644,23 +495605,6 @@
       ],
       "gh_desc": "Store your data from all your accounts and devices in a single cohesive timeline on your own computer",
       "id": 841044067
-    },
-    "mergestat/mergestat-lite": {
-      "star": 3519,
-      "created_at": "2020-07-03T19:46:40Z",
-      "desc": "",
-      "language": "Go",
-      "topics": [
-        "cli",
-        "command-line",
-        "git",
-        "go",
-        "golang",
-        "sql",
-        "sqlite"
-      ],
-      "gh_desc": "Query git repositories with SQL. Generate reports, perform status checks, analyze codebases. 🔍 📊",
-      "id": 276976140
     },
     "stackrox/kube-linter": {
       "star": 3489,
@@ -574103,19 +574047,6 @@
       "language": "PHP",
       "topics": [],
       "id": 41031609
-    },
-    "opencx-labs/copilot": {
-      "star": 5110,
-      "created_at": "2023-08-12T19:41:51Z",
-      "desc": "",
-      "language": "TypeScript",
-      "topics": [
-        "ai-copilot",
-        "copilot",
-        "llm",
-        "sidekick"
-      ],
-      "id": 677834008
     },
     "btford/write-good": {
       "star": 5077,
@@ -748152,28 +748083,6 @@
       "gh_desc": "SIA is a Self Improving AI framework to autonomously improve the performance of any AI system (Model / Agent) on a benchmark task.",
       "id": 1191814548
     },
-    "Lynpoint/CyberVerse": {
-      "star": 1489,
-      "created_at": "2026-04-18T15:00:11Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "ai-companion",
-        "digital-human",
-        "digital-life",
-        "jarvis-assistant",
-        "lip-sync",
-        "streaming",
-        "talking-avatar",
-        "talking-head",
-        "voice-agent",
-        "voice-assistant",
-        "webrtc"
-      ],
-      "gh_desc": "Self hosted, real-time digital human agent platform. Build voice-first AI agents with WebRTC, persona memory, tools, RAG, and optional digital-human video.",
-      "id": 1214423832
-    },
     "isair/jarvis": {
       "star": 1461,
       "created_at": "2025-08-19T18:27:53Z",
@@ -771543,11 +771452,6 @@
       "star": 715,
       "created_at": "2024-10-06T17:39:08Z",
       "id": 868561772
-    },
-    "unit-mesh/build-your-ai-coding-assistant": {
-      "star": 715,
-      "created_at": "2023-12-25T00:52:40Z",
-      "id": 735445266
     },
     "gszhangwei/open-spdd": {
       "star": 707,
@@ -853149,11 +853053,6 @@
       "star": 622,
       "created_at": "2023-04-07T11:54:39Z",
       "id": 624844392
-    },
-    "OFFTKP/felix86": {
-      "star": 651,
-      "created_at": "2024-06-26T16:22:34Z",
-      "id": 820520126
     },
     "losfair/zeroserve": {
       "star": 620,
@@ -991691,11 +991590,6 @@
       "created_at": "2024-02-05T20:32:19Z",
       "id": 753287112
     },
-    "tinyc-z/adcdownload": {
-      "star": 535,
-      "created_at": "2014-12-27T16:28:04Z",
-      "id": 28541040
-    },
     "404notf0und/Always-Learning": {
       "star": 535,
       "created_at": "2019-01-12T14:09:25Z",
@@ -1007390,11 +1007284,6 @@
       "star": 1265,
       "created_at": "2019-01-29T11:58:12Z",
       "id": 168147175
-    },
-    "MLstate/opalang": {
-      "star": 1265,
-      "created_at": "2011-03-18T10:20:49Z",
-      "id": 1495555
     },
     "mauricemach/coffeekup": {
       "star": 1245,
@@ -1095616,11 +1095505,6 @@
       "created_at": "2014-04-01T20:08:18Z",
       "id": 18342888
     },
-    "rudrodip/theme-toggle-effect": {
-      "star": 805,
-      "created_at": "2024-06-23T12:39:25Z",
-      "id": 818981073
-    },
     "thomashoneyman/purescript-halogen-realworld": {
       "star": 805,
       "created_at": "2018-10-25T01:22:21Z",
@@ -1107745,11 +1107629,6 @@
       "star": 586,
       "created_at": "2015-01-13T18:35:17Z",
       "id": 29204570
-    },
-    "lumina-desktop/lumina": {
-      "star": 586,
-      "created_at": "2014-09-04T15:39:50Z",
-      "id": 23668497
     },
     "tidyverts/fable": {
       "star": 586,
@@ -1179223,11 +1179102,6 @@
       "created_at": "2018-07-24T13:25:05Z",
       "id": 142162018
     },
-    "srcrs/MagicBox": {
-      "star": 405,
-      "created_at": "2023-04-09T12:48:38Z",
-      "id": 625542909
-    },
     "twitter-archive/ospriet": {
       "star": 405,
       "created_at": "2012-04-12T19:53:12Z",
@@ -1233698,11 +1233572,6 @@
       "created_at": "2015-12-29T23:57:36Z",
       "id": 48772341
     },
-    "Raray-chuan/mini-spring": {
-      "star": 404,
-      "created_at": "2022-05-09T11:15:41Z",
-      "id": 490250122
-    },
     "richardforth/apache2buddy": {
       "star": 404,
       "created_at": "2016-03-17T12:55:53Z",
@@ -1268445,11 +1268314,6 @@
       "created_at": "2026-06-12T12:02:39Z",
       "id": 1267291874
     },
-    "techinz/browsers-benchmark": {
-      "star": 402,
-      "created_at": "2025-07-02T12:25:02Z",
-      "id": 1012496755
-    },
     "aleo-labs-protocol/snarkVM": {
       "star": 1164,
       "created_at": "2020-03-14T05:13:57Z",
@@ -1271623,11 +1271487,6 @@
       "star": 420,
       "created_at": "2026-10-12T10:01:05Z",
       "id": 1415404414
-    },
-    "onblog/font-squeeze": {
-      "star": 523,
-      "created_at": "2018-11-14T10:51:42Z",
-      "id": 157534574
     },
     "bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port": {
       "star": 421,
@@ -1285208,11 +1285067,6 @@
       "created_at": "2026-04-14T09:41:35Z",
       "id": 1210314872
     },
-    "andrea-magni/MARS": {
-      "star": 401,
-      "created_at": "2016-01-21T07:15:15Z",
-      "id": 50089387
-    },
     "actionhero/keryx": {
       "star": 407,
       "created_at": "2024-03-04T00:51:15Z",
@@ -1286898,13 +1286752,6 @@
       "created_at": "2026-10-09T18:15:13Z",
       "id": 1412274511
     },
-    "Lemxy/WinRust": {
-      "star": 509,
-      "created_at": "2026-11-17T14:27:06Z",
-      "id": 1461522454,
-      "desc": "项目定位与用途:\nWinRust 是一款基于 Rust 语言开发的 Windows 系统轻量级替代组件项目。它旨在重新构建 Windows 的任务栏、文件资源管理器、文件搜索和任务管理器等核心桌面组件。项目定位为去除系统臃肿的现代化桌面环境补充工具，通过提供原生、小巧且高效的替代方案，帮助用户获得更精简、响应更快的 Windows 使用体验。\n\n解决的问题:\n该项目主要解决传统 Windows 系统组件运行时资源占用过高、启动与响应速度较慢以及功能臃肿的问题。数据显示替换后整体内存占用可从数百兆降至数十兆，文件夹打开与全盘搜索速度显著提升。此外，它通过可逆的设计机制，在修改系统设置前自动备份原值，降低了用户尝试新组件时的系统风险与配置负担。\n\n使用场景:\n适用于追求极致性能与低资源占用的 Windows 10 及 11 x64 用户，尤其是硬件配置有限或偏好极简桌面环境的进阶使用者。典型场景包括替换默认任务栏与资源管理器以释放内存、利用高速文件搜索提升日常检索效率，以及作为轻量级系统壳层运行。项目提供安装还原点功能，适合在备用机或虚拟机中先行测试后部署。\n\n技术架构与特性:\n项目完全采用 Rust 语言编写，基于 Win32 API 构建原生桌面组件，明确摒弃了 .NET 与 Electron 等重型框架。核心特性包括极低的内存与体积开销、毫秒级的组件响应速度，以及支持平滑圆角、网络流量显示、通知交互等现代化界面功能。项目采用双协议开源，提供完整的构建流水线与多语言文档，并设有社区支持。",
-      "desc_updated_at": "2026-12-09"
-    },
     "skyrl-project/SkyRL": {
       "star": 2102,
       "created_at": "2025-04-22T17:33:31Z",
@@ -1287727,11 +1287574,6 @@
       "star": 414,
       "created_at": "2026-08-23T16:15:08Z",
       "id": 1343960452
-    },
-    "hikaku-io/hikaku-extension": {
-      "star": 403,
-      "created_at": "2026-11-14T14:06:05Z",
-      "id": 1457813894
     },
     "Infatoshi/phonon": {
       "star": 400,
@@ -1290067,11 +1289909,6 @@
       "star": 400,
       "created_at": "2022-10-20T14:03:17Z",
       "id": 554851841
-    },
-    "joycecurcirt539-dot/Mirrly-TG-Proxy": {
-      "star": 400,
-      "created_at": "2026-07-27T01:14:34Z",
-      "id": 1313293961
     },
     "project-gemmi/gemmi": {
       "star": 400,
@@ -1295533,15 +1295370,6 @@
       "created_at": "2026-01-07T12:13:40Z",
       "id": 1129667755
     },
-    "slimhq/slim": {
-      "star": 1380,
-      "created_at": "2026-02-26T13:01:02Z",
-      "desc": "",
-      "language": "Go",
-      "topics": [],
-      "gh_desc": "Give your localhost a local or public URL",
-      "id": 1167579547
-    },
     "TomorrowX6/AliceHub": {
       "star": 966,
       "created_at": "2026-11-08T15:29:03Z",
@@ -1296190,11 +1296018,6 @@
       "star": 400,
       "created_at": "2023-12-19T16:04:53Z",
       "id": 733566298
-    },
-    "EasyDarwin/EasyPlayer-RTSP-Win": {
-      "star": 400,
-      "created_at": "2017-11-17T09:08:55Z",
-      "id": 111082566
     },
     "c0rdis/security-champions-playbook": {
       "star": 400,
@@ -1298972,11 +1298795,6 @@
       "created_at": "2026-10-24T16:40:23Z",
       "id": 1432384811
     },
-    "sparklost/donacord": {
-      "star": 921,
-      "created_at": "2025-01-05T16:16:19Z",
-      "id": 912455660
-    },
     "MBombeck/HealthLog": {
       "star": 400,
       "created_at": "2026-02-19T23:09:12Z",
@@ -1300364,11 +1300182,6 @@
       "created_at": "2026-12-06T03:28:19Z",
       "id": 1485349213
     },
-    "iranl/harmony-ng": {
-      "star": 408,
-      "created_at": "2026-10-19T13:20:05Z",
-      "id": 1425649187
-    },
     "IBM-Labs/mac-ibm-enrollment-app": {
       "star": 449,
       "created_at": "2018-10-17T19:55:09Z",
@@ -1300589,11 +1300402,6 @@
       "star": 406,
       "created_at": "2026-12-09T12:31:06Z",
       "id": 1489865387
-    },
-    "t59688/newsnook": {
-      "star": 415,
-      "created_at": "2026-08-02T06:08:48Z",
-      "id": 1319873617
     },
     "5S6/Roblox-Group-Finder": {
       "star": 1038,
@@ -1301001,11 +1300809,6 @@
       "star": 400,
       "created_at": "2026-11-25T20:56:04Z",
       "id": 1472331177
-    },
-    "flo-at/minmon": {
-      "star": 400,
-      "created_at": "2022-12-04T10:06:26Z",
-      "id": 574062605
     },
     "Darkkal44/Bruteon": {
       "star": 400,
@@ -1302988,11 +1302791,6 @@
       "created_at": "2026-12-11T12:37:53Z",
       "id": 1492645042
     },
-    "Dreamulworship/Lossless-Scaling-2026": {
-      "star": 488,
-      "created_at": "2026-12-19T20:49:27Z",
-      "id": 1503684455
-    },
     "sobrycen/beautiful-lyrics": {
       "star": 2363,
       "created_at": "2023-05-16T09:11:09Z",
@@ -1303293,6 +1303091,615 @@
       "star": 415,
       "created_at": "2026-12-12T06:29:31Z",
       "id": 1493585701
+    },
+    "duozokker/bridge-anything": {
+      "star": 403,
+      "created_at": "2026-11-20T17:57:19Z",
+      "id": 1465741481
+    },
+    "dsd2077/CyberVerse": {
+      "star": 1489,
+      "created_at": "2026-04-18T15:00:11Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "ai-companion",
+        "digital-human",
+        "digital-life",
+        "jarvis-assistant",
+        "lip-sync",
+        "streaming",
+        "talking-avatar",
+        "talking-head",
+        "voice-agent",
+        "voice-assistant",
+        "webrtc"
+      ],
+      "gh_desc": "Self hosted, real-time digital human agent platform. Build voice-first AI agents with WebRTC, persona memory, tools, RAG, and optional digital-human video.",
+      "id": 1214423832
+    },
+    "phodal/build-your-ai-coding-assistant": {
+      "star": 715,
+      "created_at": "2023-12-25T00:52:40Z",
+      "id": 735445266
+    },
+    "mirli-ai/soundbox": {
+      "star": 492,
+      "created_at": "2026-10-13T20:54:04Z",
+      "id": 1417977704
+    },
+    "vibex-ai/vibex": {
+      "star": 401,
+      "created_at": "2026-07-30T08:33:46Z",
+      "id": 1317033918
+    },
+    "gee-fox/geefox": {
+      "star": 420,
+      "created_at": "2026-11-30T11:25:02Z",
+      "id": 1477758234
+    },
+    "OneBoxCream/DyLoMo-DiT": {
+      "star": 435,
+      "created_at": "2026-11-18T10:46:50Z",
+      "id": 1462664548
+    },
+    "Sudhendra/pretrain-index": {
+      "star": 1184,
+      "created_at": "2026-12-19T21:14:14Z",
+      "id": 1503702522
+    },
+    "phodal/unit-minions": {
+      "star": 1110,
+      "created_at": "2023-04-01T05:05:42Z",
+      "desc": "",
+      "language": "Jupyter Notebook",
+      "topics": [
+        "llm",
+        "lora"
+      ],
+      "gh_desc": "《AI 研发提效：自己动手训练 LoRA》，包含 Llama  （Alpaca LoRA）模型、ChatGLM （ChatGLM Tuning）相关 Lora 的训练。训练内容：用户故事生成、测试代码生成、代码辅助生成、文本转 SQL、文本生成代码……",
+      "id": 622091971
+    },
+    "yannicschuller/flowplan": {
+      "star": 400,
+      "created_at": "2026-10-02T10:34:41Z",
+      "id": 1401511276
+    },
+    "patrickdevivo/askgit": {
+      "star": 3519,
+      "created_at": "2020-07-03T19:46:40Z",
+      "desc": "",
+      "language": "Go",
+      "topics": [
+        "cli",
+        "command-line",
+        "git",
+        "go",
+        "golang",
+        "sql",
+        "sqlite"
+      ],
+      "gh_desc": "Query git repositories with SQL. Generate reports, perform status checks, analyze codebases. 🔍 📊",
+      "id": 276976140
+    },
+    "Repello-AI/Agent-Wiz": {
+      "star": 400,
+      "created_at": "2025-03-31T04:06:51Z",
+      "id": 957750737
+    },
+    "Hyundai-Kia-Connect/hyundai_kia_connect_api": {
+      "star": 403,
+      "created_at": "2021-12-18T10:53:15Z",
+      "id": 439591195
+    },
+    "aa0101181514/tw-legal-rag": {
+      "star": 400,
+      "created_at": "2026-05-23T04:12:36Z",
+      "id": 1247242073
+    },
+    "Carm1ne6/quant-strategies": {
+      "star": 410,
+      "created_at": "2026-12-10T18:17:20Z",
+      "id": 1491681275
+    },
+    "meta-models/muse-inference": {
+      "star": 524,
+      "created_at": "2026-12-08T00:25:25Z",
+      "id": 1487761328
+    },
+    "mutonby/shortcast": {
+      "star": 400,
+      "created_at": "2026-05-23T12:53:38Z",
+      "id": 1247535033
+    },
+    "MassLab-SII/WorldAAKit": {
+      "star": 441,
+      "created_at": "2026-12-08T05:36:00Z",
+      "id": 1488006110
+    },
+    "onblog/toolstack": {
+      "star": 523,
+      "created_at": "2018-11-14T10:51:42Z",
+      "id": 157534574
+    },
+    "donacord/donacord": {
+      "star": 921,
+      "created_at": "2025-01-05T16:16:19Z",
+      "id": 912455660
+    },
+    "The-Rustceeans/WinRust": {
+      "star": 509,
+      "created_at": "2026-11-17T14:27:06Z",
+      "id": 1461522454,
+      "desc": "项目定位与用途:\nWinRust 是一款基于 Rust 语言开发的 Windows 系统轻量级替代组件项目。它旨在重新构建 Windows 的任务栏、文件资源管理器、文件搜索和任务管理器等核心桌面组件。项目定位为去除系统臃肿的现代化桌面环境补充工具，通过提供原生、小巧且高效的替代方案，帮助用户获得更精简、响应更快的 Windows 使用体验。\n\n解决的问题:\n该项目主要解决传统 Windows 系统组件运行时资源占用过高、启动与响应速度较慢以及功能臃肿的问题。数据显示替换后整体内存占用可从数百兆降至数十兆，文件夹打开与全盘搜索速度显著提升。此外，它通过可逆的设计机制，在修改系统设置前自动备份原值，降低了用户尝试新组件时的系统风险与配置负担。\n\n使用场景:\n适用于追求极致性能与低资源占用的 Windows 10 及 11 x64 用户，尤其是硬件配置有限或偏好极简桌面环境的进阶使用者。典型场景包括替换默认任务栏与资源管理器以释放内存、利用高速文件搜索提升日常检索效率，以及作为轻量级系统壳层运行。项目提供安装还原点功能，适合在备用机或虚拟机中先行测试后部署。\n\n技术架构与特性:\n项目完全采用 Rust 语言编写，基于 Win32 API 构建原生桌面组件，明确摒弃了 .NET 与 Electron 等重型框架。核心特性包括极低的内存与体积开销、毫秒级的组件响应速度，以及支持平滑圆角、网络流量显示、通知交互等现代化界面功能。项目采用双协议开源，提供完整的构建流水线与多语言文档，并设有社区支持。",
+      "desc_updated_at": "2026-12-09"
+    },
+    "yolorouter/yolorouter": {
+      "star": 403,
+      "created_at": "2026-07-21T06:53:52Z",
+      "id": 1307376509
+    },
+    "zedlabs/WallPortal": {
+      "star": 400,
+      "created_at": "2019-08-26T15:59:30Z",
+      "id": 204511323
+    },
+    "getcheap-dev/get-cheap-claude": {
+      "star": 601,
+      "created_at": "2026-12-14T20:03:02Z",
+      "id": 1496846202
+    },
+    "getcheap-dev/get-cheap-ai": {
+      "star": 601,
+      "created_at": "2026-12-14T20:02:52Z",
+      "id": 1496846043
+    },
+    "getcheap-dev/get-cheap-gpt": {
+      "star": 581,
+      "created_at": "2026-12-14T20:02:57Z",
+      "id": 1496846116
+    },
+    "AstralSightStudios/AstroBox-NG": {
+      "star": 401,
+      "created_at": "2025-09-27T10:28:33Z",
+      "id": 1065240559
+    },
+    "csml-rpi/Foam-Agent": {
+      "star": 400,
+      "created_at": "2025-05-06T14:50:17Z",
+      "id": 978815842
+    },
+    "jeffstric/ZJT": {
+      "star": 410,
+      "created_at": "2026-03-04T06:53:29Z",
+      "id": 1172309719
+    },
+    "Arminando/GameRig": {
+      "star": 400,
+      "created_at": "2021-03-14T13:39:31Z",
+      "id": 347647021
+    },
+    "stanlll-cloud/zhiyan-pdf": {
+      "star": 414,
+      "created_at": "2026-12-11T02:03:12Z",
+      "id": 1492069374
+    },
+    "localixai/localix-cli": {
+      "star": 403,
+      "created_at": "2023-04-30T22:04:58Z",
+      "id": 634675322
+    },
+    "antigluten/amgi": {
+      "star": 400,
+      "created_at": "2026-03-28T21:01:46Z",
+      "id": 1194811304
+    },
+    "githubnext/pdd-kit": {
+      "star": 460,
+      "created_at": "2026-12-09T10:53:56Z",
+      "id": 1489759997
+    },
+    "stencil-hq/tern": {
+      "star": 1928,
+      "created_at": "2026-12-08T23:15:03Z",
+      "id": 1489138749
+    },
+    "SelmiAbderrahim/pulsy.org": {
+      "star": 556,
+      "created_at": "2026-07-11T11:45:30Z",
+      "id": 1297394989
+    },
+    "MiG-NJU/VITA": {
+      "star": 2523,
+      "created_at": "2024-08-10T10:56:32Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [
+        "large-multimodal-models",
+        "multimodal-large-language-models",
+        "omni-language-model",
+        "omni-modal-video-understanding",
+        "omni-model"
+      ],
+      "gh_desc": "✨✨[NeurIPS 2025] VITA-1.5: Towards GPT-4o Level Real-Time Vision and Speech Interaction",
+      "id": 840678954
+    },
+    "nilbuild/slim": {
+      "star": 1380,
+      "created_at": "2026-02-26T13:01:02Z",
+      "desc": "",
+      "language": "Go",
+      "topics": [],
+      "gh_desc": "Give your localhost a local or public URL",
+      "id": 1167579547
+    },
+    "Bndrwe/bob": {
+      "star": 2518,
+      "created_at": "2026-12-18T20:56:48Z",
+      "id": 1502548912
+    },
+    "arc1hq/arene": {
+      "star": 805,
+      "created_at": "2024-06-23T12:39:25Z",
+      "id": 818981073
+    },
+    "apple-aiml-research/ml-flito": {
+      "star": 420,
+      "created_at": "2026-12-15T17:19:01Z",
+      "id": 1498117572
+    },
+    "LEXUGE/robotic": {
+      "star": 706,
+      "created_at": "2026-12-20T11:23:33Z",
+      "id": 1504282385
+    },
+    "emberian/swarmholler": {
+      "star": 2099,
+      "created_at": "2026-12-16T21:24:57Z",
+      "id": 1499823223
+    },
+    "soci-art/3uFPSync-iOS": {
+      "star": 735,
+      "created_at": "2026-12-19T19:41:53Z",
+      "id": 1503632356
+    },
+    "YuFeng926/OpenTune": {
+      "star": 401,
+      "created_at": "2026-01-26T13:48:54Z",
+      "id": 1142499221
+    },
+    "openma-ai/open-managed-agents": {
+      "star": 401,
+      "created_at": "2026-04-10T03:03:36Z",
+      "id": 1206555053
+    },
+    "lestercorderomurillo/macos-tahoe-liquid-kde": {
+      "star": 402,
+      "created_at": "2026-03-28T06:13:22Z",
+      "id": 1194280432
+    },
+    "Arcadia-Solutions/Arcadia": {
+      "star": 402,
+      "created_at": "2025-03-11T22:35:26Z",
+      "id": 946929288
+    },
+    "Soul-AILab/Loxi-Edit": {
+      "star": 420,
+      "created_at": "2026-12-07T12:45:35Z",
+      "id": 1487034141
+    },
+    "letilav0/VISE": {
+      "star": 422,
+      "created_at": "2026-12-03T22:36:32Z",
+      "id": 1482758370
+    },
+    "mutex-solutions/proxcloud": {
+      "star": 454,
+      "created_at": "2026-10-22T14:20:23Z",
+      "id": 1429848902
+    },
+    "Harmony-NG/harmony-ng": {
+      "star": 408,
+      "created_at": "2026-10-19T13:20:05Z",
+      "id": 1425649187
+    },
+    "BichengWang/ai-decision-system": {
+      "star": 405,
+      "created_at": "2024-11-05T02:43:57Z",
+      "id": 883470706
+    },
+    "sakurakingfifth-debug/PUIInstaller": {
+      "star": 402,
+      "created_at": "2026-11-07T18:08:30Z",
+      "id": 1449615019
+    },
+    "tbrowser/Turbo-Browser": {
+      "star": 402,
+      "created_at": "2026-06-15T17:10:53Z",
+      "id": 1270396467
+    },
+    "makevoid/claude-make-an-anime": {
+      "star": 402,
+      "created_at": "2026-11-04T02:25:54Z",
+      "id": 1445066207
+    },
+    "shadijhade/glint": {
+      "star": 431,
+      "created_at": "2025-11-22T12:16:04Z",
+      "id": 1101881427
+    },
+    "Hairnyarecall/discord-quest-completer": {
+      "star": 638,
+      "created_at": "2026-06-23T01:50:08Z",
+      "id": 1277547940
+    },
+    "frankt-dev/arboris-novel": {
+      "star": 1529,
+      "created_at": "2025-10-11T09:39:24Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "novel"
+      ],
+      "gh_desc": "AI 写作伙伴，点亮你的创作灵感",
+      "id": 1074177872
+    },
+    "2GT-Media-Group-LLC/mikrotik-manager": {
+      "star": 404,
+      "created_at": "2026-04-14T01:05:01Z",
+      "id": 1209973676
+    },
+    "gerdaroot/Horizon-Offline-Launcher": {
+      "star": 401,
+      "created_at": "2026-10-29T20:47:45Z",
+      "id": 1438942860
+    },
+    "prusa3d/prusa-connect": {
+      "star": 402,
+      "created_at": "2026-11-17T08:54:51Z",
+      "id": 1461150218
+    },
+    "mozilla/translations": {
+      "star": 408,
+      "created_at": "2021-04-30T22:36:48Z",
+      "id": 363274616
+    },
+    "cloudspannerecosystem/spannercg": {
+      "star": 470,
+      "created_at": "2026-11-30T18:29:29Z",
+      "id": 1478274710
+    },
+    "NightingalePyre/cubase": {
+      "star": 770,
+      "created_at": "2026-06-26T22:31:49Z",
+      "id": 1281759712
+    },
+    "ColdP/AuraPlayer": {
+      "star": 405,
+      "created_at": "2026-11-10T15:41:56Z",
+      "id": 1452857988
+    },
+    "jackwener/Kaze": {
+      "star": 404,
+      "created_at": "2026-10-23T12:50:46Z",
+      "id": 1431042019
+    },
+    "HuiTurn/HowToLiveBetter": {
+      "star": 401,
+      "created_at": "2026-09-29T10:23:45Z",
+      "id": 1394919496
+    },
+    "mthli/appine": {
+      "star": 400,
+      "created_at": "2026-11-03T07:12:28Z",
+      "id": 1443939210
+    },
+    "lusor-ai/lusor": {
+      "star": 462,
+      "created_at": "2026-10-01T14:47:05Z",
+      "id": 1400177826
+    },
+    "jlcjak/sonic_camera": {
+      "star": 424,
+      "created_at": "2026-12-01T13:00:33Z",
+      "id": 1479318619
+    },
+    "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+      "star": 1297,
+      "created_at": "2026-12-16T14:12:21Z",
+      "id": 1499332805
+    },
+    "waychefprize/lossless-scaling": {
+      "star": 1151,
+      "created_at": "2026-06-10T14:01:03Z",
+      "id": 1265145372
+    },
+    "JackA1ltman/NonGKI_Kernel_Build_2nd": {
+      "star": 400,
+      "created_at": "2025-08-19T06:57:40Z",
+      "id": 1040559746
+    },
+    "safe1024/apollofish": {
+      "star": 400,
+      "created_at": "2026-01-03T16:54:14Z",
+      "id": 1127328333
+    },
+    "hebijunge/musicfree-plugins": {
+      "star": 419,
+      "created_at": "2026-09-24T10:53:12Z",
+      "id": 1385282273
+    },
+    "LossIess-Scaling-Download-Port/.github": {
+      "star": 424,
+      "created_at": "2026-12-19T22:27:28Z",
+      "id": 1503753237
+    },
+    "MirrlyDev/Mirrly-TG-Proxy": {
+      "star": 400,
+      "created_at": "2026-07-27T01:14:34Z",
+      "id": 1313293961
+    },
+    "izulin/thinmatmul": {
+      "star": 541,
+      "created_at": "2026-12-17T00:39:33Z",
+      "id": 1499971585
+    },
+    "aliumutidiz/frame-rust": {
+      "star": 925,
+      "created_at": "2026-12-13T16:05:35Z",
+      "id": 1495221850
+    },
+    "RamazanKara/nightjar": {
+      "star": 403,
+      "created_at": "2026-10-07T13:27:56Z",
+      "id": 1408830531
+    },
+    "xiaomabenten/scpm_engineer": {
+      "star": 400,
+      "created_at": "2024-01-09T03:41:56Z",
+      "id": 740780656
+    },
+    "Yuntokon/BlenderLayer": {
+      "star": 400,
+      "created_at": "2023-04-18T14:28:51Z",
+      "id": 629546878
+    },
+    "robertrouse/theographic-bible-metadata": {
+      "star": 400,
+      "created_at": "2012-03-30T16:10:24Z",
+      "id": 3878358
+    },
+    "edm00se/awesome-board-games": {
+      "star": 400,
+      "created_at": "2017-11-13T04:44:17Z",
+      "id": 110501213
+    },
+    "ShatakVPN/ConfigForge-V2Ray": {
+      "star": 400,
+      "created_at": "2025-08-09T20:02:58Z",
+      "id": 1035170795
+    },
+    "SYSUSELab/academic-writing-guide": {
+      "star": 400,
+      "created_at": "2021-05-08T01:28:28Z",
+      "id": 365391477
+    },
+    "480-Design/Solar-Icon-Set": {
+      "star": 400,
+      "created_at": "2022-12-16T15:19:26Z",
+      "id": 579067239
+    },
+    "phoenixthrush/AniWorld-Downloader": {
+      "star": 400,
+      "created_at": "2024-04-12T13:59:14Z",
+      "id": 785731200
+    },
+    "frankt-dev/newsnook": {
+      "star": 415,
+      "created_at": "2026-08-02T06:08:48Z",
+      "id": 1319873617
+    },
+    "wesbos/freshbos": {
+      "star": 412,
+      "created_at": "2026-12-16T19:32:11Z",
+      "id": 1499712222
+    },
+    "jordond/dfdu": {
+      "star": 407,
+      "created_at": "2026-10-26T16:59:19Z",
+      "id": 1434678922
+    },
+    "colinhacks/motherload": {
+      "star": 441,
+      "created_at": "2026-10-06T16:40:54Z",
+      "id": 1407635953
+    },
+    "lucid-softworks/lumen": {
+      "star": 475,
+      "created_at": "2026-07-05T10:24:00Z",
+      "id": 1289887145
+    },
+    "Feiyudevs/MiHomeHub": {
+      "star": 421,
+      "created_at": "2026-11-12T13:18:59Z",
+      "id": 1455328053
+    },
+    "breuleux/ovld": {
+      "star": 400,
+      "created_at": "2020-08-20T19:53:01Z",
+      "id": 289097400
+    },
+    "Froststrap/Froststrap": {
+      "star": 400,
+      "created_at": "2026-01-18T22:19:22Z",
+      "id": 1137089892
+    },
+    "Awesome-Embedded-Learning-Studio/Tutorial_AwesomeModernCPP": {
+      "star": 400,
+      "created_at": "2025-12-13T03:18:27Z",
+      "id": 1115530652
+    },
+    "locraftapp/locavatar": {
+      "star": 410,
+      "created_at": "2026-12-09T02:31:37Z",
+      "id": 1489286088
+    },
+    "felix86-emu/felix86": {
+      "star": 651,
+      "created_at": "2024-06-26T16:22:34Z",
+      "id": 820520126
+    },
+    "oneQAQone/QFun": {
+      "star": 400,
+      "created_at": "2025-10-23T10:51:33Z",
+      "id": 1081828519
+    },
+    "eazybytes/java": {
+      "star": 403,
+      "created_at": "2023-03-11T09:24:56Z",
+      "id": 612548538
+    },
+    "cth9191/cpp-motion-guide": {
+      "star": 403,
+      "created_at": "2026-12-13T17:54:48Z",
+      "id": 1495332148
+    },
+    "0xSero/claude-exit": {
+      "star": 423,
+      "created_at": "2026-12-10T23:32:28Z",
+      "id": 1491962058
+    },
+    "Bai-2008/Hassle-Kam-CN": {
+      "star": 423,
+      "created_at": "2026-12-11T05:43:27Z",
+      "id": 1492243674
+    },
+    "opa-lang/opalang": {
+      "star": 1265,
+      "created_at": "2011-03-18T10:20:49Z",
+      "id": 1495555
+    },
+    "IPADS-SAI/Mobiinfer-Android": {
+      "star": 582,
+      "created_at": "2026-10-15T04:30:02Z",
+      "id": 1420167679
+    },
+    "facebookresearch/DeFormer": {
+      "star": 406,
+      "created_at": "2026-12-15T16:28:11Z",
+      "id": 1498053402
+    },
+    "teikengstudio/XMPlus": {
+      "star": 406,
+      "created_at": "2026-11-06T15:37:26Z",
+      "id": 1448436181
+    },
+    "lumina-desktop/lumina-x11": {
+      "star": 586,
+      "created_at": "2014-09-04T15:39:50Z",
+      "id": 23668497
     }
   }
 }
