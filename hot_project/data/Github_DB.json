@@ -440712,21 +440712,6 @@
       "gh_desc": "Use API to call the music generation AI of suno.ai, and easily integrate it into agents like GPTs.",
       "id": 778214159
     },
-    "antfu/node-modules-inspector": {
-      "star": 2906,
-      "created_at": "2025-01-16T07:40:07Z",
-      "desc": "",
-      "language": "Vue",
-      "topics": [
-        "devframe",
-        "devtools",
-        "inspector",
-        "node-modules",
-        "npm"
-      ],
-      "gh_desc": "Interactive UI for local node modules inspection",
-      "id": 917547117
-    },
     "ahupp/python-magic": {
       "star": 2915,
       "created_at": "2010-03-31T22:40:33Z",
@@ -765671,14 +765656,6 @@
       "gh_desc": "【已存活三个月+，无封号】批量注册稳定 Grok 账号，可直接导入 grok2api 和 cpa 使用，并且可以与cloudflare无限域名邮箱等联动。通过1000+账号连续注册测试。",
       "id": 1234870142
     },
-    "rosemarycox5334-debug/PA_Agent": {
-      "star": 1587,
-      "created_at": "2026-05-19T01:10:16Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [],
-      "id": 1243011353
-    },
     "janestreet/incremental": {
       "star": 1470,
       "created_at": "2015-07-06T13:04:04Z",
@@ -781423,11 +781400,6 @@
       "created_at": "2013-10-11T07:16:12Z",
       "id": 13492366
     },
-    "Jarrettluo/all-docs": {
-      "star": 641,
-      "created_at": "2022-06-02T15:12:13Z",
-      "id": 499184689
-    },
     "mohamed-taman/Springy-Store-Microservices": {
       "star": 636,
       "created_at": "2020-03-29T00:34:49Z",
@@ -783087,11 +783059,6 @@
       "star": 927,
       "created_at": "2022-07-06T09:36:40Z",
       "id": 511075089
-    },
-    "robusta-dev/kubernetes-chatgpt-bot": {
-      "star": 917,
-      "created_at": "2023-01-10T11:24:57Z",
-      "id": 587275399
     },
     "saturnism/grpc-by-example-java": {
       "star": 885,
@@ -793108,11 +793075,6 @@
       "created_at": "2016-09-20T20:51:27Z",
       "id": 68752303
     },
-    "finvfamily/finshare": {
-      "star": 890,
-      "created_at": "2026-03-02T06:32:39Z",
-      "id": 1170462837
-    },
     "PatrikHlobil/Pandas-Bokeh": {
       "star": 883,
       "created_at": "2018-11-23T20:49:14Z",
@@ -798812,11 +798774,6 @@
       "star": 1106,
       "created_at": "2010-03-06T01:23:43Z",
       "id": 549293
-    },
-    "gigahidjrikaaa/Engineering-Books": {
-      "star": 1093,
-      "created_at": "2022-02-17T04:02:18Z",
-      "id": 460275381
     },
     "erincatto/box2d-lite": {
       "star": 1068,
@@ -807027,11 +806984,6 @@
       "star": 935,
       "created_at": "2024-05-15T02:58:01Z",
       "id": 800801484
-    },
-    "TheNetsky/Microsoft-Rewards-Script": {
-      "star": 894,
-      "created_at": "2023-09-25T10:09:35Z",
-      "id": 696211939
     },
     "lucgagan/auto-playwright": {
       "star": 844,
@@ -855489,11 +855441,6 @@
       "created_at": "2013-01-31T18:00:44Z",
       "id": 7942186
     },
-    "PurCL/ASE": {
-      "star": 631,
-      "created_at": "2024-04-17T21:34:15Z",
-      "id": 788146529
-    },
     "recurly/recurly-js": {
       "star": 646,
       "created_at": "2011-07-18T20:52:44Z",
@@ -870103,11 +870050,6 @@
       "star": 1055,
       "created_at": "2025-11-20T23:17:01Z",
       "id": 1100903148
-    },
-    "Fanju6/NetProxy-Magisk": {
-      "star": 1038,
-      "created_at": "2025-05-11T03:32:49Z",
-      "id": 981411467
     },
     "screwdriver-cd/screwdriver": {
       "star": 1044,
@@ -917498,11 +917440,6 @@
       "created_at": "2020-10-22T18:32:09Z",
       "id": 306426878
     },
-    "0xKarl-dev/claw-codes": {
-      "star": 503,
-      "created_at": "2026-03-31T12:11:26Z",
-      "id": 1197210729
-    },
     "samuel-lucas6/Kryptor": {
       "star": 503,
       "created_at": "2020-08-03T09:00:54Z",
@@ -958490,11 +958427,6 @@
       "created_at": "2019-01-17T18:59:55Z",
       "id": 166279759
     },
-    "GoldinGuy/CollegeCompendium": {
-      "star": 962,
-      "created_at": "2021-06-13T00:25:48Z",
-      "id": 376406936
-    },
     "antvis/G6VP": {
       "star": 962,
       "created_at": "2022-05-05T02:12:19Z",
@@ -995424,11 +995356,6 @@
       "star": 563,
       "created_at": "2014-10-02T08:21:17Z",
       "id": 24711706
-    },
-    "TienNHM/ebooks": {
-      "star": 563,
-      "created_at": "2019-07-23T10:08:36Z",
-      "id": 198404835
     },
     "airockchip/librga": {
       "star": 563,
@@ -1045465,11 +1045392,6 @@
       "created_at": "2017-02-13T14:28:05Z",
       "id": 81833578
     },
-    "fmottamendes/Hacking-related-books": {
-      "star": 631,
-      "created_at": "2021-03-31T22:09:04Z",
-      "id": 353502711
-    },
     "samchon/tstl": {
       "star": 631,
       "created_at": "2016-01-27T04:55:26Z",
@@ -1082760,11 +1082682,6 @@
       "created_at": "2022-11-17T17:11:38Z",
       "id": 567383333
     },
-    "PatWie/drafft-ink": {
-      "star": 537,
-      "created_at": "2024-03-29T00:09:41Z",
-      "id": 779054602
-    },
     "nilotpalbiswas/Auto-Root-Exploit": {
       "star": 537,
       "created_at": "2016-05-08T08:00:49Z",
@@ -1116154,11 +1116071,6 @@
       "created_at": "2022-12-12T17:36:40Z",
       "id": 577418818
     },
-    "ds19991999/SecBox": {
-      "star": 402,
-      "created_at": "2019-07-17T14:48:12Z",
-      "id": 197409005
-    },
     "cloudalchemy/ansible-node-exporter": {
       "star": 499,
       "created_at": "2017-11-27T16:24:33Z",
@@ -1139319,11 +1139231,6 @@
       "star": 403,
       "created_at": "2016-02-08T07:06:58Z",
       "id": 51283658
-    },
-    "eu81273/angular.treeview": {
-      "star": 403,
-      "created_at": "2013-08-01T07:40:41Z",
-      "id": 11810963
     },
     "jbutko/AngularJS-Boilerplate": {
       "star": 402,
@@ -1238132,11 +1238039,6 @@
       "created_at": "2017-07-24T02:24:12Z",
       "id": 98140935
     },
-    "rosemarycox5334-debug/AlphaMaster": {
-      "star": 405,
-      "created_at": "2026-07-10T10:25:22Z",
-      "id": 1296375920
-    },
     "darusc/VCamdroid": {
       "star": 400,
       "created_at": "2025-03-22T13:33:46Z",
@@ -1242015,11 +1241917,6 @@
       "star": 419,
       "created_at": "2026-07-19T04:37:53Z",
       "id": 1305421235
-    },
-    "celia-sh/Novella": {
-      "star": 569,
-      "created_at": "2025-12-18T12:43:36Z",
-      "id": 1118896279
     },
     "zonde306/ST-Prompt-Template": {
       "star": 401,
@@ -1246459,28 +1246356,6 @@
       "created_at": "2026-07-22T14:53:43Z",
       "id": 1308942123
     },
-    "zenstory-ai/oh-story-claudecode": {
-      "star": 4728,
-      "created_at": "2026-04-22T16:35:39Z",
-      "desc": "",
-      "language": "JavaScript",
-      "topics": [
-        "ai-agent",
-        "ai-writing",
-        "chinese-novel",
-        "claude-code",
-        "claude-skills",
-        "creative-writing",
-        "gpt-image",
-        "novel-writing",
-        "openclaw",
-        "skill",
-        "web-novel",
-        "writing-assistant"
-      ],
-      "gh_desc": "网文/小说写作 skill 包，覆盖长篇与短篇网络小说的扫榜、拆文、写作、去AI味、封面图全流程",
-      "id": 1218208502
-    },
     "dsifry/metaswarm": {
       "star": 402,
       "created_at": "2026-02-02T07:13:32Z",
@@ -1247701,11 +1247576,6 @@
       "star": 402,
       "created_at": "2026-07-13T08:57:38Z",
       "id": 1299075519
-    },
-    "User0332/rewards-farmer": {
-      "star": 444,
-      "created_at": "2026-08-19T18:03:19Z",
-      "id": 1339882795
     },
     "cn-vhql/FactorHub": {
       "star": 401,
@@ -1251354,11 +1251224,6 @@
       "star": 400,
       "created_at": "2024-05-02T10:50:05Z",
       "id": 794980274
-    },
-    "chiihero/Microsoft-Rewards-Script": {
-      "star": 409,
-      "created_at": "2025-06-11T10:30:28Z",
-      "id": 1000144295
     },
     "Yuzhii0718/bl-mt798x-dhcpd": {
       "star": 415,
@@ -1259390,13 +1259255,6 @@
       "created_at": "2024-12-05T15:55:07Z",
       "id": 899092559
     },
-    "dream-num/univer-workspace": {
-      "star": 559,
-      "created_at": "2026-08-14T09:24:34Z",
-      "id": 1334011664,
-      "desc": "项目定位与用途:\n该项目是一个开源的办公协作与知识管理空间，基于Univer Office SDK构建。它将电子表格、文档、演示文稿、关系型表格及画布整合至统一共享运行时，确保数据与引用在空间变更时保持联动。项目提供浏览器端直接编辑、智能体文档对话与变更审查、命令行自动化三种入口，旨在打造人机协同创作与审查的现代化办公工作区。\n\n解决的问题:\n传统办公工具常将多格式内容割裂管理，导致跨文件数据引用断裂与协同效率低下。该项目通过统一运行时打破组件壁垒，实现多格式内容无缝关联。同时解决人机协同中的权限隔离与变更控制难题，智能体在独立环境验证后交由人工审核，确保人类用户始终掌握最终决策权，提升复杂办公场景的协作可靠性。\n\n使用场景:\n适用于团队知识库搭建、多人实时协同编辑及办公自动化流程。目标用户涵盖需集中管理数据的团队、希望利用智能体生成数据看板或交互式报表的开发者，以及追求权限精细化管控的运维管理者。典型应用包括跨部门项目协作、基于电子表格的业务决策仪表盘开发、智能体离线技能调用与文档自动化审查。\n\n技术架构与特性:\n采用浏览器与服务器分离架构，服务器负责文档存储、权限管理与数据持久化。核心特性包含个人与团队空间隔离、基于角色与节点的细粒度访问控制、智能体独立工作树验证机制。底层依托Univer SDK实现富文本渲染，提供Facade API供智能体调用，支持OAuth登录、HTTP API集成及电子表格绑定Web组件的迷你应用开发。",
-      "desc_updated_at": "2026-09-30"
-    },
     "driceroland/Search": {
       "star": 772,
       "created_at": "2026-09-20T10:29:47Z",
@@ -1262619,11 +1262477,6 @@
       "created_at": "2016-09-26T06:06:42Z",
       "id": 69218236
     },
-    "gtiipoi/ielts-practice": {
-      "star": 402,
-      "created_at": "2026-08-10T14:54:04Z",
-      "id": 1329938608
-    },
     "buluslan/gpt-image2-ecommerce": {
       "star": 402,
       "created_at": "2026-04-27T09:52:46Z",
@@ -1265525,11 +1265378,6 @@
       "star": 400,
       "created_at": "2026-07-12T16:05:24Z",
       "id": 1298423930
-    },
-    "crowdbotics/v-img": {
-      "star": 406,
-      "created_at": "2017-05-20T20:35:13Z",
-      "id": 91914961
     },
     "WirelessPresentation/WirelessDisplay": {
       "star": 400,
@@ -1268956,11 +1268804,6 @@
       "star": 400,
       "created_at": "2024-12-26T22:26:33Z",
       "id": 908758470
-    },
-    "denistakeda/re-posh": {
-      "star": 400,
-      "created_at": "2017-06-09T11:10:55Z",
-      "id": 93851089
     },
     "cocool97/adb_client": {
       "star": 400,
@@ -1277021,11 +1276864,6 @@
       "created_at": "2026-10-20T07:35:16Z",
       "id": 1426664469
     },
-    "thebcd69/bcd-games": {
-      "star": 439,
-      "created_at": "2026-10-19T09:51:10Z",
-      "id": 1425411747
-    },
     "Nwflower/dsh-claude-style": {
       "star": 408,
       "created_at": "2026-09-19T18:51:52Z",
@@ -1284279,11 +1284117,6 @@
       "created_at": "2026-10-20T16:25:48Z",
       "id": 1427280436
     },
-    "Nimbleway/webrouter": {
-      "star": 569,
-      "created_at": "2026-10-08T19:24:10Z",
-      "id": 1410855623
-    },
     "lijiaqi-AI-Product-Manager/dsh-agent-compare": {
       "star": 424,
       "created_at": "2026-11-02T00:10:19Z",
@@ -1287254,11 +1287087,6 @@
       "star": 400,
       "created_at": "2013-02-27T11:52:34Z",
       "id": 8454923
-    },
-    "VictorKildahl/cra": {
-      "star": 408,
-      "created_at": "2026-10-24T17:47:26Z",
-      "id": 1432442426
     },
     "imsai-sh/fish-pocket": {
       "star": 406,
@@ -1290988,11 +1290816,6 @@
       "created_at": "2026-07-20T15:05:56Z",
       "id": 1306729362
     },
-    "fahniazz/claude-shorts-skills": {
-      "star": 405,
-      "created_at": "2026-11-18T07:33:11Z",
-      "id": 1462467008
-    },
     "emirmrkaljevic/usb-rea": {
       "star": 417,
       "created_at": "2026-10-13T22:37:01Z",
@@ -1292865,20 +1292688,6 @@
       "created_at": "2026-09-27T14:44:06Z",
       "id": 1390977411
     },
-    "justin5229/FlutterStory": {
-      "star": 9098,
-      "created_at": "2019-01-21T12:52:02Z",
-      "desc": "",
-      "language": "Dart",
-      "topics": [
-        "android",
-        "dart",
-        "flutter",
-        "ios"
-      ],
-      "gh_desc": "🔥🔥🔥Flutter豆瓣客户端,Awesome Flutter Project,全网最100%还原豆瓣客户端。首页、书影音、小组、市集及个人中心，一个不拉。（ https://img.xuvip.top/douyademo.mp4）",
-      "id": 166813643
-    },
     "zion-sati/NetWasm": {
       "star": 400,
       "created_at": "2026-08-10T10:46:35Z",
@@ -1292957,11 +1292766,6 @@
       "star": 512,
       "created_at": "2018-07-11T19:11:43Z",
       "id": 140618233
-    },
-    "decover-tech/kosha": {
-      "star": 439,
-      "created_at": "2026-07-19T20:48:56Z",
-      "id": 1306010044
     },
     "Windshiftapp/windshift": {
       "star": 404,
@@ -1294375,11 +1294179,6 @@
       "star": 400,
       "created_at": "2021-03-13T05:39:45Z",
       "id": 347283805
-    },
-    "zenghongtu/saladict-desktop": {
-      "star": 400,
-      "created_at": "2020-04-01T13:39:46Z",
-      "id": 252185839
     },
     "bombsimon/awesome-garmin": {
       "star": 400,
@@ -1297282,25 +1297081,6 @@
       "created_at": "2013-07-11T09:55:39Z",
       "id": 11338642
     },
-    "urjawadx/KHAN-MD": {
-      "star": 1429,
-      "created_at": "2025-04-23T02:50:02Z",
-      "desc": "",
-      "language": "Dockerfile",
-      "topics": [
-        "bailyes",
-        "bot",
-        "jawadtech",
-        "jawadtechx",
-        "khan-md",
-        "khanmd",
-        "whatsapp",
-        "whatsapp-bot",
-        "whatsapp-bot-md"
-      ],
-      "gh_desc": "A simple WhatsApp bot to manage groups",
-      "id": 971102693
-    },
     "draperlaboratory/fracture": {
       "star": 400,
       "created_at": "2014-02-21T16:18:01Z",
@@ -1297383,11 +1297163,6 @@
       "star": 408,
       "created_at": "2025-12-02T21:32:58Z",
       "id": 1108746140
-    },
-    "AssassinMedicStage/vanitygen-plusplus-Enhanced": {
-      "star": 465,
-      "created_at": "2026-12-10T23:55:26Z",
-      "id": 1491977695
     },
     "mediacutlet/pocket-tank": {
       "star": 439,
@@ -1298327,11 +1298102,6 @@
       "created_at": "2022-05-11T21:06:32Z",
       "id": 491272191
     },
-    "cedille/cedille": {
-      "star": 400,
-      "created_at": "2018-06-22T23:05:47Z",
-      "id": 138355381
-    },
     "HamRadioDude/NanoVNA-DipStick": {
       "star": 413,
       "created_at": "2026-12-06T12:46:32Z",
@@ -1298465,22 +1298235,6 @@
       "star": 405,
       "created_at": "2024-03-14T09:12:41Z",
       "id": 771958072
-    },
-    "mini-software/Luovell": {
-      "star": 3508,
-      "created_at": "2021-03-02T00:00:41Z",
-      "desc": "",
-      "language": "C#",
-      "topics": [
-        "csv",
-        "excel",
-        "excel-report",
-        "miniexcel",
-        "openxml",
-        "xlsx"
-      ],
-      "gh_desc": "Fast, Low-Memory, Easy Excel .NET helper to import/export/template spreadsheet (support Linux, Mac)",
-      "id": 343591880
     },
     "wudilyy999/owndesk": {
       "star": 485,
@@ -1301358,20 +1301112,6 @@
       "created_at": "2026-12-17T18:14:39Z",
       "id": 1501052455
     },
-    "pumpupai/pumpup": {
-      "star": 1398,
-      "created_at": "2020-04-23T20:56:54Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "dashboard",
-        "data-visualization",
-        "python",
-        "reporting"
-      ],
-      "gh_desc": "Build and share data reports in 100% Python",
-      "id": 258328630
-    },
     "meangrinch/MangaTranslator": {
       "star": 401,
       "created_at": "2025-04-08T02:00:30Z",
@@ -1301487,11 +1301227,6 @@
       "star": 1473,
       "created_at": "2017-10-05T17:15:08Z",
       "id": 105918203
-    },
-    "anbianpatrick/AI-Manga-Girl-Generator": {
-      "star": 495,
-      "created_at": "2026-12-17T16:15:28Z",
-      "id": 1500913374
     },
     "machinepulse-ai/karpo-browser": {
       "star": 408,
@@ -1302140,11 +1301875,6 @@
       "created_at": "2026-10-15T16:34:15Z",
       "id": 1421031133
     },
-    "Clever/microplane": {
-      "star": 400,
-      "created_at": "2017-10-19T20:07:27Z",
-      "id": 107593080
-    },
     "ampm801031-ux/ninebot-tft-miui-firmware": {
       "star": 416,
       "created_at": "2026-12-12T23:00:54Z",
@@ -1302349,11 +1302079,6 @@
       "star": 405,
       "created_at": "2026-11-11T09:01:30Z",
       "id": 1453746333
-    },
-    "EvoLinkAI/Awesome-Nano-Banana-3-usecases-library": {
-      "star": 401,
-      "created_at": "2026-02-27T13:06:44Z",
-      "id": 1168494715
     },
     "waynebonc/iDeviceLogAnalyzer-public": {
       "star": 401,
@@ -1303228,13 +1302953,6 @@
       "created_at": "2025-01-05T16:16:19Z",
       "id": 912455660
     },
-    "The-Rustceeans/WinRust": {
-      "star": 509,
-      "created_at": "2026-11-17T14:27:06Z",
-      "id": 1461522454,
-      "desc": "项目定位与用途:\nWinRust 是一款基于 Rust 语言开发的 Windows 系统轻量级替代组件项目。它旨在重新构建 Windows 的任务栏、文件资源管理器、文件搜索和任务管理器等核心桌面组件。项目定位为去除系统臃肿的现代化桌面环境补充工具，通过提供原生、小巧且高效的替代方案，帮助用户获得更精简、响应更快的 Windows 使用体验。\n\n解决的问题:\n该项目主要解决传统 Windows 系统组件运行时资源占用过高、启动与响应速度较慢以及功能臃肿的问题。数据显示替换后整体内存占用可从数百兆降至数十兆，文件夹打开与全盘搜索速度显著提升。此外，它通过可逆的设计机制，在修改系统设置前自动备份原值，降低了用户尝试新组件时的系统风险与配置负担。\n\n使用场景:\n适用于追求极致性能与低资源占用的 Windows 10 及 11 x64 用户，尤其是硬件配置有限或偏好极简桌面环境的进阶使用者。典型场景包括替换默认任务栏与资源管理器以释放内存、利用高速文件搜索提升日常检索效率，以及作为轻量级系统壳层运行。项目提供安装还原点功能，适合在备用机或虚拟机中先行测试后部署。\n\n技术架构与特性:\n项目完全采用 Rust 语言编写，基于 Win32 API 构建原生桌面组件，明确摒弃了 .NET 与 Electron 等重型框架。核心特性包括极低的内存与体积开销、毫秒级的组件响应速度，以及支持平滑圆角、网络流量显示、通知交互等现代化界面功能。项目采用双协议开源，提供完整的构建流水线与多语言文档，并设有社区支持。",
-      "desc_updated_at": "2026-12-09"
-    },
     "yolorouter/yolorouter": {
       "star": 403,
       "created_at": "2026-07-21T06:53:52Z",
@@ -1303496,11 +1303214,6 @@
       "created_at": "2026-11-03T07:12:28Z",
       "id": 1443939210
     },
-    "lusor-ai/lusor": {
-      "star": 462,
-      "created_at": "2026-10-01T14:47:05Z",
-      "id": 1400177826
-    },
     "jlcjak/sonic_camera": {
       "star": 424,
       "created_at": "2026-12-01T13:00:33Z",
@@ -1303510,11 +1303223,6 @@
       "star": 1297,
       "created_at": "2026-12-16T14:12:21Z",
       "id": 1499332805
-    },
-    "waychefprize/lossless-scaling": {
-      "star": 1151,
-      "created_at": "2026-06-10T14:01:03Z",
-      "id": 1265145372
     },
     "JackA1ltman/NonGKI_Kernel_Build_2nd": {
       "star": 400,
@@ -1303530,11 +1303238,6 @@
       "star": 419,
       "created_at": "2026-09-24T10:53:12Z",
       "id": 1385282273
-    },
-    "LossIess-Scaling-Download-Port/.github": {
-      "star": 424,
-      "created_at": "2026-12-19T22:27:28Z",
-      "id": 1503753237
     },
     "MirrlyDev/Mirrly-TG-Proxy": {
       "star": 400,
@@ -1303700,6 +1303403,595 @@
       "star": 586,
       "created_at": "2014-09-04T15:39:50Z",
       "id": 23668497
+    },
+    "zenstory-ai/oh-story": {
+      "star": 4728,
+      "created_at": "2026-04-22T16:35:39Z",
+      "desc": "",
+      "language": "JavaScript",
+      "topics": [
+        "ai-agent",
+        "ai-writing",
+        "chinese-novel",
+        "claude-code",
+        "claude-skills",
+        "creative-writing",
+        "gpt-image",
+        "novel-writing",
+        "openclaw",
+        "skill",
+        "web-novel",
+        "writing-assistant"
+      ],
+      "gh_desc": "网文/小说写作 skill 包，覆盖长篇与短篇网络小说的扫榜、拆文、写作、去AI味、封面图全流程",
+      "id": 1218208502
+    },
+    "dream-num/officelab": {
+      "star": 559,
+      "created_at": "2026-08-14T09:24:34Z",
+      "id": 1334011664,
+      "desc": "项目定位与用途:\n该项目是一个开源的办公协作与知识管理空间，基于Univer Office SDK构建。它将电子表格、文档、演示文稿、关系型表格及画布整合至统一共享运行时，确保数据与引用在空间变更时保持联动。项目提供浏览器端直接编辑、智能体文档对话与变更审查、命令行自动化三种入口，旨在打造人机协同创作与审查的现代化办公工作区。\n\n解决的问题:\n传统办公工具常将多格式内容割裂管理，导致跨文件数据引用断裂与协同效率低下。该项目通过统一运行时打破组件壁垒，实现多格式内容无缝关联。同时解决人机协同中的权限隔离与变更控制难题，智能体在独立环境验证后交由人工审核，确保人类用户始终掌握最终决策权，提升复杂办公场景的协作可靠性。\n\n使用场景:\n适用于团队知识库搭建、多人实时协同编辑及办公自动化流程。目标用户涵盖需集中管理数据的团队、希望利用智能体生成数据看板或交互式报表的开发者，以及追求权限精细化管控的运维管理者。典型应用包括跨部门项目协作、基于电子表格的业务决策仪表盘开发、智能体离线技能调用与文档自动化审查。\n\n技术架构与特性:\n采用浏览器与服务器分离架构，服务器负责文档存储、权限管理与数据持久化。核心特性包含个人与团队空间隔离、基于角色与节点的细粒度访问控制、智能体独立工作树验证机制。底层依托Univer SDK实现富文本渲染，提供Facade API供智能体调用，支持OAuth登录、HTTP API集成及电子表格绑定Web组件的迷你应用开发。",
+      "desc_updated_at": "2026-09-30"
+    },
+    "gmidave/ai-motion-studio": {
+      "star": 408,
+      "created_at": "2026-12-17T21:32:42Z",
+      "id": 1501245021
+    },
+    "roy-tong/Verovo": {
+      "star": 401,
+      "created_at": "2026-08-16T02:47:41Z",
+      "id": 1335574722
+    },
+    "Minglink/dsh-workflows": {
+      "star": 402,
+      "created_at": "2026-11-01T05:35:30Z",
+      "id": 1441517914
+    },
+    "EvoLinkAI/Awesome-Nano-Banana-3-use-cases-and-prompts-library": {
+      "star": 401,
+      "created_at": "2026-02-27T13:06:44Z",
+      "id": 1168494715
+    },
+    "fahniazz/shorts-studio-skills": {
+      "star": 405,
+      "created_at": "2026-11-18T07:33:11Z",
+      "id": 1462467008
+    },
+    "kaina404/FlutterStory": {
+      "star": 9098,
+      "created_at": "2019-01-21T12:52:02Z",
+      "desc": "",
+      "language": "Dart",
+      "topics": [
+        "android",
+        "dart",
+        "flutter",
+        "ios"
+      ],
+      "gh_desc": "🔥🔥🔥Flutter豆瓣客户端,Awesome Flutter Project,全网最100%还原豆瓣客户端。首页、书影音、小组、市集及个人中心，一个不拉。（ https://img.xuvip.top/douyademo.mp4）",
+      "id": 166813643
+    },
+    "HuhDept/WinRust": {
+      "star": 509,
+      "created_at": "2026-11-17T14:27:06Z",
+      "id": 1461522454,
+      "desc": "项目定位与用途:\nWinRust 是一款基于 Rust 语言开发的 Windows 系统轻量级替代组件项目。它旨在重新构建 Windows 的任务栏、文件资源管理器、文件搜索和任务管理器等核心桌面组件。项目定位为去除系统臃肿的现代化桌面环境补充工具，通过提供原生、小巧且高效的替代方案，帮助用户获得更精简、响应更快的 Windows 使用体验。\n\n解决的问题:\n该项目主要解决传统 Windows 系统组件运行时资源占用过高、启动与响应速度较慢以及功能臃肿的问题。数据显示替换后整体内存占用可从数百兆降至数十兆，文件夹打开与全盘搜索速度显著提升。此外，它通过可逆的设计机制，在修改系统设置前自动备份原值，降低了用户尝试新组件时的系统风险与配置负担。\n\n使用场景:\n适用于追求极致性能与低资源占用的 Windows 10 及 11 x64 用户，尤其是硬件配置有限或偏好极简桌面环境的进阶使用者。典型场景包括替换默认任务栏与资源管理器以释放内存、利用高速文件搜索提升日常检索效率，以及作为轻量级系统壳层运行。项目提供安装还原点功能，适合在备用机或虚拟机中先行测试后部署。\n\n技术架构与特性:\n项目完全采用 Rust 语言编写，基于 Win32 API 构建原生桌面组件，明确摒弃了 .NET 与 Electron 等重型框架。核心特性包括极低的内存与体积开销、毫秒级的组件响应速度，以及支持平滑圆角、网络流量显示、通知交互等现代化界面功能。项目采用双协议开源，提供完整的构建流水线与多语言文档，并设有社区支持。",
+      "desc_updated_at": "2026-12-09"
+    },
+    "andrea-magni/MARS": {
+      "star": 400,
+      "created_at": "2016-01-21T07:15:15Z",
+      "id": 50089387
+    },
+    "MiG-NJU/MiniSkydive": {
+      "star": 571,
+      "created_at": "2026-12-16T06:32:18Z",
+      "id": 1498824225
+    },
+    "qybaihe/skyphone": {
+      "star": 522,
+      "created_at": "2026-12-20T16:38:28Z",
+      "id": 1504593201
+    },
+    "qybaihe/botark": {
+      "star": 414,
+      "created_at": "2026-11-03T11:13:05Z",
+      "id": 1444179327
+    },
+    "pdparchitect/noodle": {
+      "star": 401,
+      "created_at": "2026-09-04T22:51:01Z",
+      "id": 1357653551
+    },
+    "galilai-group/stable-pretraining": {
+      "star": 401,
+      "created_at": "2024-07-23T15:20:57Z",
+      "id": 832716353
+    },
+    "yanstd888/9routerx": {
+      "star": 400,
+      "created_at": "2026-11-07T11:54:33Z",
+      "id": 1449311955
+    },
+    "AlibabaResearch/SparkDiffusion": {
+      "star": 412,
+      "created_at": "2026-12-17T04:48:23Z",
+      "id": 1500166986
+    },
+    "oxiglade/mlx-rs": {
+      "star": 400,
+      "created_at": "2023-12-23T01:04:05Z",
+      "id": 734903323
+    },
+    "datapane/datapane": {
+      "star": 1398,
+      "created_at": "2020-04-23T20:56:54Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [
+        "dashboard",
+        "data-visualization",
+        "python",
+        "reporting"
+      ],
+      "gh_desc": "Build and share data reports in 100% Python",
+      "id": 258328630
+    },
+    "OpenBarter/finshare": {
+      "star": 890,
+      "created_at": "2026-03-02T06:32:39Z",
+      "id": 1170462837
+    },
+    "tenderlove/zruby": {
+      "star": 400,
+      "created_at": "2026-10-07T04:31:11Z",
+      "id": 1408243400
+    },
+    "NeverSight/NeverD": {
+      "star": 443,
+      "created_at": "2026-05-20T19:19:08Z",
+      "id": 1244963310
+    },
+    "ziningshu-code/memory-system-mvp": {
+      "star": 411,
+      "created_at": "2026-07-21T10:20:08Z",
+      "id": 1307568326
+    },
+    "corpdock-ai/corpdock": {
+      "star": 509,
+      "created_at": "2026-12-09T11:25:47Z",
+      "id": 1489794359
+    },
+    "AryaBandhu/jiwa": {
+      "star": 408,
+      "created_at": "2026-12-17T15:25:17Z",
+      "id": 1500854323
+    },
+    "crabrowser/cra": {
+      "star": 408,
+      "created_at": "2026-10-24T17:47:26Z",
+      "id": 1432442426
+    },
+    "whstudio123/ChipCell": {
+      "star": 731,
+      "created_at": "2026-12-21T10:00:52Z",
+      "id": 1505450793
+    },
+    "JoasASantos/artex-arsenal-kit": {
+      "star": 462,
+      "created_at": "2026-12-18T00:46:49Z",
+      "id": 1501384245
+    },
+    "MiniMax-AI/OpenAgentCore": {
+      "star": 401,
+      "created_at": "2026-09-21T03:18:15Z",
+      "id": 1379023782
+    },
+    "manasseh-fikadu/bield": {
+      "star": 479,
+      "created_at": "2026-10-20T17:02:48Z",
+      "id": 1427321534
+    },
+    "kunchenguid/runner-up": {
+      "star": 401,
+      "created_at": "2026-10-29T03:05:57Z",
+      "id": 1437885895
+    },
+    "DAB-LABS/HAIR": {
+      "star": 401,
+      "created_at": "2026-05-14T18:07:10Z",
+      "id": 1239057212
+    },
+    "michaelheina/threejs-cinematic-skill-for-agents": {
+      "star": 403,
+      "created_at": "2026-12-04T14:33:25Z",
+      "id": 1483612983
+    },
+    "AmajinXLab/gemini-pc-agent": {
+      "star": 405,
+      "created_at": "2026-12-02T16:25:23Z",
+      "id": 1480994327
+    },
+    "e-m-b-a/embark": {
+      "star": 400,
+      "created_at": "2021-08-10T08:28:53Z",
+      "id": 394579896
+    },
+    "kangarooking/director-skills": {
+      "star": 401,
+      "created_at": "2026-08-04T14:30:58Z",
+      "id": 1323045322
+    },
+    "kael-odin/awesome-academic-research-skills": {
+      "star": 410,
+      "created_at": "2026-06-30T03:09:08Z",
+      "id": 1284605852
+    },
+    "laSenu/roblox-in-this-town": {
+      "star": 406,
+      "created_at": "2026-11-20T07:36:41Z",
+      "id": 1465127276
+    },
+    "AwarenessCobraQuilt/massgrave-activator": {
+      "star": 1894,
+      "created_at": "2026-06-10T14:08:09Z",
+      "id": 1265152470
+    },
+    "RitOnchain/opentick": {
+      "star": 1285,
+      "created_at": "2026-12-19T18:23:00Z",
+      "id": 1503565304
+    },
+    "made-in-common/node-modules-inspector": {
+      "star": 2906,
+      "created_at": "2025-01-16T07:40:07Z",
+      "desc": "",
+      "language": "Vue",
+      "topics": [
+        "devframe",
+        "devtools",
+        "inspector",
+        "node-modules",
+        "npm"
+      ],
+      "gh_desc": "Interactive UI for local node modules inspection",
+      "id": 917547117
+    },
+    "chengpeng-wang/ASE": {
+      "star": 631,
+      "created_at": "2024-04-17T21:34:15Z",
+      "id": 788146529
+    },
+    "nyosegawa/irodori-cpu": {
+      "star": 417,
+      "created_at": "2026-12-12T05:28:48Z",
+      "id": 1493538800
+    },
+    "shellus/phonelink": {
+      "star": 588,
+      "created_at": "2026-12-18T23:54:43Z",
+      "id": 1502681567
+    },
+    "khanhduytran0/3uFPSync": {
+      "star": 2010,
+      "created_at": "2026-12-19T10:07:18Z",
+      "id": 1503106147
+    },
+    "utai-utai/Qutai": {
+      "star": 437,
+      "created_at": "2026-11-06T06:37:32Z",
+      "id": 1447919222
+    },
+    "crowdbotics-archive/v-img": {
+      "star": 406,
+      "created_at": "2017-05-20T20:35:13Z",
+      "id": 91914961
+    },
+    "gabrielgreco1/skills": {
+      "star": 448,
+      "created_at": "2026-10-06T13:35:12Z",
+      "id": 1407364052
+    },
+    "NetProxy-Project/NetProxy": {
+      "star": 1038,
+      "created_at": "2025-05-11T03:32:49Z",
+      "id": 981411467
+    },
+    "luxir-search/luxir": {
+      "star": 422,
+      "created_at": "2026-09-08T16:50:35Z",
+      "id": 1361662839
+    },
+    "AFK-in-RL/tsubasa": {
+      "star": 411,
+      "created_at": "2026-12-12T11:47:21Z",
+      "id": 1493843282
+    },
+    "TalhaMudo/NFSU2Recomp": {
+      "star": 401,
+      "created_at": "2026-10-12T20:42:24Z",
+      "id": 1416110370
+    },
+    "chenhg5/linker": {
+      "star": 405,
+      "created_at": "2026-11-30T15:03:04Z",
+      "id": 1478016664
+    },
+    "apache/luovell": {
+      "star": 3508,
+      "created_at": "2021-03-02T00:00:41Z",
+      "desc": "",
+      "language": "C#",
+      "topics": [
+        "csv",
+        "excel",
+        "excel-report",
+        "miniexcel",
+        "openxml",
+        "xlsx"
+      ],
+      "gh_desc": "Fast, Low-Memory, Easy Excel .NET helper to import/export/template spreadsheet (support Linux, Mac)",
+      "id": 343591880
+    },
+    "lxe/inference-optimization": {
+      "star": 575,
+      "created_at": "2026-12-09T19:45:13Z",
+      "id": 1490375340
+    },
+    "wingsilversmithcharm/kms-auto": {
+      "star": 430,
+      "created_at": "2026-06-10T14:09:25Z",
+      "id": 1265153658
+    },
+    "fynks/awesome-temporary-root": {
+      "star": 404,
+      "created_at": "2026-10-19T12:55:08Z",
+      "id": 1425614654
+    },
+    "zainnoori/gitmanual": {
+      "star": 404,
+      "created_at": "2026-11-04T22:46:18Z",
+      "id": 1446280047
+    },
+    "digisamroc/eraser": {
+      "star": 402,
+      "created_at": "2026-01-20T02:17:07Z",
+      "id": 1137911724
+    },
+    "wanghcongcong-lulu/MacDock": {
+      "star": 405,
+      "created_at": "2026-11-22T03:52:34Z",
+      "id": 1467190390
+    },
+    "Langegen/TorrentShopNX": {
+      "star": 414,
+      "created_at": "2026-05-31T11:06:55Z",
+      "id": 1255065026
+    },
+    "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1": {
+      "star": 527,
+      "created_at": "2026-12-18T10:53:55Z",
+      "id": 1501907226
+    },
+    "Moh4696/300-free-resource-websites": {
+      "star": 647,
+      "created_at": "2026-05-29T11:35:54Z",
+      "id": 1253359600
+    },
+    "marvis-007/openspec-superpower-team": {
+      "star": 419,
+      "created_at": "2026-12-10T09:28:37Z",
+      "id": 1491080716
+    },
+    "stuible/disbar": {
+      "star": 473,
+      "created_at": "2026-12-15T06:33:32Z",
+      "id": 1497367318
+    },
+    "spabam/INFRA-System-Ztop": {
+      "star": 484,
+      "created_at": "2026-05-20T09:51:44Z",
+      "id": 1244476181
+    },
+    "iiranlin/CatLoc": {
+      "star": 416,
+      "created_at": "2026-11-27T06:01:50Z",
+      "id": 1474041978
+    },
+    "OSINT-Experts-Society/Consensus-OSINT": {
+      "star": 401,
+      "created_at": "2026-10-08T16:08:36Z",
+      "id": 1410624194
+    },
+    "bagh2178/UniGoal": {
+      "star": 401,
+      "created_at": "2025-02-27T06:26:07Z",
+      "id": 939809611
+    },
+    "goldinratio/CollegeCompendium": {
+      "star": 962,
+      "created_at": "2021-06-13T00:25:48Z",
+      "id": 376406936
+    },
+    "urjawadx/JAWAD-MD": {
+      "star": 1429,
+      "created_at": "2025-04-23T02:50:02Z",
+      "desc": "",
+      "language": "Dockerfile",
+      "topics": [
+        "bailyes",
+        "bot",
+        "jawadtech",
+        "jawadtechx",
+        "khan-md",
+        "khanmd",
+        "whatsapp",
+        "whatsapp-bot",
+        "whatsapp-bot-md"
+      ],
+      "gh_desc": "A simple WhatsApp bot to manage groups",
+      "id": 971102693
+    },
+    "spabam/exploits": {
+      "star": 484,
+      "created_at": "2026-05-23T18:40:32Z",
+      "id": 1247761731
+    },
+    "Jonnyhlkw/free-home-line": {
+      "star": 432,
+      "created_at": "2026-12-09T04:17:02Z",
+      "id": 1489368988
+    },
+    "boxd-sh/virtax": {
+      "star": 410,
+      "created_at": "2026-11-24T05:48:48Z",
+      "id": 1469710949
+    },
+    "egoist/lorca": {
+      "star": 401,
+      "created_at": "2026-09-18T22:39:23Z",
+      "id": 1376498495
+    },
+    "pciutils/pciids": {
+      "star": 400,
+      "created_at": "2015-09-19T13:24:30Z",
+      "id": 42773709
+    },
+    "yibaiba/hideck": {
+      "star": 400,
+      "created_at": "2026-08-14T03:56:23Z",
+      "id": 1333769469
+    },
+    "nishant-Tiwari24/cracked": {
+      "star": 400,
+      "created_at": "2026-11-06T08:50:47Z",
+      "id": 1448033453
+    },
+    "dusthelplink/Lossless-Scaling-Desktop": {
+      "star": 483,
+      "created_at": "2026-05-04T17:01:39Z",
+      "id": 1229065809
+    },
+    "knoic/ComfyUI-MiniMaxH3-PrefixStream": {
+      "star": 464,
+      "created_at": "2026-09-07T09:43:08Z",
+      "id": 1360042088
+    },
+    "nasa/instructions": {
+      "star": 400,
+      "created_at": "2015-05-15T14:50:20Z",
+      "id": 35679638
+    },
+    "jvitkauskas/m-flasher": {
+      "star": 400,
+      "created_at": "2026-10-17T13:03:38Z",
+      "id": 1423336301
+    },
+    "jovanovski/windowslauncher": {
+      "star": 400,
+      "created_at": "2025-10-26T12:29:36Z",
+      "id": 1083633287
+    },
+    "retrohrai/Releases": {
+      "star": 400,
+      "created_at": "2025-11-28T19:28:15Z",
+      "id": 1106191424
+    },
+    "overcuriousity/pdf2epub": {
+      "star": 400,
+      "created_at": "2024-11-04T18:55:40Z",
+      "id": 883319263
+    },
+    "DexZane/awesome-web-prompts": {
+      "star": 400,
+      "created_at": "2026-07-02T05:08:51Z",
+      "id": 1286781880
+    },
+    "plannotator/artifact-server": {
+      "star": 403,
+      "created_at": "2026-08-24T20:50:14Z",
+      "id": 1345395383
+    },
+    "om-ai-lab/VLX-Decide": {
+      "star": 403,
+      "created_at": "2026-12-06T07:59:15Z",
+      "id": 1485527512
+    },
+    "celia-sh/novella": {
+      "star": 569,
+      "created_at": "2025-12-18T12:43:36Z",
+      "id": 1118896279
+    },
+    "cicinauramaya/NemesIIS-Mitigation": {
+      "star": 435,
+      "created_at": "2026-12-20T20:36:23Z",
+      "id": 1504807038
+    },
+    "laoma528/ProdClub": {
+      "star": 403,
+      "created_at": "2026-11-13T21:59:50Z",
+      "id": 1457140623
+    },
+    "LarryE135/dsh-flash-presets": {
+      "star": 400,
+      "created_at": "2026-09-22T16:27:57Z",
+      "id": 1381931473
+    },
+    "allthingsida/qscripts": {
+      "star": 400,
+      "created_at": "2019-04-10T18:06:19Z",
+      "id": 180637022
+    },
+    "telegeam/freenode": {
+      "star": 400,
+      "created_at": "2023-12-09T03:36:13Z",
+      "id": 729377581
+    },
+    "jidouqie/goldcage": {
+      "star": 400,
+      "created_at": "2026-12-13T08:58:04Z",
+      "id": 1494820598
+    },
+    "KazumaProject/JapaneseKeyboard": {
+      "star": 400,
+      "created_at": "2023-09-24T23:51:20Z",
+      "id": 696033236
+    },
+    "GoldHEN/henloader_lp": {
+      "star": 400,
+      "created_at": "2025-11-21T14:14:06Z",
+      "id": 1101325742
+    },
+    "mypaint/libmypaint": {
+      "star": 400,
+      "created_at": "2014-06-11T14:31:54Z",
+      "id": 20728367
+    },
+    "luketanti/CyberFoil": {
+      "star": 400,
+      "created_at": "2026-01-23T18:57:32Z",
+      "id": 1140785110
+    },
+    "ddiakopoulos/MoogLadders": {
+      "star": 400,
+      "created_at": "2012-05-16T06:23:29Z",
+      "id": 4344143
+    },
+    "countervolts/d4r": {
+      "star": 400,
+      "created_at": "2026-09-27T19:23:59Z",
+      "id": 1391325969
+    },
+    "tgacquin/mm3d-dekui": {
+      "star": 400,
+      "created_at": "2026-10-02T00:55:30Z",
+      "id": 1400875281
+    },
+    "softerhardware/Hermes-Lite2": {
+      "star": 400,
+      "created_at": "2016-11-24T04:53:08Z",
+      "id": 74639005
     }
   }
 }
