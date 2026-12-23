@@ -429642,28 +429642,6 @@
       "gh_desc": "Open source on-call scheduling, automated escalations, and notifications so you never miss a critical alert",
       "id": 188457198
     },
-    "BeanieODM/beanie": {
-      "star": 2692,
-      "created_at": "2021-02-23T20:11:23Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "async",
-        "asynchronous",
-        "asyncio",
-        "beanie",
-        "mongo",
-        "mongodb",
-        "motor",
-        "odm",
-        "orm",
-        "pydantic",
-        "pymongo",
-        "python"
-      ],
-      "gh_desc": "Asynchronous Python ODM for MongoDB",
-      "id": 341677148
-    },
     "awslabs/amazon-ecr-credential-helper": {
       "star": 2711,
       "created_at": "2016-05-23T20:01:21Z",
@@ -477413,21 +477391,6 @@
       ],
       "gh_desc": "The Github home of Orbot: Tor on Android (Also available on gitlab!)",
       "id": 20008432
-    },
-    "IgnisDa/ryot": {
-      "star": 3491,
-      "created_at": "2023-04-03T17:02:43Z",
-      "desc": "",
-      "language": "TypeScript",
-      "topics": [
-        "exercise-tracker",
-        "fitness-tracker",
-        "integrations",
-        "media-tracking",
-        "tracker"
-      ],
-      "gh_desc": "Roll your own tracker!",
-      "id": 623085657
     },
     "apache/paimon": {
       "star": 3353,
@@ -737650,19 +737613,6 @@
       "desc_updated_at": "2026-09-23",
       "id": 1165056385
     },
-    "OpenBMB/MiniCPM-V": {
-      "star": 26042,
-      "created_at": "2024-01-29T05:30:33Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "minicpm",
-        "minicpm-v",
-        "multi-modal"
-      ],
-      "gh_desc": "A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Phone",
-      "id": 749647889
-    },
     "pthom/imgui_bundle": {
       "star": 1330,
       "created_at": "2022-07-05T15:11:13Z",
@@ -758749,30 +758699,6 @@
       ],
       "gh_desc": "A better whois and domain intelligence toolkit",
       "id": 1206549574
-    },
-    "anandprtp/Antra": {
-      "star": 1345,
-      "created_at": "2026-04-03T21:33:10Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "amazon-music",
-        "apple-music",
-        "deezer",
-        "flac",
-        "hi-res",
-        "jellyfin",
-        "lossless",
-        "music-library",
-        "navidrome",
-        "qobuz",
-        "soundcloud",
-        "spotify",
-        "spotify-downloader",
-        "tidal"
-      ],
-      "gh_desc": "A desktop music library builder that turns Spotify, Youtube Music Apple Music, Amazon Music, Tidal, Qobuz, and Deezer links into fully tagged local library in FLAC, ALAC, AAC, or MP3.",
-      "id": 1200818460
     },
     "flatcar/Flatcar": {
       "star": 1218,
@@ -797809,11 +797735,6 @@
       "star": 781,
       "created_at": "2021-11-22T16:48:16Z",
       "id": 430789888
-    },
-    "mytonwallet-org/mytonwallet": {
-      "star": 778,
-      "created_at": "2022-08-28T00:05:31Z",
-      "id": 529723544
     },
     "VeloraDEX/sdk": {
       "star": 775,
@@ -939202,11 +939123,6 @@
       "created_at": "2025-03-17T04:08:35Z",
       "id": 949741373
     },
-    "desmond1121/Android-Ptr-Comparison": {
-      "star": 997,
-      "created_at": "2015-12-09T14:27:50Z",
-      "id": 47696165
-    },
     "738/awesome-devbook": {
       "star": 997,
       "created_at": "2021-01-05T14:31:53Z",
@@ -983801,11 +983717,6 @@
       "star": 1007,
       "created_at": "2019-04-08T11:26:08Z",
       "id": 180134259
-    },
-    "CyrilFeng/karma": {
-      "star": 1007,
-      "created_at": "2025-05-08T03:48:09Z",
-      "id": 979775679
     },
     "dgraham/delegated-events": {
       "star": 1007,
@@ -1045977,11 +1045888,6 @@
       "created_at": "2014-09-03T18:15:18Z",
       "id": 23631776
     },
-    "desmond1121/Fresco-Source-Analysis": {
-      "star": 857,
-      "created_at": "2015-08-18T15:17:16Z",
-      "id": 40979422
-    },
     "mcrapet/plowshare": {
       "star": 857,
       "created_at": "2015-03-30T14:52:11Z",
@@ -1095831,11 +1095737,6 @@
       "star": 965,
       "created_at": "2016-06-09T13:13:02Z",
       "id": 60775841
-    },
-    "CyrilFeng/Q-calculator": {
-      "star": 965,
-      "created_at": "2022-09-02T08:30:59Z",
-      "id": 531844728
     },
     "mxkaske/mxkaske.dev": {
       "star": 965,
@@ -1171489,11 +1171390,6 @@
       "created_at": "2013-01-27T17:31:25Z",
       "id": 7855360
     },
-    "justintaddei/v-wave": {
-      "star": 414,
-      "created_at": "2020-07-20T02:16:56Z",
-      "id": 280991533
-    },
     "WhatCD/Ocelot": {
       "star": 414,
       "created_at": "2014-09-02T20:29:11Z",
@@ -1201394,11 +1201290,6 @@
       "created_at": "2017-12-15T06:36:43Z",
       "id": 114335945
     },
-    "BoltzmannEntropy/xtts2-ui": {
-      "star": 405,
-      "created_at": "2023-11-25T13:29:03Z",
-      "id": 723377084
-    },
     "akubera/bigdecimal-rs": {
       "star": 405,
       "created_at": "2017-04-04T21:49:53Z",
@@ -1225018,11 +1224909,6 @@
       "star": 400,
       "created_at": "2022-03-29T06:10:11Z",
       "id": 475304054
-    },
-    "FrediBach/jQuery-jKit": {
-      "star": 402,
-      "created_at": "2012-12-06T15:23:38Z",
-      "id": 7037845
     },
     "ABZ-Aaron/reddit-api-pipeline": {
       "star": 402,
@@ -1264250,11 +1264136,6 @@
       "created_at": "2023-02-13T06:10:22Z",
       "id": 600993343
     },
-    "ClimbsRocks/machineJS": {
-      "star": 400,
-      "created_at": "2015-07-30T04:10:08Z",
-      "id": 39930761
-    },
     "passivebot/facebook-marketplace-scraper": {
       "star": 401,
       "created_at": "2023-03-03T06:43:55Z",
@@ -1267474,11 +1267355,6 @@
       "star": 400,
       "created_at": "2024-02-16T16:27:45Z",
       "id": 758585252
-    },
-    "gabriellmrosa/Fancy-Checkout": {
-      "star": 400,
-      "created_at": "2018-09-11T19:56:42Z",
-      "id": 148372580
     },
     "ViegPhunt/Arch-Hyprland": {
       "star": 400,
@@ -1273916,11 +1273792,6 @@
       "desc": "项目定位与用途:\nub-mode 是一款面向 AI 编程代理的插件技能，旨在强制推行严谨的软件工程规范。该项目通过集成结构化的开发原则与确定性质量门禁工具，指导代理在编写或修改代码时遵循三阶段工作流。其核心用途是为 AI 辅助编码过程提供标准化的工程纪律约束，确保代码产出符合高质量、可维护与可测试的设计标准。\n\n解决的问题:\n该项目主要解决 AI 辅助编程过程中代码质量不可控、工程规范执行随意以及测试覆盖不足等痛点。传统 AI 编码往往缺乏对复杂度、重复率与测试有效性的硬性约束，易导致技术债务累积。ub-mode 通过引入强制性的质量门禁与结构化原则，消除代理编码时的随意性，确保每次提交均经过严格校验，从而降低维护成本与缺陷风险。\n\n使用场景:\n适用于依赖 AI 编程助手进行日常开发、重构或功能迭代的工程师与团队。典型场景包括在 Cursor、Claude 或 Grok 等环境中调用指令以规范代码生成流程；在代码审查阶段利用配套工具自动检测函数复杂度与重复块；以及需要建立标准化工程纪律、减少技术债务的长期维护项目。目标用户为追求高代码质量的开发者。\n\n技术架构与特性:\n项目采用技能指令与配套工具链结合的架构。核心通过 SKILL.md 文件注入代理工作流，并深度集成 crapper、dryer、mutator 及 uml-viewer 四个质量门禁工具。特性包括严格的质量阈值控制、行为导向测试要求、上下文窗口保护机制以及小步提交规范。各工具分别负责复杂度评分、重复代码检测、变异测试与指标可视化，形成闭环的工程纪律体系。",
       "desc_updated_at": "2026-10-28"
     },
-    "ZeroTang05/VideoAdGuard": {
-      "star": 761,
-      "created_at": "2025-03-24T12:50:19Z",
-      "id": 954020209
-    },
     "Alice-Marx/dsh-model-router": {
       "star": 405,
       "created_at": "2026-09-01T12:14:45Z",
@@ -1277809,11 +1277680,6 @@
       "star": 434,
       "created_at": "2025-01-22T16:02:16Z",
       "id": 920694435
-    },
-    "cutetailbud/ff-ruyijs": {
-      "star": 511,
-      "created_at": "2026-10-28T11:31:41Z",
-      "id": 1436993930
     },
     "HKUDS/AgentPilot": {
       "star": 7154,
@@ -1292530,11 +1292396,6 @@
       "created_at": "2022-04-05T12:21:28Z",
       "id": 478116091
     },
-    "wwandreww/esc_pos_printer": {
-      "star": 400,
-      "created_at": "2019-06-11T20:43:04Z",
-      "id": 191446391
-    },
     "xiaoxiaoxh/reactive_diffusion_policy": {
       "star": 400,
       "created_at": "2025-03-30T12:46:34Z",
@@ -1293176,11 +1293037,6 @@
       "star": 400,
       "created_at": "2020-06-03T14:57:59Z",
       "id": 269117489
-    },
-    "MiroPsota/torch_packages_builder": {
-      "star": 400,
-      "created_at": "2023-10-28T17:27:44Z",
-      "id": 711258496
     },
     "DFRobot/DFRobotDFPlayerMini": {
       "star": 400,
@@ -1296092,11 +1295948,6 @@
       "created_at": "2026-09-10T02:29:35Z",
       "id": 1363431253
     },
-    "Inverx/Reverse-Archive": {
-      "star": 413,
-      "created_at": "2026-08-26T08:54:28Z",
-      "id": 1347115329
-    },
     "cth9191/blender-to-web": {
       "star": 406,
       "created_at": "2026-09-12T04:25:53Z",
@@ -1296994,13 +1296845,6 @@
       "created_at": "2024-01-29T20:31:44Z",
       "id": 750014418
     },
-    "skuza-oss/vodka": {
-      "star": 465,
-      "created_at": "2026-12-06T21:12:44Z",
-      "id": 1486230957,
-      "desc": "项目定位与用途:\n本项目是一款面向Windows x64系统的高性能独立兼容层，基于larp分支开发，旨在将Xbox Series主机游戏移植至PC平台运行。项目严格遵循合规要求，不提供任何游戏本体、代码或资源文件，强制要求用户自行准备正版游戏副本。其核心定位在于优化PC端的渲染帧率上限、显存分配稳定性以及桌面端安装配置流程，通过自研或适配的HLSL着色器替换方案，实现跨平台游戏的流畅运行与便捷部署。\n\n解决的问题:\n该项目主要解决Xbox Series独占游戏在PC端无法原生运行及性能调优困难的核心痛点。传统移植方案常面临帧率瓶颈、显存管理不当导致的卡顿或崩溃，以及复杂的PC环境配置问题。本项目通过底层兼容层技术，针对性优化渲染管线与显存调度，缓解高负载下的VRAM压力。同时，针对多品牌显卡驱动差异、超宽屏适配、着色器编译崩溃及DLSS等功能集成等常见兼容性问题提供专项修复，降低玩家上手门槛。\n\n使用场景:\n主要面向希望在PC平台上体验Xbox Series系列游戏的玩家与开发者。典型应用场景包括：使用NVIDIA GeForce RTX或AMD Radeon RDNA 2及以上显卡的用户，利用该兼容层在Windows 10/11系统中运行主机游戏；需要开启DLSS、FSR、光线追踪或超宽屏分辨率适配的玩家；以及追求更高帧率与更稳定显存表现，希望避免繁琐环境配置与着色器编译报错的PC游戏爱好者。\n\n技术架构与特性:\n项目基于Direct3D 12与Agility SDK构建，依赖支持SM 6.6、动态资源绑定及32线程波长的现代GPU架构。核心特性涵盖自研HLSL着色器替换引擎、集成DLSS/FSR/Streamline与SDL3等图形API。架构层面引入PIX驱动的CPU预处理与帧 pacing优化，提供VRAM压力预警与冷却机制、GPU架构自动检测、超宽屏高ASLR内存分配修复及子渲染管线光照拆分优化。支持Windows与实验性Linux环境，通过便携版与安装版双模式实现灵活部署。",
-      "desc_updated_at": "2026-12-16"
-    },
     "huami1314/WCLab": {
       "star": 470,
       "created_at": "2026-12-06T09:03:55Z",
@@ -1297408,11 +1297252,6 @@
       "created_at": "2026-11-12T12:23:09Z",
       "id": 1455265634
     },
-    "Spytrend/spytrend-mcp": {
-      "star": 406,
-      "created_at": "2026-09-01T22:27:26Z",
-      "id": 1354080850
-    },
     "ZigZagBoi1/V14.00-v14.23-Research": {
       "star": 414,
       "created_at": "2026-10-16T00:46:59Z",
@@ -1297642,11 +1297481,6 @@
       "star": 413,
       "created_at": "2026-06-03T17:01:26Z",
       "id": 1258527707
-    },
-    "ampdonortrolley/antimicrox-Enhanced": {
-      "star": 477,
-      "created_at": "2026-12-10T23:55:23Z",
-      "id": 1491977654
     },
     "AlchemistModify/Sparrow-Wallet-Enhanced": {
       "star": 466,
@@ -1300247,11 +1300081,6 @@
       "created_at": "2026-11-01T06:29:42Z",
       "id": 1441548706
     },
-    "VGLALALA/vodka-rdna": {
-      "star": 406,
-      "created_at": "2026-12-11T18:28:51Z",
-      "id": 1493041586
-    },
     "OOIUa/hongguo-android": {
       "star": 406,
       "created_at": "2026-10-23T13:12:31Z",
@@ -1301800,11 +1301629,6 @@
       "created_at": "2024-12-10T05:42:06Z",
       "id": 901140939
     },
-    "LightningTruss/Uncensored-AI-Generation": {
-      "star": 679,
-      "created_at": "2026-12-11T10:28:51Z",
-      "id": 1492515730
-    },
     "aisite209-dev/ai-model": {
       "star": 525,
       "created_at": "2026-12-08T16:05:58Z",
@@ -1302069,11 +1301893,6 @@
       "star": 445,
       "created_at": "2026-10-19T06:30:11Z",
       "id": 1425207560
-    },
-    "lynxbase/lynxdb": {
-      "star": 510,
-      "created_at": "2026-03-03T12:48:10Z",
-      "id": 1171631123
     },
     "NANA7MI0/dsh-purge-go": {
       "star": 405,
@@ -1302416,11 +1302235,6 @@
       "star": 400,
       "created_at": "2026-10-24T21:43:46Z",
       "id": 1432619215
-    },
-    "catmariusantor2/awesome-nsfw-ai-generators": {
-      "star": 1065,
-      "created_at": "2026-12-10T16:02:16Z",
-      "id": 1491531472
     },
     "henjicc/say-it": {
       "star": 402,
@@ -1302772,11 +1302586,6 @@
       "created_at": "2016-08-01T20:24:52Z",
       "id": 64699055
     },
-    "unobserved-io/Furtherance": {
-      "star": 400,
-      "created_at": "2022-02-18T15:16:43Z",
-      "id": 460901189
-    },
     "AndVM-Dev/AndVM": {
       "star": 412,
       "created_at": "2026-10-17T22:40:42Z",
@@ -1302962,21 +1302771,6 @@
       "star": 400,
       "created_at": "2019-08-26T15:59:30Z",
       "id": 204511323
-    },
-    "getcheap-dev/get-cheap-claude": {
-      "star": 601,
-      "created_at": "2026-12-14T20:03:02Z",
-      "id": 1496846202
-    },
-    "getcheap-dev/get-cheap-ai": {
-      "star": 601,
-      "created_at": "2026-12-14T20:02:52Z",
-      "id": 1496846043
-    },
-    "getcheap-dev/get-cheap-gpt": {
-      "star": 581,
-      "created_at": "2026-12-14T20:02:57Z",
-      "id": 1496846116
     },
     "AstralSightStudios/AstroBox-NG": {
       "star": 401,
@@ -1303739,11 +1303533,6 @@
       "created_at": "2026-12-09T19:45:13Z",
       "id": 1490375340
     },
-    "wingsilversmithcharm/kms-auto": {
-      "star": 430,
-      "created_at": "2026-06-10T14:09:25Z",
-      "id": 1265153658
-    },
     "fynks/awesome-temporary-root": {
       "star": 404,
       "created_at": "2026-10-19T12:55:08Z",
@@ -1303868,11 +1303657,6 @@
       "created_at": "2026-11-06T08:50:47Z",
       "id": 1448033453
     },
-    "dusthelplink/Lossless-Scaling-Desktop": {
-      "star": 483,
-      "created_at": "2026-05-04T17:01:39Z",
-      "id": 1229065809
-    },
     "knoic/ComfyUI-MiniMaxH3-PrefixStream": {
       "star": 464,
       "created_at": "2026-09-07T09:43:08Z",
@@ -1303943,11 +1303727,6 @@
       "created_at": "2019-04-10T18:06:19Z",
       "id": 180637022
     },
-    "telegeam/freenode": {
-      "star": 400,
-      "created_at": "2023-12-09T03:36:13Z",
-      "id": 729377581
-    },
     "jidouqie/goldcage": {
       "star": 400,
       "created_at": "2026-12-13T08:58:04Z",
@@ -1303957,11 +1303736,6 @@
       "star": 400,
       "created_at": "2023-09-24T23:51:20Z",
       "id": 696033236
-    },
-    "GoldHEN/henloader_lp": {
-      "star": 400,
-      "created_at": "2025-11-21T14:14:06Z",
-      "id": 1101325742
     },
     "mypaint/libmypaint": {
       "star": 400,
@@ -1303992,6 +1303766,690 @@
       "star": 400,
       "created_at": "2016-11-24T04:53:08Z",
       "id": 74639005
+    },
+    "loperdev/wingsuit": {
+      "star": 565,
+      "created_at": "2026-12-15T18:26:29Z",
+      "id": 1498196073
+    },
+    "tensorpass/aiconnect": {
+      "star": 541,
+      "created_at": "2026-11-12T13:05:27Z",
+      "id": 1455312287
+    },
+    "binkljinokef/rea": {
+      "star": 501,
+      "created_at": "2026-12-18T20:07:48Z",
+      "id": 1502507004
+    },
+    "HeyPuter/builder": {
+      "star": 401,
+      "created_at": "2026-09-21T03:45:45Z",
+      "id": 1379046284
+    },
+    "slive777/OpenAver": {
+      "star": 401,
+      "created_at": "2026-01-14T17:51:42Z",
+      "id": 1134428804
+    },
+    "cutetailbud/ruyijs": {
+      "star": 511,
+      "created_at": "2026-10-28T11:31:41Z",
+      "id": 1436993930
+    },
+    "enwove/flyx": {
+      "star": 408,
+      "created_at": "2026-11-23T08:48:17Z",
+      "id": 1468507631
+    },
+    "joshuaswarren/neuralsplice": {
+      "star": 438,
+      "created_at": "2026-12-13T18:49:01Z",
+      "id": 1495382351
+    },
+    "mywallet-org/mytonwallet": {
+      "star": 778,
+      "created_at": "2022-08-28T00:05:31Z",
+      "id": 529723544
+    },
+    "caddyserver/cache-handler": {
+      "star": 400,
+      "created_at": "2020-03-24T16:26:43Z",
+      "id": 249759006
+    },
+    "OpenDriveLab/RISE": {
+      "star": 400,
+      "created_at": "2026-02-08T14:25:40Z",
+      "id": 1152844950
+    },
+    "krl-gr/upcomputer": {
+      "star": 404,
+      "created_at": "2026-05-08T16:54:38Z",
+      "id": 1233162759
+    },
+    "AFangTeam/TriBody-Agents": {
+      "star": 403,
+      "created_at": "2026-12-08T16:25:20Z",
+      "id": 1488728964
+    },
+    "VideoAIGuard/plugin": {
+      "star": 761,
+      "created_at": "2025-03-24T12:50:19Z",
+      "id": 954020209
+    },
+    "goul4rt/lgpd-skills": {
+      "star": 400,
+      "created_at": "2026-05-29T12:27:43Z",
+      "id": 1253402092
+    },
+    "Taichu-AI/ZDTaichu5.1-4B": {
+      "star": 686,
+      "created_at": "2026-12-18T15:11:56Z",
+      "id": 1502197773
+    },
+    "BeaniePlatform/beanie": {
+      "star": 2692,
+      "created_at": "2021-02-23T20:11:23Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [
+        "async",
+        "asynchronous",
+        "asyncio",
+        "beanie",
+        "mongo",
+        "mongodb",
+        "motor",
+        "odm",
+        "orm",
+        "pydantic",
+        "pymongo",
+        "python"
+      ],
+      "gh_desc": "Asynchronous Python ODM for MongoDB",
+      "id": 341677148
+    },
+    "vunokfertoas/artex": {
+      "star": 512,
+      "created_at": "2026-12-18T20:08:34Z",
+      "id": 1502507609
+    },
+    "tumourlove/monolith": {
+      "star": 401,
+      "created_at": "2026-03-06T13:54:49Z",
+      "id": 1174486467
+    },
+    "cloudwu/soluna": {
+      "star": 401,
+      "created_at": "2025-02-18T01:42:03Z",
+      "id": 934529748
+    },
+    "ihou/DiffCode": {
+      "star": 403,
+      "created_at": "2026-11-14T15:09:46Z",
+      "id": 1457871473
+    },
+    "akwin1234/damru": {
+      "star": 400,
+      "created_at": "2026-05-31T08:42:11Z",
+      "id": 1254980974
+    },
+    "lifan-builds/poe2brain": {
+      "star": 409,
+      "created_at": "2026-11-25T19:34:41Z",
+      "id": 1472255682
+    },
+    "PycKamil/skyfall": {
+      "star": 419,
+      "created_at": "2026-12-19T22:45:06Z",
+      "id": 1503764845
+    },
+    "starixs/StarDive": {
+      "star": 415,
+      "created_at": "2026-12-16T02:20:42Z",
+      "id": 1498611990
+    },
+    "n8n-io/werk": {
+      "star": 560,
+      "created_at": "2026-12-10T08:19:43Z",
+      "id": 1491007757
+    },
+    "irraz/vulnerator-ai": {
+      "star": 400,
+      "created_at": "2026-10-15T15:07:57Z",
+      "id": 1420920398
+    },
+    "Chain-Love/chain-love": {
+      "star": 405,
+      "created_at": "2025-08-04T13:09:43Z",
+      "id": 1031873748
+    },
+    "JacobTheJacobs/claude-lean": {
+      "star": 506,
+      "created_at": "2026-11-12T01:09:38Z",
+      "id": 1454679176
+    },
+    "btsearch/bunnylock": {
+      "star": 403,
+      "created_at": "2026-10-12T10:02:15Z",
+      "id": 1415405773
+    },
+    "justintaddei/material-ripple": {
+      "star": 414,
+      "created_at": "2020-07-20T02:16:56Z",
+      "id": 280991533
+    },
+    "TahaHachana/OpenSEO": {
+      "star": 400,
+      "created_at": "2012-11-06T07:28:30Z",
+      "id": 6558126
+    },
+    "DeepanshuMishraa/sheet": {
+      "star": 471,
+      "created_at": "2026-09-25T16:55:27Z",
+      "id": 1387908519
+    },
+    "AlexanderPro/WindowTextExtractor": {
+      "star": 400,
+      "created_at": "2019-10-27T19:47:24Z",
+      "id": 217907596
+    },
+    "bharinosha/stock-research": {
+      "star": 521,
+      "created_at": "2026-12-15T06:10:06Z",
+      "id": 1497345209
+    },
+    "openJiuwen-ai/agent-security": {
+      "star": 450,
+      "created_at": "2026-10-27T02:03:07Z",
+      "id": 1435137714
+    },
+    "movekit-dev/exercise-database": {
+      "star": 459,
+      "created_at": "2026-12-02T15:22:46Z",
+      "id": 1480916815
+    },
+    "Inverx/Inverx-Lab": {
+      "star": 413,
+      "created_at": "2026-08-26T08:54:28Z",
+      "id": 1347115329
+    },
+    "yyexee/ai-stock-screener": {
+      "star": 416,
+      "created_at": "2026-12-12T17:16:16Z",
+      "id": 1494163107
+    },
+    "Open-Air-Foundation/firmware-one-openair": {
+      "star": 400,
+      "created_at": "2020-07-24T11:04:34Z",
+      "id": 282197614
+    },
+    "BitBoxSwiss/bitbox02-firmware": {
+      "star": 400,
+      "created_at": "2019-06-06T09:00:23Z",
+      "id": 190549724
+    },
+    "Surajmaurya1/easyui": {
+      "star": 400,
+      "created_at": "2026-08-17T05:47:21Z",
+      "id": 1336728781
+    },
+    "ktiays/UiUi": {
+      "star": 402,
+      "created_at": "2026-12-21T12:38:31Z",
+      "id": 1505624592
+    },
+    "tolkonepiu/best-of-mcp-servers": {
+      "star": 410,
+      "created_at": "2025-08-01T20:32:12Z",
+      "id": 1030543732
+    },
+    "verygoodplugins/whatsapp-mcp": {
+      "star": 400,
+      "created_at": "2026-01-09T11:01:33Z",
+      "id": 1131021910
+    },
+    "onebirdrocks/ebook-mcp": {
+      "star": 400,
+      "created_at": "2025-03-19T08:53:23Z",
+      "id": 951159519
+    },
+    "zeeekh35k/skills": {
+      "star": 492,
+      "created_at": "2026-12-18T20:07:16Z",
+      "id": 1502506582
+    },
+    "antraverse/Antra": {
+      "star": 1345,
+      "created_at": "2026-04-03T21:33:10Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [
+        "amazon-music",
+        "apple-music",
+        "deezer",
+        "flac",
+        "hi-res",
+        "jellyfin",
+        "lossless",
+        "music-library",
+        "navidrome",
+        "qobuz",
+        "soundcloud",
+        "spotify",
+        "spotify-downloader",
+        "tidal"
+      ],
+      "gh_desc": "A desktop music library builder that turns Spotify, Youtube Music Apple Music, Amazon Music, Tidal, Qobuz, and Deezer links into fully tagged local library in FLAC, ALAC, AAC, or MP3.",
+      "id": 1200818460
+    },
+    "CharlieDreemur/Anyone3D": {
+      "star": 412,
+      "created_at": "2026-12-15T11:50:46Z",
+      "id": 1497710712
+    },
+    "21ar/open-ui": {
+      "star": 2894,
+      "created_at": "2026-12-21T06:15:06Z",
+      "id": 1505220364
+    },
+    "anthropics/crypto-notes": {
+      "star": 1182,
+      "created_at": "2026-12-03T17:21:01Z",
+      "id": 1482457390
+    },
+    "rix1337/Quasarr": {
+      "star": 712,
+      "created_at": "2024-08-05T19:47:02Z",
+      "id": 838513175
+    },
+    "aglose/apksim": {
+      "star": 1180,
+      "created_at": "2026-11-03T13:30:07Z",
+      "id": 1444330305
+    },
+    "madriztra/Madify": {
+      "star": 437,
+      "created_at": "2026-12-21T11:48:14Z",
+      "id": 1505568610
+    },
+    "forwardartisantell/Polling-Pulse": {
+      "star": 513,
+      "created_at": "2026-12-21T19:05:06Z",
+      "id": 1506082245
+    },
+    "RamCarrierHelix/Lumafly-Lantern": {
+      "star": 513,
+      "created_at": "2026-12-23T01:01:59Z",
+      "id": 1507938366
+    },
+    "planksupplierslip/filmora-15": {
+      "star": 493,
+      "created_at": "2026-06-10T12:43:00Z",
+      "id": 1265070181
+    },
+    "battery-hub/battery-hub": {
+      "star": 405,
+      "created_at": "2026-07-04T15:39:48Z",
+      "id": 1289316835
+    },
+    "Dr-hydra/Better-Endfield": {
+      "star": 402,
+      "created_at": "2026-08-04T16:51:20Z",
+      "id": 1323178147
+    },
+    "Piwqust/BoltTorrent": {
+      "star": 499,
+      "created_at": "2026-12-16T04:40:11Z",
+      "id": 1498726184
+    },
+    "lusor-ai/lusor": {
+      "star": 448,
+      "created_at": "2026-10-01T14:47:05Z",
+      "id": 1400177826
+    },
+    "Radianceunderspade/Converseen-Prism": {
+      "star": 513,
+      "created_at": "2026-12-23T01:04:47Z",
+      "id": 1507940603
+    },
+    "Rayuifortress/Stardrop-Enhanced": {
+      "star": 513,
+      "created_at": "2026-12-23T00:52:34Z",
+      "id": 1507931167
+    },
+    "RealmObelisk/AQUA-Studio": {
+      "star": 513,
+      "created_at": "2026-12-23T00:49:36Z",
+      "id": 1507928838
+    },
+    "RapidLordVestibule/SatisfactoryModManager-Foundry": {
+      "star": 513,
+      "created_at": "2026-12-23T00:58:40Z",
+      "id": 1507935809
+    },
+    "aliyun/alibabacloud-autowonder": {
+      "star": 434,
+      "created_at": "2026-11-17T08:49:59Z",
+      "id": 1461144972
+    },
+    "bharinosha/t3code": {
+      "star": 460,
+      "created_at": "2026-12-18T20:07:26Z",
+      "id": 1502506696
+    },
+    "CyrilSYF/karma": {
+      "star": 1007,
+      "created_at": "2025-05-08T03:48:09Z",
+      "id": 979775679
+    },
+    "CyrilSYF/Qcalculator": {
+      "star": 965,
+      "created_at": "2022-09-02T08:30:59Z",
+      "id": 531844728
+    },
+    "ignisda/ryot": {
+      "star": 3491,
+      "created_at": "2023-04-03T17:02:43Z",
+      "desc": "",
+      "language": "TypeScript",
+      "topics": [
+        "exercise-tracker",
+        "fitness-tracker",
+        "integrations",
+        "media-tracking",
+        "tracker"
+      ],
+      "gh_desc": "Roll your own tracker!",
+      "id": 623085657
+    },
+    "katorlys/rweb.site": {
+      "star": 401,
+      "created_at": "2024-03-17T15:33:53Z",
+      "id": 773409684
+    },
+    "kbykb/CupO-X": {
+      "star": 405,
+      "created_at": "2026-12-03T06:52:48Z",
+      "id": 1481761575
+    },
+    "Zagrios/Obelisk": {
+      "star": 402,
+      "created_at": "2026-09-15T22:30:41Z",
+      "id": 1372215863
+    },
+    "iliaoke/AntiGravity-Unlocked": {
+      "star": 428,
+      "created_at": "2026-12-09T12:18:49Z",
+      "id": 1489851719
+    },
+    "ant-intl/AMP": {
+      "star": 443,
+      "created_at": "2026-08-17T06:44:30Z",
+      "id": 1336781628
+    },
+    "GiverDiscriminate/BG3ModManager-Chronicle": {
+      "star": 513,
+      "created_at": "2026-12-21T19:05:04Z",
+      "id": 1506082222
+    },
+    "khang99kl/orca": {
+      "star": 512,
+      "created_at": "2026-12-18T20:06:47Z",
+      "id": 1502506149
+    },
+    "desmondyaoo/Android-Ptr-Comparison": {
+      "star": 997,
+      "created_at": "2015-12-09T14:27:50Z",
+      "id": 47696165
+    },
+    "RxinnotRstar/Rxinns-video-museum": {
+      "star": 1254,
+      "created_at": "2021-05-20T17:31:25Z",
+      "id": 369288584
+    },
+    "math-fournity/jailbreaks": {
+      "star": 404,
+      "created_at": "2026-12-20T15:16:10Z",
+      "id": 1504508541
+    },
+    "blleng/The-Economist": {
+      "star": 401,
+      "created_at": "2026-02-23T16:15:01Z",
+      "id": 1164914258
+    },
+    "pwnerblu/surrealra1n": {
+      "star": 401,
+      "created_at": "2025-09-10T20:45:31Z",
+      "id": 1054436765
+    },
+    "tone-3000/tone3000-plugin": {
+      "star": 401,
+      "created_at": "2025-09-10T20:12:58Z",
+      "id": 1054422717
+    },
+    "ant-intl/Code2Skill": {
+      "star": 424,
+      "created_at": "2026-09-08T03:17:03Z",
+      "id": 1360872822
+    },
+    "xdr0p/stuttometer": {
+      "star": 596,
+      "created_at": "2026-08-25T01:51:33Z",
+      "id": 1345572847
+    },
+    "hthoene/soulshale": {
+      "star": 405,
+      "created_at": "2026-11-23T21:12:20Z",
+      "id": 1469314101
+    },
+    "vukrosic/become-elite-ai-researcher": {
+      "star": 400,
+      "created_at": "2025-11-14T18:19:52Z",
+      "id": 1096643442
+    },
+    "sub-store-org/subcase": {
+      "star": 400,
+      "created_at": "2024-07-28T07:31:14Z",
+      "id": 834732377
+    },
+    "ReynArts/ApexSenseBridge": {
+      "star": 400,
+      "created_at": "2026-08-31T14:29:18Z",
+      "id": 1352508741
+    },
+    "yyexee/dsh-go": {
+      "star": 465,
+      "created_at": "2026-12-18T20:07:02Z",
+      "id": 1502506370
+    },
+    "blueronininverter/ps5-jailbreak": {
+      "star": 724,
+      "created_at": "2026-06-10T13:06:40Z",
+      "id": 1265091836
+    },
+    "desmondyaoo/Fresco-Source-Analysis": {
+      "star": 857,
+      "created_at": "2015-08-18T15:17:16Z",
+      "id": 40979422
+    },
+    "Mikasa-san/Samae": {
+      "star": 403,
+      "created_at": "2026-12-14T07:52:12Z",
+      "id": 1495992640
+    },
+    "tailscale-dev/video-code-snippets": {
+      "star": 400,
+      "created_at": "2024-06-03T20:02:56Z",
+      "id": 809972700
+    },
+    "TheMMC/In-Place_Upgrade_Helper": {
+      "star": 400,
+      "created_at": "2024-03-17T09:10:34Z",
+      "id": 773291321
+    },
+    "Beblia/Holy-Bible-XML-Format": {
+      "star": 400,
+      "created_at": "2020-03-08T04:51:52Z",
+      "id": 245754026
+    },
+    "gminustwo/mgs-snakes": {
+      "star": 400,
+      "created_at": "2026-11-28T04:04:59Z",
+      "id": 1475172501
+    },
+    "onizet/html2openxml": {
+      "star": 400,
+      "created_at": "2017-06-12T15:47:15Z",
+      "id": 94113607
+    },
+    "elder-plinius/CLAUDE-CODE-SYSTEM-PROMPT": {
+      "star": 400,
+      "created_at": "2026-04-14T19:52:52Z",
+      "id": 1210829492
+    },
+    "brunnojob/pid-pressure-control": {
+      "star": 400,
+      "created_at": "2026-09-29T13:23:46Z",
+      "id": 1395383605
+    },
+    "obs-rust/obs-studio": {
+      "star": 410,
+      "created_at": "2026-10-08T05:06:55Z",
+      "id": 1409760713
+    },
+    "ant-intl/BizAgentBench": {
+      "star": 439,
+      "created_at": "2026-10-14T06:31:33Z",
+      "id": 1418477513
+    },
+    "vfjoo888/SuperWonders": {
+      "star": 400,
+      "created_at": "2026-11-09T18:18:39Z",
+      "id": 1451722486
+    },
+    "LeoninCS/feedsystem_video_go": {
+      "star": 400,
+      "created_at": "2025-12-02T12:56:02Z",
+      "id": 1108436738
+    },
+    "kevintngo/handcraft": {
+      "star": 400,
+      "created_at": "2026-12-17T00:15:42Z",
+      "id": 1499954228
+    },
+    "spiriMirror/libuipc": {
+      "star": 400,
+      "created_at": "2024-06-02T16:56:38Z",
+      "id": 809428322
+    },
+    "kevin-2023-code/Tech-OA-Questions": {
+      "star": 400,
+      "created_at": "2026-10-11T11:17:39Z",
+      "id": 1414254153
+    },
+    "serkanyersen/dotstate": {
+      "star": 400,
+      "created_at": "2025-12-20T03:35:57Z",
+      "id": 1119888702
+    },
+    "picogeeks/blip": {
+      "star": 410,
+      "created_at": "2026-12-02T23:22:33Z",
+      "id": 1481411531
+    },
+    "RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow": {
+      "star": 514,
+      "created_at": "2026-12-23T00:40:24Z",
+      "id": 1507921837
+    },
+    "openai/jillclimb": {
+      "star": 815,
+      "created_at": "2026-12-16T23:25:31Z",
+      "id": 1499919161
+    },
+    "xuexying/web2mcp": {
+      "star": 403,
+      "created_at": "2026-11-24T21:59:17Z",
+      "id": 1470893077
+    },
+    "zeux/qgrep": {
+      "star": 400,
+      "created_at": "2013-12-25T04:56:25Z",
+      "id": 15429771
+    },
+    "buildkite/emojis": {
+      "star": 400,
+      "created_at": "2015-10-12T05:49:39Z",
+      "id": 44086589
+    },
+    "breizhn/DTLN-aec": {
+      "star": 400,
+      "created_at": "2020-10-21T21:00:21Z",
+      "id": 306146647
+    },
+    "tig3rmast3r/OFXR-Bridge": {
+      "star": 400,
+      "created_at": "2026-09-04T23:36:49Z",
+      "id": 1357676444
+    },
+    "CIS-C0/RFSentinel": {
+      "star": 410,
+      "created_at": "2026-09-29T23:16:02Z",
+      "id": 1396698081
+    },
+    "kdrcoding/bmw-headunit-carplay": {
+      "star": 410,
+      "created_at": "2026-12-16T05:13:41Z",
+      "id": 1498753982
+    },
+    "kairunwen/Awesome-Robot-Use-Agent": {
+      "star": 410,
+      "created_at": "2026-09-11T03:55:42Z",
+      "id": 1365284519
+    },
+    "emrealtindag/ai-path": {
+      "star": 416,
+      "created_at": "2026-11-13T23:04:55Z",
+      "id": 1457186648
+    },
+    "openecos-projects/icsprout55-pdk": {
+      "star": 400,
+      "created_at": "2025-10-21T06:41:00Z",
+      "id": 1080288675
+    },
+    "fabox-os/Pro-Wave": {
+      "star": 400,
+      "created_at": "2026-10-19T18:29:31Z",
+      "id": 1426020236
+    },
+    "leosu1245-cell/IDIATrue": {
+      "star": 406,
+      "created_at": "2026-10-21T14:26:31Z",
+      "id": 1428497120
+    },
+    "taehnkim/webxtract": {
+      "star": 458,
+      "created_at": "2026-12-21T00:55:36Z",
+      "id": 1504983209
+    },
+    "summythq/anathema": {
+      "star": 418,
+      "created_at": "2026-11-22T02:51:07Z",
+      "id": 1467157636
+    },
+    "OpenBMB/MiniCPM-o": {
+      "star": 26042,
+      "created_at": "2024-01-29T05:30:33Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [
+        "minicpm",
+        "minicpm-v",
+        "multi-modal"
+      ],
+      "gh_desc": "A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Phone",
+      "id": 749647889
     }
   }
 }
