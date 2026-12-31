@@ -326735,20 +326735,6 @@
       "gh_desc": "A replica of the AlphaZero methodology for deep reinforcement learning in Python",
       "id": 118919576
     },
-    "yuzhiqiang1993/zxing": {
-      "star": 2050,
-      "created_at": "2017-07-20T07:44:55Z",
-      "desc": "",
-      "language": "Java",
-      "topics": [
-        "google-zxing",
-        "zxing",
-        "zxing-library",
-        "zxing-qrcode"
-      ],
-      "gh_desc": "基于zxing的扫一扫，优化了扫描二维码速度，集成最新版本的jar包（zxing-core.jar 3.3.3），集成简单，速度快，可配置颜色，还有闪光灯，解析二维码图片，生成二维码等功能",
-      "id": 97806136
-    },
     "miloyip/nativejson-benchmark": {
       "star": 2063,
       "created_at": "2014-08-15T03:05:48Z",
@@ -347210,21 +347196,6 @@
       ],
       "gh_desc": "Small tool to capture packets from wlan devices.",
       "id": 122817843
-    },
-    "andydunstall/piko": {
-      "star": 2178,
-      "created_at": "2024-03-19T05:45:47Z",
-      "desc": "",
-      "language": "Go",
-      "topics": [
-        "golang",
-        "http",
-        "http-proxy",
-        "reverse-proxy",
-        "tunneling"
-      ],
-      "gh_desc": "An open-source alternative to Ngrok, designed to serve production traffic and be simple to host (particularly on Kubernetes)",
-      "id": 774198099
     },
     "vgough/encfs": {
       "star": 2158,
@@ -408817,15 +408788,6 @@
       ],
       "gh_desc": "A tool for converting dictionary files aka glossaries. Mainly to help use our offline glossaries in any Open Source dictionary we like on any operating system / device.",
       "id": 1284229
-    },
-    "Diaoul/subliminal": {
-      "star": 2651,
-      "created_at": "2011-07-05T00:24:23Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [],
-      "gh_desc": "Subtitles, faster than your thoughts",
-      "id": 1998014
     },
     "TrenchBroom/TrenchBroom": {
       "star": 2698,
@@ -613205,36 +613167,6 @@
       "gh_desc": "DataBackup for Android 7.0+",
       "id": 430540203
     },
-    "RubyMetric/chsrc": {
-      "star": 6802,
-      "created_at": "2023-09-03T01:36:28Z",
-      "desc": "",
-      "language": "C",
-      "topics": [
-        "archlinux",
-        "brew",
-        "c11",
-        "cargo",
-        "composer",
-        "cpan",
-        "debian",
-        "fedora",
-        "flathub",
-        "gem",
-        "guix",
-        "linux",
-        "macos",
-        "maven",
-        "nix",
-        "npm",
-        "pip",
-        "raku",
-        "ubuntu",
-        "windows"
-      ],
-      "gh_desc": "chsrc 全平台通用换源工具与框架. Change Source everywhere for every software",
-      "id": 686497147
-    },
     "Sigil-Ebook/Sigil": {
       "star": 6893,
       "created_at": "2013-09-15T15:41:20Z",
@@ -705829,28 +705761,6 @@
       "gh_desc": "Check updates for Android apps, Magisk modules and more!",
       "id": 182194761
     },
-    "JakeStanger/ironbar": {
-      "star": 1420,
-      "created_at": "2022-08-13T20:24:06Z",
-      "desc": "",
-      "language": "Rust",
-      "topics": [
-        "bar",
-        "desktop",
-        "gtk",
-        "gtk-layer-shell",
-        "gtk4",
-        "hyprland",
-        "ironbar",
-        "niri",
-        "rust",
-        "sway",
-        "wayland",
-        "wlroots"
-      ],
-      "gh_desc": "Customisable Wayland GTK4 bar written in Rust.",
-      "id": 524500186
-    },
     "procore-oss/blueprinter": {
       "star": 1306,
       "created_at": "2017-08-03T23:34:27Z",
@@ -747482,27 +747392,6 @@
       "gh_desc": "SIA is a Self Improving AI framework to autonomously improve the performance of any AI system (Model / Agent) on a benchmark task.",
       "id": 1191814548
     },
-    "isair/jarvis": {
-      "star": 1461,
-      "created_at": "2025-08-19T18:27:53Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "assistant",
-        "health",
-        "machine-learning",
-        "mcp",
-        "nutrition",
-        "privacy",
-        "private",
-        "search",
-        "searching",
-        "voice"
-      ],
-      "gh_desc": "A 100% private AI voice assistant that lives on your computer (works offline). Talk naturally as if Jarvis is a third person in the room, and get conversational responses. It remembers everything, knows location and time, can check the web, control Chrome, track nutrition, and more with support for unlimited MCPs / tools without context rot.",
-      "id": 1040940947
-    },
     "chigwell/telegram-mcp": {
       "star": 1338,
       "created_at": "2025-03-20T14:06:35Z",
@@ -772136,11 +772025,6 @@
       "star": 503,
       "created_at": "2021-08-25T17:37:26Z",
       "id": 399905986
-    },
-    "erwinmsmith/SOMAS": {
-      "star": 502,
-      "created_at": "2025-05-13T17:36:54Z",
-      "id": 982980955
     },
     "Joooook/12306-mcp": {
       "star": 1123,
@@ -830625,11 +830509,6 @@
       "created_at": "2024-05-13T09:29:08Z",
       "id": 799880708
     },
-    "rokartur/BetterCmdTab": {
-      "star": 569,
-      "created_at": "2026-05-22T13:50:33Z",
-      "id": 1246732609
-    },
     "mapbox/mapbox-maps-android": {
       "star": 573,
       "created_at": "2021-01-17T10:30:08Z",
@@ -886481,11 +886360,6 @@
       "star": 677,
       "created_at": "2022-01-05T15:25:38Z",
       "id": 444853153
-    },
-    "Grafikart/Grafikart.fr": {
-      "star": 690,
-      "created_at": "2019-10-15T13:46:55Z",
-      "id": 215310009
     },
     "pood1e/wa-app": {
       "star": 681,
@@ -1018691,11 +1018565,6 @@
       "created_at": "2015-05-30T03:02:11Z",
       "id": 36540622
     },
-    "flaviocopes/vue-developer-roadmap": {
-      "star": 527,
-      "created_at": "2018-07-07T14:37:59Z",
-      "id": 140091846
-    },
     "nim-lang/c2nim": {
       "star": 527,
       "created_at": "2014-06-28T11:29:53Z",
@@ -1028020,11 +1027889,6 @@
       "star": 656,
       "created_at": "2021-08-20T20:13:47Z",
       "id": 398390273
-    },
-    "andrewjmead/node-course-v3-code": {
-      "star": 656,
-      "created_at": "2018-10-26T16:19:42Z",
-      "id": 154862249
     },
     "mattifestation/CimSweep": {
       "star": 656,
@@ -1118029,11 +1117893,6 @@
       "created_at": "2024-12-28T03:38:29Z",
       "id": 909215044
     },
-    "Tiledesk/design-studio": {
-      "star": 460,
-      "created_at": "2023-10-07T15:15:12Z",
-      "id": 701792687
-    },
     "quests-org/quests": {
       "star": 453,
       "created_at": "2025-08-06T15:27:58Z",
@@ -1188618,11 +1188477,6 @@
       "created_at": "2020-01-13T04:05:05Z",
       "id": 233508372
     },
-    "rokartur/BetterAudio": {
-      "star": 466,
-      "created_at": "2023-12-23T20:45:42Z",
-      "id": 735147494
-    },
     "wesQ3/vim-windowswap": {
       "star": 466,
       "created_at": "2013-09-24T03:57:35Z",
@@ -1194362,11 +1194216,6 @@
       "star": 427,
       "created_at": "2020-03-17T13:41:21Z",
       "id": 247979909
-    },
-    "AmpyFin/ampyfin": {
-      "star": 427,
-      "created_at": "2024-09-25T09:03:03Z",
-      "id": 862829962
     },
     "rockchip-linux/rkdeveloptool": {
       "star": 427,
@@ -1233980,11 +1233829,6 @@
       "created_at": "2015-11-17T22:32:56Z",
       "id": 46379698
     },
-    "lllyasviel/DanbooRegion": {
-      "star": 400,
-      "created_at": "2020-07-04T07:24:15Z",
-      "id": 277060763
-    },
     "peej/lumberjack-keyboard": {
       "star": 400,
       "created_at": "2020-10-15T20:15:24Z",
@@ -1241529,11 +1241373,6 @@
       "created_at": "2018-03-28T03:32:51Z",
       "id": 127078980
     },
-    "hagezi/dns-servers": {
-      "star": 476,
-      "created_at": "2025-11-24T15:54:33Z",
-      "id": 1103236571
-    },
     "llmmanorg/llmman": {
       "star": 466,
       "created_at": "2026-03-22T01:27:35Z",
@@ -1243894,11 +1243733,6 @@
       "star": 400,
       "created_at": "2026-04-02T09:42:10Z",
       "id": 1199379933
-    },
-    "gsuuon/model.nvim": {
-      "star": 400,
-      "created_at": "2023-04-16T04:18:10Z",
-      "id": 628479063
     },
     "matrixorigin/memoria": {
       "star": 518,
@@ -1251866,28 +1251700,6 @@
       "star": 400,
       "created_at": "2023-03-12T23:47:34Z",
       "id": 613124884
-    },
-    "mnfst/llm-gateway": {
-      "star": 7335,
-      "created_at": "2022-09-27T16:33:35Z",
-      "desc": "智能模型路由系统，可帮助个人 AI 代理降低高达 70% 的调用成本。",
-      "language": "TypeScript",
-      "topics": [
-        "cheap",
-        "cost-tracking",
-        "hermes-agent",
-        "llm-observability",
-        "llm-router",
-        "open",
-        "openclaw",
-        "openclaw-extension",
-        "openclaw-plugin",
-        "personal-ai",
-        "token-tracking"
-      ],
-      "desc_updated_at": "2026-05-19",
-      "gh_desc": "Smart Model Routing for Personal AI Agents. Cut Costs up to 70% 🦞👧🦚",
-      "id": 542185751
     },
     "ryanfrigo/kalshi-ai-trading-bot": {
       "star": 578,
@@ -1261285,15 +1261097,6 @@
       "gh_desc": "MicYou is a powerful tool that turns your Android device into a high-quality wireless microphone for your PC.",
       "id": 1154312022
     },
-    "vasanthv/ahey": {
-      "star": 4193,
-      "created_at": "2020-03-10T05:59:00Z",
-      "desc": "",
-      "language": "JavaScript",
-      "topics": [],
-      "gh_desc": "Free group video call for the web. No signups. No downloads.",
-      "id": 246220204
-    },
     "itsPLK/ps5-payload-manager": {
       "star": 407,
       "created_at": "2026-04-19T12:45:11Z",
@@ -1262619,11 +1262422,6 @@
       "star": 440,
       "created_at": "2026-09-12T08:05:49Z",
       "id": 1367089920
-    },
-    "strands-labs/strands-decider": {
-      "star": 407,
-      "created_at": "2026-09-29T16:36:38Z",
-      "id": 1395995350
     },
     "0x1ceKing/HTB-Certified-Penetration-Testing-Specialist": {
       "star": 430,
@@ -1274347,15 +1274145,6 @@
       "topics": [],
       "gh_desc": "Facebook's branch of Apache Thrift, including a new C++ server.",
       "id": 11131631
-    },
-    "guchengwuyue/yshop-oa-crm": {
-      "star": 1813,
-      "created_at": "2019-11-07T13:53:52Z",
-      "desc": "",
-      "language": "Java",
-      "topics": [],
-      "gh_desc": "yshop-crm意象CRM系统(支持企业微信)，专门为企业销售团队量身定制的工具(且支持多租户与SCRM企业微信)，全面解决企业销售团队的全流程客户服务难题旨在助力企业销售全流程精细化、数字化管理，全面解决企业销售团绩，技术： SpringBoot3、Spring Security OAuth2、MybatisPlus、SpringSecurity、jwt、redis、Vue3的前后端分离的系统",
-      "id": 220248572
     },
     "meta/SoLoader": {
       "star": 1440,
@@ -1287843,11 +1287632,6 @@
       "created_at": "2023-07-24T10:34:30Z",
       "id": 670118185
     },
-    "gotranspile/cxgo": {
-      "star": 400,
-      "created_at": "2021-01-10T17:08:53Z",
-      "id": 328435739
-    },
     "akitaonrails/ai-book-2026": {
       "star": 400,
       "created_at": "2026-10-13T20:23:40Z",
@@ -1293743,11 +1293527,6 @@
       "created_at": "2026-10-12T09:48:59Z",
       "id": 1415391610
     },
-    "Fs00/Win10BloatRemover": {
-      "star": 400,
-      "created_at": "2018-10-30T16:14:46Z",
-      "id": 155417360
-    },
     "AnonymousAAArdvark/qi": {
       "star": 404,
       "created_at": "2021-09-07T02:56:18Z",
@@ -1294720,11 +1294499,6 @@
       "star": 400,
       "created_at": "2025-09-24T08:11:59Z",
       "id": 1063140096
-    },
-    "LootJunkieAzza/NVForever": {
-      "star": 404,
-      "created_at": "2026-10-06T17:02:47Z",
-      "id": 1407663999
     },
     "zhiran233/bitcoin-quantum-resilience": {
       "star": 410,
@@ -1296537,11 +1296311,6 @@
       "star": 400,
       "created_at": "2023-08-29T14:35:53Z",
       "id": 684632484
-    },
-    "ANDRETRIPOL/OpenGhost": {
-      "star": 420,
-      "created_at": "2026-09-25T12:32:32Z",
-      "id": 1387462962
     },
     "thetahealth/ironm": {
       "star": 406,
@@ -1300243,13 +1300012,6 @@
       "created_at": "2021-03-21T00:07:05Z",
       "id": 349862228
     },
-    "jasersandi/AI-Girlfriend-Photo-Video-Generator": {
-      "star": 430,
-      "created_at": "2026-12-15T16:19:47Z",
-      "id": 1498042957,
-      "desc": "项目定位与用途:\n该项目是一个聚焦于2026年AI伴侣应用的资源整理与横向评测指南。项目主要收录并对比了八款主流的AI女友照片与视频生成工具，旨在为用户提供清晰的选型参考。通过系统梳理各应用的核心功能、定价策略及实际使用体验，帮助用户快速了解当前AI伴侣生态的市场现状，并筛选出符合个人需求与预算的配套服务。\n\n解决的问题:\n当前多数AI伴侣应用存在视觉生成不稳定、角色形象不一致以及计费模式复杂等问题，导致用户难以获得连贯且逼真的互动体验。该项目通过系统梳理市场主流工具，直接回应了用户对固定形象生成、对话中自然发送多媒体以及透明合理定价的核心诉求，有效降低用户试错成本，提供明确的避坑指南与起步路径。\n\n使用场景:\n适用于正在寻找或对比AI伴侣应用的个人用户，特别是希望获得形象稳定、支持对话内直接生成照片与短视频的互动体验者。场景涵盖日常情感陪伴、角色扮演叙事、多媒体内容创作探索，以及预算有限希望寻找高性价比或免费试用方案的体验者。项目内容也适合关注AI伴侣生态发展趋势的观察者参考。\n\n技术架构与特性:\n根据已提供的README摘录与提交记录，该项目目前主要呈现为文章整理与文件上传形式，未公开具体的代码实现、技术栈或底层架构信息。内容特性侧重于应用横向评测、功能对比与定价分析，核心资料以文本指南与工具推荐列表为主。若需了解具体生成算法或部署方式，当前输入信息不足，建议以项目实际代码库为准。",
-      "desc_updated_at": "2026-12-23"
-    },
     "hridaya423/kelvin": {
       "star": 404,
       "created_at": "2026-12-03T19:02:01Z",
@@ -1300274,11 +1300036,6 @@
       "star": 403,
       "created_at": "2026-11-25T15:20:46Z",
       "id": 1471973920
-    },
-    "Shpota/skmz": {
-      "star": 400,
-      "created_at": "2020-01-19T17:20:39Z",
-      "id": 234936681
     },
     "AwAUI/AwAUI": {
       "star": 401,
@@ -1301136,11 +1300893,6 @@
       "star": 434,
       "created_at": "2026-10-12T02:03:22Z",
       "id": 1414946106
-    },
-    "rockbite/localforge": {
-      "star": 400,
-      "created_at": "2025-04-22T11:48:45Z",
-      "id": 970691159
     },
     "break-gfw/iShadowsocksR": {
       "star": 603,
@@ -1302787,11 +1302539,6 @@
       "created_at": "2024-06-02T16:56:38Z",
       "id": 809428322
     },
-    "serkanyersen/dotstate": {
-      "star": 400,
-      "created_at": "2025-12-20T03:35:57Z",
-      "id": 1119888702
-    },
     "picogeeks/blip": {
       "star": 410,
       "created_at": "2026-12-02T23:22:33Z",
@@ -1302986,11 +1302733,6 @@
       "star": 462,
       "created_at": "2026-12-16T10:48:41Z",
       "id": 1499096798
-    },
-    "brycewang-stanford/StatsPAI": {
-      "star": 400,
-      "created_at": "2025-07-26T09:53:30Z",
-      "id": 1026640764
     },
     "context-dot-dev/slopsans": {
       "star": 493,
@@ -1303852,11 +1303594,6 @@
       "created_at": "2025-07-28T06:40:53Z",
       "id": 1027530895
     },
-    "omkarruiz/siemens-solid-edge-2024": {
-      "star": 400,
-      "created_at": "2026-12-14T00:11:43Z",
-      "id": 1495625155
-    },
     "TeamMajdata/MajdataPlay": {
       "star": 400,
       "created_at": "2024-02-26T21:07:30Z",
@@ -1303911,11 +1303648,6 @@
       "star": 400,
       "created_at": "2026-01-28T03:34:52Z",
       "id": 1143868185
-    },
-    "bobbybell93/cyberlink-director-suite-365": {
-      "star": 400,
-      "created_at": "2026-12-15T23:03:11Z",
-      "id": 1498462410
     },
     "myssal/Brown-Dust-2-Asset": {
       "star": 400,
@@ -1304008,11 +1303740,6 @@
       "created_at": "2026-12-14T00:15:24Z",
       "id": 1495627713
     },
-    "AMAAI-Lab/mustango": {
-      "star": 400,
-      "created_at": "2023-11-14T23:29:31Z",
-      "id": 718853934
-    },
     "openguardrails/openguardrails": {
       "star": 400,
       "created_at": "2025-10-22T12:03:01Z",
@@ -1304023,11 +1303750,6 @@
       "created_at": "2026-10-24T22:40:34Z",
       "id": 1432652736
     },
-    "JudithSahin99/idera-er-studio": {
-      "star": 425,
-      "created_at": "2026-12-13T04:30:43Z",
-      "id": 1494634450
-    },
     "pontusab/hyper": {
       "star": 407,
       "created_at": "2026-04-24T11:03:15Z",
@@ -1304037,16 +1303759,6 @@
       "star": 425,
       "created_at": "2026-12-14T00:14:40Z",
       "id": 1495627169
-    },
-    "hungrocha2008/xflr5": {
-      "star": 420,
-      "created_at": "2026-12-13T15:16:05Z",
-      "id": 1495169034
-    },
-    "Bozkurt2002/hedge": {
-      "star": 429,
-      "created_at": "2026-12-13T02:25:01Z",
-      "id": 1494557769
     },
     "Razzmatazzz/RemnantSaveGuardian": {
       "star": 400,
@@ -1304083,11 +1303795,6 @@
       "created_at": "2026-12-14T00:18:56Z",
       "id": 1495630287
     },
-    "Ricardolab01/denise-audio-the-king": {
-      "star": 431,
-      "created_at": "2026-12-14T00:37:37Z",
-      "id": 1495642917
-    },
     "Star-sand-bear/fuse-audio-labs-flywheel": {
       "star": 431,
       "created_at": "2026-12-14T00:26:03Z",
@@ -1304098,11 +1303805,6 @@
       "created_at": "2026-12-14T00:11:43Z",
       "id": 1495625157
     },
-    "Russell-flores/waves-nx-virtual-mix-room": {
-      "star": 431,
-      "created_at": "2026-12-14T00:13:15Z",
-      "id": 1495626183
-    },
     "TanviCastillo/klevgrand-gaffel": {
       "star": 430,
       "created_at": "2026-12-14T00:31:26Z",
@@ -1304112,11 +1303814,6 @@
       "star": 402,
       "created_at": "2026-07-13T13:28:36Z",
       "id": 1299323883
-    },
-    "sotowei1991/redgiant-magic-bullet-denoiser-iii": {
-      "star": 434,
-      "created_at": "2026-12-14T00:24:40Z",
-      "id": 1495634303
     },
     "rudi-semenov/redgiant-magic-bullet-renoiser": {
       "star": 433,
@@ -1304132,11 +1303829,6 @@
       "star": 427,
       "created_at": "2026-12-14T00:20:53Z",
       "id": 1495631681
-    },
-    "Noahazevedo/redgiant-magic-bullet-mojo-ii": {
-      "star": 426,
-      "created_at": "2026-12-14T00:11:43Z",
-      "id": 1495625164
     },
     "PetersonClaudia1/redgiant-shooter-suite": {
       "star": 423,
@@ -1304175,25 +1303867,10 @@
       "created_at": "2026-12-14T00:24:46Z",
       "id": 1495634367
     },
-    "chli04/capstone": {
-      "star": 423,
-      "created_at": "2026-12-13T02:02:26Z",
-      "id": 1494544127
-    },
-    "Krisna-yadav1/altair-compose-2024": {
-      "star": 416,
-      "created_at": "2026-12-14T00:33:30Z",
-      "id": 1495640015
-    },
     "Symbolia-Assurance/hybrid-cls-v2": {
       "star": 954,
       "created_at": "2026-12-25T01:54:16Z",
       "id": 1510826636
-    },
-    "alekseevsofia/bentley-plaxis": {
-      "star": 429,
-      "created_at": "2026-12-13T18:21:29Z",
-      "id": 1495357139
     },
     "salmng4/autodesk-alias-autostudio-2026": {
       "star": 427,
@@ -1304215,35 +1303892,10 @@
       "created_at": "2026-01-10T10:11:46Z",
       "id": 1131590355
     },
-    "ByteGreenBig4/quest-toad-data-point": {
-      "star": 433,
-      "created_at": "2026-12-13T14:55:16Z",
-      "id": 1495147814
-    },
-    "Santiagoc30/dbeaver-lite-24": {
-      "star": 429,
-      "created_at": "2026-12-14T00:20:36Z",
-      "id": 1495631489
-    },
-    "ruthbhatia/navicat-for-postgresql-17": {
-      "star": 428,
-      "created_at": "2026-12-14T00:21:54Z",
-      "id": 1495632345
-    },
-    "amakaya2322/flux-pure-compressor": {
-      "star": 423,
-      "created_at": "2026-12-13T15:02:28Z",
-      "id": 1495155061
-    },
     "valeryhub62/altair-flux-2024": {
       "star": 421,
       "created_at": "2026-12-14T00:17:05Z",
       "id": 1495628975
-    },
-    "goodhillbear1796/neofinder": {
-      "star": 421,
-      "created_at": "2026-12-13T02:25:54Z",
-      "id": 1494558255
     },
     "qeude/Defi": {
       "star": 413,
@@ -1304255,45 +1303907,15 @@
       "created_at": "2026-12-15T11:55:25Z",
       "id": 1497716043
     },
-    "bestbranchfast02/namd": {
-      "star": 428,
-      "created_at": "2026-12-13T02:35:59Z",
-      "id": 1494564052
-    },
-    "JORDANLAB19/thermo-scientific-amira": {
-      "star": 432,
-      "created_at": "2026-12-13T05:05:58Z",
-      "id": 1494656513
-    },
     "AmberLiang36/3d-slicer": {
       "star": 431,
       "created_at": "2026-12-13T14:06:05Z",
       "id": 1495096725
     },
-    "Herrerakhanh36/beast": {
-      "star": 431,
-      "created_at": "2026-12-13T03:13:40Z",
-      "id": 1494586862
-    },
     "shortleafdeep1991/chaos-vray-6-for-3ds-max": {
       "star": 429,
       "created_at": "2026-12-14T00:17:20Z",
       "id": 1495629160
-    },
-    "reyesbarbara1998/vizrt-viz-engine": {
-      "star": 421,
-      "created_at": "2026-12-13T19:20:02Z",
-      "id": 1495409555
-    },
-    "highwolf193/gams": {
-      "star": 439,
-      "created_at": "2026-12-13T14:22:49Z",
-      "id": 1495114142
-    },
-    "sandlake30/jetbrains-aqua-2024-3": {
-      "star": 435,
-      "created_at": "2026-12-14T00:19:04Z",
-      "id": 1495630383
     },
     "script-hub-98/jetbrains-mps-2024": {
       "star": 430,
@@ -1304304,11 +1303926,6 @@
       "star": 428,
       "created_at": "2026-12-13T04:17:34Z",
       "id": 1494626323
-    },
-    "southlabs594/mathworks-stateflow-2024b": {
-      "star": 426,
-      "created_at": "2026-12-14T00:31:19Z",
-      "id": 1495638538
     },
     "yushui2022/Moltskin-Browser": {
       "star": 525,
@@ -1304336,11 +1303953,6 @@
       "star": 428,
       "created_at": "2026-12-13T18:49:18Z",
       "id": 1495382620
-    },
-    "cnunes2002/kakoune": {
-      "star": 426,
-      "created_at": "2026-12-13T14:24:35Z",
-      "id": 1495116105
     },
     "Pranjal2041/FlashCUA": {
       "star": 401,
@@ -1304380,11 +1303992,6 @@
       "gh_desc": "HTTP(S) benchmark tools, testing/debugging, & restAPI (RESTful)",
       "id": 83001364
     },
-    "akosuak463/prometheus": {
-      "star": 428,
-      "created_at": "2026-12-13T14:39:26Z",
-      "id": 1495131427
-    },
     "yahorbarkouski/screencap": {
       "star": 405,
       "created_at": "2026-01-01T13:11:22Z",
@@ -1304395,30 +1304002,10 @@
       "created_at": "2026-12-14T00:15:23Z",
       "id": 1495627694
     },
-    "Pingpeterson/redgate-sql-compare-15": {
-      "star": 438,
-      "created_at": "2026-12-14T00:11:42Z",
-      "id": 1495625144
-    },
-    "rockscriptkernel/redgate-sql-source-control-7": {
-      "star": 436,
-      "created_at": "2026-12-14T00:39:02Z",
-      "id": 1495643937
-    },
-    "Roycarolyn4/quest-spotlight-for-sql-server-14": {
-      "star": 436,
-      "created_at": "2026-12-14T00:33:06Z",
-      "id": 1495639707
-    },
     "paynekevin/dbeaver-ultimate-24": {
       "star": 429,
       "created_at": "2026-12-14T00:11:43Z",
       "id": 1495625163
-    },
-    "Ralphfernandes2546/navicat-for-mongodb-17": {
-      "star": 429,
-      "created_at": "2026-12-14T00:35:16Z",
-      "id": 1495641257
     },
     "lopezgalina21/sqlwave-12": {
       "star": 428,
@@ -1304430,40 +1304017,15 @@
       "created_at": "2026-12-14T00:23:41Z",
       "id": 1495633636
     },
-    "Prasetyoedwards/navicat-for-oracle-17": {
-      "star": 428,
-      "created_at": "2026-12-14T00:11:41Z",
-      "id": 1495625137
-    },
     "syncshort/devart-dbforge-studio-oracle-6": {
       "star": 427,
       "created_at": "2026-12-14T00:31:40Z",
       "id": 1495638734
     },
-    "moonfastfree15/quest-toad-for-oracle-17": {
-      "star": 426,
-      "created_at": "2026-12-14T00:23:05Z",
-      "id": 1495633164
-    },
-    "opendev50/devart-dbforge-studio-sql-server-7": {
-      "star": 422,
-      "created_at": "2026-12-14T00:35:47Z",
-      "id": 1495641617
-    },
     "Redbuildstone21/razorsql-10": {
       "star": 422,
       "created_at": "2026-12-14T00:19:29Z",
       "id": 1495630670
-    },
-    "nicholasn63/embarcadero-rapid-sql-2024": {
-      "star": 421,
-      "created_at": "2026-12-14T00:33:38Z",
-      "id": 1495640113
-    },
-    "owl-client/quest-toad-for-sql-server-8": {
-      "star": 418,
-      "created_at": "2026-12-14T00:37:27Z",
-      "id": 1495642764
     },
     "ross-lerato/redgate-sql-data-compare-15": {
       "star": 418,
@@ -1304480,20 +1304042,10 @@
       "created_at": "2024-03-26T20:43:58Z",
       "id": 777967579
     },
-    "antonaraujo28/gap": {
-      "star": 425,
-      "created_at": "2026-12-13T14:53:47Z",
-      "id": 1495146286
-    },
     "usetuff/tuff": {
       "star": 402,
       "created_at": "2026-11-13T23:25:01Z",
       "id": 1457199238
-    },
-    "chukwudiwhite/platformio": {
-      "star": 427,
-      "created_at": "2026-12-13T02:22:42Z",
-      "id": 1494556331
     },
     "dvassallo/userbase": {
       "star": 2338,
@@ -1304511,40 +1304063,15 @@
       "gh_desc": "Create secure and private web apps using only static JavaScript, HTML, and CSS.",
       "id": 188504618
     },
-    "merge-online/sql-prompt-11": {
-      "star": 433,
-      "created_at": "2026-12-14T00:25:48Z",
-      "id": 1495634976
-    },
-    "Forgeonline03/sage-50": {
-      "star": 426,
-      "created_at": "2026-12-13T03:56:59Z",
-      "id": 1494613305
-    },
-    "carolynkuznetsov/mylio": {
-      "star": 421,
-      "created_at": "2026-12-13T02:33:01Z",
-      "id": 1494562331
-    },
     "truestudioreal/dassault-catia-v5-6-r2024": {
       "star": 421,
       "created_at": "2026-12-14T00:28:50Z",
       "id": 1495636946
     },
-    "Campbellalexis2000/systat-sigmaplot": {
-      "star": 418,
-      "created_at": "2026-12-13T14:57:23Z",
-      "id": 1495149957
-    },
     "shell-media478/steinberg-groove-agent-6": {
       "star": 429,
       "created_at": "2026-12-14T00:19:06Z",
       "id": 1495630406
-    },
-    "TobennaHidayat/posit-workbench-2024": {
-      "star": 427,
-      "created_at": "2026-12-14T00:32:41Z",
-      "id": 1495639424
     },
     "JuanQuenga/skydive-ios": {
       "star": 417,
@@ -1304561,20 +1304088,10 @@
       "created_at": "2026-10-05T23:37:16Z",
       "id": 1406485689
     },
-    "bluestonepatch98/espressif-esptool": {
-      "star": 423,
-      "created_at": "2026-12-13T03:21:46Z",
-      "id": 1494591889
-    },
     "ndragun92/gamedev-craft": {
       "star": 413,
       "created_at": "2026-12-17T20:44:35Z",
       "id": 1501202647
-    },
-    "abigailpetrov2003/iar-embedded-workbench": {
-      "star": 425,
-      "created_at": "2026-12-13T04:51:36Z",
-      "id": 1494647379
     },
     "LNH-team/dspico-firmware": {
       "star": 400,
@@ -1304598,11 +1304115,6 @@
       "desc": "项目定位与用途:\n该项目是一款面向Windows 11系统的现代化桌面外壳替代方案。它旨在取代系统原有的任务栏、开始菜单、Alt+Tab切换界面及快捷设置面板，将其整合为一个悬浮的玻璃质感岛状栏与中央可伸缩的“药丸”组件。项目定位为轻量级、高自定义的桌面交互层，通过统一的视觉语言与交互逻辑，为用户提供更简洁、直观且富有美感的系统操作体验。\n\n解决的问题:\n传统Windows桌面界面功能分散且交互逻辑割裂，用户需在多个独立组件间频繁切换，且缺乏统一的视觉风格与实时信息聚合能力。该项目通过高度集成的交互设计，解决了任务栏、开始菜单与系统设置各自为政的痛点。它将应用管理、媒体控制、系统状态监控、剪贴板暂存及日程提醒等功能融合于单一界面，大幅减少操作层级，提升多任务处理效率与桌面整洁度。\n\n使用场景:\n适用于追求桌面极简美学与高效交互的Windows 11用户，尤其适合多显示器环境及触控设备使用者。典型场景包括日常办公与多媒体娱乐，用户可通过中央药丸组件快速切换音乐、查看通知、管理剪贴板历史或记录待办事项；同时适用于需要实时监控系统资源及GitHub动态的开发者群体。项目支持多语言与多屏幕布局，满足个性化桌面定制需求。\n\n技术架构与特性:\n项目采用Rust语言开发，完全依赖Windows系统自带合成器进行渲染，不依赖浏览器引擎或后台服务，亦无需绑定账户。核心特性包括基于玻璃拟态的岛状栏设计、支持拖拽排序与实时窗口预览、原生触控响应动画及中央药丸组件的动态展开。系统提供媒体会话控制、剪贴板暂存、日历提醒及多语言支持。当前处于0.7早期版本，提供安全测试模式，允许与系统原生任务栏共存运行。",
       "desc_updated_at": "2026-12-30"
     },
-    "janetkumar06/netdata": {
-      "star": 432,
-      "created_at": "2026-12-13T05:04:24Z",
-      "id": 1494655557
-    },
     "aapersh/strategy-skills-for-claude": {
       "star": 400,
       "created_at": "2026-05-26T23:06:24Z",
@@ -1304612,21 +1304124,6 @@
       "star": 428,
       "created_at": "2023-08-31T07:02:24Z",
       "id": 685410640
-    },
-    "sandrepo2006/devart-dbforge-studio-postgresql-3": {
-      "star": 418,
-      "created_at": "2026-12-14T00:39:51Z",
-      "id": 1495644491
-    },
-    "Alexanderpolat09/polybrush": {
-      "star": 424,
-      "created_at": "2026-12-13T18:58:38Z",
-      "id": 1495390863
-    },
-    "umeshyakovlev/devart-dbforge-studio-mysql-10": {
-      "star": 418,
-      "created_at": "2026-12-14T00:24:57Z",
-      "id": 1495634473
     },
     "NVlabs/Skill2Env": {
       "star": 427,
@@ -1304638,21 +1304135,6 @@
       "created_at": "2026-09-22T21:08:31Z",
       "id": 1382361239
     },
-    "FloresKemal/new-relic": {
-      "star": 429,
-      "created_at": "2026-12-13T15:17:25Z",
-      "id": 1495170456
-    },
-    "star-cache-net1997/autodesk-civil-3d-2026": {
-      "star": 433,
-      "created_at": "2026-12-14T00:25:29Z",
-      "id": 1495634799
-    },
-    "ikennamitchell1709/lightwright": {
-      "star": 430,
-      "created_at": "2026-12-13T04:48:32Z",
-      "id": 1494645372
-    },
     "cihataykas/talktofit-3d-exercises": {
       "star": 774,
       "created_at": "2026-12-23T12:08:43Z",
@@ -1304663,25 +1304145,10 @@
       "created_at": "2017-09-08T07:28:44Z",
       "id": 102832172
     },
-    "ravibennett966/tracktion-biotek-2": {
-      "star": 445,
-      "created_at": "2026-12-14T00:27:17Z",
-      "id": 1495635969
-    },
-    "shengbrooks/softube-vintage-amp-room": {
-      "star": 445,
-      "created_at": "2026-12-14T00:33:46Z",
-      "id": 1495640198
-    },
     "RaulWozniak/maxon-forger": {
       "star": 445,
       "created_at": "2026-12-14T00:14:51Z",
       "id": 1495627311
-    },
-    "BitTeam5241/capture-nexum": {
-      "star": 445,
-      "created_at": "2026-12-13T14:29:22Z",
-      "id": 1495121155
     },
     "northapiflux/u-he-tyrelln6": {
       "star": 443,
@@ -1304693,25 +1304160,10 @@
       "created_at": "2026-12-14T00:16:38Z",
       "id": 1495628654
     },
-    "mehmetbarbosa/cinesamples-hollywoodwinds": {
-      "star": 443,
-      "created_at": "2026-12-14T00:30:55Z",
-      "id": 1495638284
-    },
-    "ridho-app2003/plogue-chipsounds": {
-      "star": 440,
-      "created_at": "2026-12-14T00:36:29Z",
-      "id": 1495642115
-    },
     "studioeastpatch/arturia-analog-lab-pro": {
       "star": 440,
       "created_at": "2026-12-14T00:39:40Z",
       "id": 1495644350
-    },
-    "taoharris552/audiothing-note-echo": {
-      "star": 417,
-      "created_at": "2026-12-14T00:26:00Z",
-      "id": 1495635095
     },
     "tamnd/math3-handbook": {
       "star": 463,
@@ -1304723,35 +1304175,10 @@
       "created_at": "2026-04-04T22:43:58Z",
       "id": 1201603765
     },
-    "kwamed55/audiobro-genesis-choir": {
-      "star": 425,
-      "created_at": "2026-12-14T00:35:26Z",
-      "id": 1495641379
-    },
-    "cliweb84/bakoma-tex": {
-      "star": 425,
-      "created_at": "2026-12-13T14:21:54Z",
-      "id": 1495113129
-    },
     "semyonrodriguez/synchro-arts-vocalign-ultra": {
       "star": 425,
       "created_at": "2026-12-14T00:17:55Z",
       "id": 1495629607
-    },
-    "mooncommitsky/unfiltered-audio-silo": {
-      "star": 427,
-      "created_at": "2026-12-14T00:11:43Z",
-      "id": 1495625159
-    },
-    "mariojenkins01/siemens-simcenter-nx-nastran": {
-      "star": 427,
-      "created_at": "2026-12-14T00:11:45Z",
-      "id": 1495625188
-    },
-    "Ideproxy30/horos": {
-      "star": 427,
-      "created_at": "2026-12-13T05:11:44Z",
-      "id": 1494660151
     },
     "OZDEMIRKATHERINE/foundry-ocula": {
       "star": 427,
@@ -1304773,55 +1304200,15 @@
       "created_at": "2026-12-14T00:38:36Z",
       "id": 1495643623
     },
-    "snowworks35/steinberg-dorico-pro-5": {
-      "star": 428,
-      "created_at": "2026-12-14T00:21:11Z",
-      "id": 1495631875
-    },
-    "huistudio8445/dji-terra": {
-      "star": 428,
-      "created_at": "2026-12-13T01:21:33Z",
-      "id": 1494520690
-    },
-    "Light-good2006/devious-machines-texture": {
-      "star": 433,
-      "created_at": "2026-12-14T00:37:15Z",
-      "id": 1495642623
-    },
-    "lawrencedev2001/waves-smack-attack": {
-      "star": 433,
-      "created_at": "2026-12-14T00:32:09Z",
-      "id": 1495639086
-    },
     "owens-denise/audio-imperia-nucleus": {
       "star": 433,
       "created_at": "2026-12-14T00:11:46Z",
       "id": 1495625206
     },
-    "loop-cool-logic/image-line-morphine": {
-      "star": 433,
-      "created_at": "2026-12-14T00:16:14Z",
-      "id": 1495628324
-    },
-    "starcool40/arturia-rev-plate-140": {
-      "star": 433,
-      "created_at": "2026-12-14T00:32:01Z",
-      "id": 1495639003
-    },
-    "thompsonvishal7322/ptc-creo-11": {
-      "star": 433,
-      "created_at": "2026-12-14T00:26:56Z",
-      "id": 1495635730
-    },
     "Rafaelonline30/ptc-creo-elements-direct-21": {
       "star": 433,
       "created_at": "2026-12-14T00:14:33Z",
       "id": 1495627070
-    },
-    "carlosbelov/scia-engineer": {
-      "star": 433,
-      "created_at": "2026-12-13T04:58:49Z",
-      "id": 1494651935
     },
     "nandinin21/image-line-drumaxx": {
       "star": 434,
@@ -1304833,11 +1304220,6 @@
       "created_at": "2026-12-13T03:01:53Z",
       "id": 1494579902
     },
-    "ShengYildirim/east-west-ra-world": {
-      "star": 434,
-      "created_at": "2026-12-14T00:43:24Z",
-      "id": 1495647029
-    },
     "SiddharthStudio255/arturia-vox-continental-v": {
       "star": 436,
       "created_at": "2026-12-14T00:17:17Z",
@@ -1304847,16 +1304229,6 @@
       "star": 436,
       "created_at": "2026-12-14T00:20:10Z",
       "id": 1495631168
-    },
-    "Sandleaf75/autodesk-tinkercad": {
-      "star": 436,
-      "created_at": "2026-12-14T00:11:43Z",
-      "id": 1495625152
-    },
-    "raulhidayat39/nextlimit-realflow-2015": {
-      "star": 436,
-      "created_at": "2026-12-14T00:31:17Z",
-      "id": 1495638515
     },
     "mamoore07/orchestral-tools-time-micro": {
       "star": 436,
@@ -1304868,16 +1304240,6 @@
       "created_at": "2026-12-14T00:14:46Z",
       "id": 1495627251
     },
-    "sandstudio6658/waves-f6-rta": {
-      "star": 443,
-      "created_at": "2026-12-14T00:29:28Z",
-      "id": 1495637325
-    },
-    "Evelynwhite1990/thermo-scientific-avizo": {
-      "star": 443,
-      "created_at": "2026-12-13T03:23:40Z",
-      "id": 1494593034
-    },
     "pwood752/arturia-pigments-6": {
       "star": 443,
       "created_at": "2026-12-14T00:17:16Z",
@@ -1304888,75 +1304250,20 @@
       "created_at": "2026-12-14T00:22:47Z",
       "id": 1495632968
     },
-    "andrew-liang7300/maxima": {
-      "star": 422,
-      "created_at": "2026-12-13T19:09:58Z",
-      "id": 1495400643
-    },
-    "Navolkov03/stata-mp-18": {
-      "star": 422,
-      "created_at": "2026-12-14T00:15:36Z",
-      "id": 1495627849
-    },
-    "LokeshAslan2005/fuse-audio-labs-sol-ec": {
-      "star": 422,
-      "created_at": "2026-12-14T00:22:46Z",
-      "id": 1495632947
-    },
-    "scottchukwudi/siemens-simcenter-3d-2024": {
-      "star": 440,
-      "created_at": "2026-12-14T00:15:08Z",
-      "id": 1495627526
-    },
-    "Seabearfire/cisco-packet-tracer": {
-      "star": 440,
-      "created_at": "2026-12-13T18:43:06Z",
-      "id": 1495376961
-    },
     "proofofbots/cloudflare-challenge-solver": {
       "star": 413,
       "created_at": "2026-12-08T14:05:05Z",
       "id": 1488549228
-    },
-    "arif-huang/nugen-audio-halo-upmix": {
-      "star": 413,
-      "created_at": "2026-12-13T14:43:10Z",
-      "id": 1495135336
-    },
-    "RaymondPatel70/syntheyes": {
-      "star": 420,
-      "created_at": "2026-12-13T19:10:55Z",
-      "id": 1495401509
-    },
-    "Loricetin07/baby-audio-pitch-drift": {
-      "star": 420,
-      "created_at": "2026-12-14T00:11:48Z",
-      "id": 1495625227
     },
     "ehmo/imsg": {
       "star": 516,
       "created_at": "2026-12-20T06:51:36Z",
       "id": 1504068280
     },
-    "brittanycode/bricsys-bricscad": {
-      "star": 419,
-      "created_at": "2026-12-13T02:03:11Z",
-      "id": 1494544613
-    },
     "cgz12345/vodka-legacy": {
       "star": 419,
       "created_at": "2026-12-05T10:17:37Z",
       "id": 1484548713
-    },
-    "NorthStarL0ng/origin-lab-origin-pro-2024": {
-      "star": 419,
-      "created_at": "2026-12-14T00:15:05Z",
-      "id": 1495627486
-    },
-    "Quiet-east-branch/unfiltered-audio-indent-2": {
-      "star": 419,
-      "created_at": "2026-12-14T00:27:54Z",
-      "id": 1495636368
     },
     "elifdubey/epanet": {
       "star": 417,
@@ -1304967,11 +1304274,6 @@
       "star": 417,
       "created_at": "2026-12-10T06:41:24Z",
       "id": 1490910394
-    },
-    "Nicholash04/garritan-personal-orchestra-5": {
-      "star": 417,
-      "created_at": "2026-12-14T00:21:28Z",
-      "id": 1495632069
     },
     "leaf-blu3648/autodesk-alias-surface-2026": {
       "star": 417,
@@ -1304993,35 +1304295,10 @@
       "created_at": "2026-10-25T07:07:50Z",
       "id": 1432923860
     },
-    "Masonyildiz/siemens-teamcenter-2023": {
-      "star": 411,
-      "created_at": "2026-12-14T00:15:00Z",
-      "id": 1495627426
-    },
-    "vargaslukman6617/antares-mic-mod-ex": {
-      "star": 430,
-      "created_at": "2026-12-14T00:21:03Z",
-      "id": 1495631771
-    },
-    "pixellabs554/novation-components": {
-      "star": 430,
-      "created_at": "2026-12-13T19:04:19Z",
-      "id": 1495395693
-    },
     "Kowalczykgalih5307/audiobro-la-modern-strings": {
       "star": 430,
       "created_at": "2026-12-14T00:27:13Z",
       "id": 1495635923
-    },
-    "ShellSouth8017/autodesk-mudbox-2026": {
-      "star": 430,
-      "created_at": "2026-12-14T00:23:34Z",
-      "id": 1495633545
-    },
-    "arthursystems1998/dmg-audio-trackcomp": {
-      "star": 430,
-      "created_at": "2026-12-13T03:28:45Z",
-      "id": 1494596220
     },
     "MartinMahmoud515/snapgene": {
       "star": 430,
@@ -1305038,85 +1304315,30 @@
       "created_at": "2026-12-14T00:25:32Z",
       "id": 1495634829
     },
-    "patchnet60/ansys-spaceclaim-2024-r2": {
-      "star": 431,
-      "created_at": "2026-12-14T00:25:35Z",
-      "id": 1495634859
-    },
     "martinschloe77/synthogy-ivory-3": {
       "star": 431,
       "created_at": "2026-12-14T00:39:05Z",
       "id": 1495643997
-    },
-    "imad2562/foundry-hiero": {
-      "star": 431,
-      "created_at": "2026-12-13T04:21:24Z",
-      "id": 1494628641
-    },
-    "MartaSun2002/siemens-simcenter-amesim": {
-      "star": 431,
-      "created_at": "2026-12-14T00:33:22Z",
-      "id": 1495639909
     },
     "joaquinkilic/ftrack-studio": {
       "star": 431,
       "created_at": "2026-12-13T03:10:59Z",
       "id": 1494585299
     },
-    "rockweb8426/native-instruments-transient-master": {
-      "star": 431,
-      "created_at": "2026-12-14T00:13:22Z",
-      "id": 1495626272
-    },
-    "QingBhatia/redgiant-knoll-light-factory": {
-      "star": 431,
-      "created_at": "2026-12-14T00:18:05Z",
-      "id": 1495629707
-    },
-    "StackCache780/foundry-hiero-16": {
-      "star": 431,
-      "created_at": "2026-12-14T00:23:35Z",
-      "id": 1495633558
-    },
     "jian-wilson9/proteus-design-suite": {
       "star": 431,
       "created_at": "2026-12-13T02:37:13Z",
       "id": 1494564874
-    },
-    "ideleaf455/prism-pipeline": {
-      "star": 424,
-      "created_at": "2026-12-13T11:07:11Z",
-      "id": 1494926429
     },
     "Tech-sync-green/waves-api-2500": {
       "star": 424,
       "created_at": "2026-12-14T00:33:19Z",
       "id": 1495639860
     },
-    "tendaicastillo2005/siemens-tecnomatix-2026": {
-      "star": 424,
-      "created_at": "2026-12-14T00:39:54Z",
-      "id": 1495644530
-    },
-    "Rainsunlink/native-instruments-kontour": {
-      "star": 424,
-      "created_at": "2026-12-14T00:14:58Z",
-      "id": 1495627406
-    },
     "Ramewr3698/autodesk-flowdesign-2024": {
       "star": 424,
       "created_at": "2026-12-14T00:36:47Z",
       "id": 1495642292
-    },
-    "jianalmeida6055/glyphs": {
-      "star": 424,
-      "created_at": "2026-12-13T11:07:09Z",
-      "id": 1494926392
-    },
-    "Scrisoph04/dassault-abaqus-cae-2024": {
-      "star": 437,
-      "created_at": "2026-12-14T00:47:35Z",
-      "id": 1495649897
     },
     "millerifeanyi65/siemens-simcenter-femap-2024": {
       "star": 437,
@@ -1305128,11 +1304350,6 @@
       "created_at": "2026-12-13T04:44:06Z",
       "id": 1494642684
     },
-    "buragom/kitsu": {
-      "star": 437,
-      "created_at": "2026-12-13T18:21:15Z",
-      "id": 1495356919
-    },
     "sdksmallquery1/chaos-vray-6-for-rhino": {
       "star": 437,
       "created_at": "2026-12-14T00:38:02Z",
@@ -1305143,40 +1304360,10 @@
       "created_at": "2026-12-14T00:17:39Z",
       "id": 1495629400
     },
-    "longsantiago951/rob-papen-rp-distort": {
-      "star": 425,
-      "created_at": "2026-12-14T00:11:49Z",
-      "id": 1495625240
-    },
-    "siddharthsolutions07/dassault-geovia-surpac-2024": {
-      "star": 425,
-      "created_at": "2026-12-14T00:30:08Z",
-      "id": 1495637753
-    },
-    "Darknodewolf/digikam": {
-      "star": 425,
-      "created_at": "2026-12-13T05:00:36Z",
-      "id": 1494653006
-    },
-    "EastHill33/slb-techlog": {
-      "star": 425,
-      "created_at": "2026-12-13T04:10:17Z",
-      "id": 1494621366
-    },
     "Richsmir66/arturia-chorus-dimension-d": {
       "star": 425,
       "created_at": "2026-12-14T00:23:38Z",
       "id": 1495633607
-    },
-    "stevenhub3690/rstudio-desktop-pro": {
-      "star": 425,
-      "created_at": "2026-12-14T00:24:21Z",
-      "id": 1495634089
-    },
-    "sariquang390/baby-audio-tiatt": {
-      "star": 425,
-      "created_at": "2026-12-14T00:13:23Z",
-      "id": 1495626294
     },
     "Ritunet200/softube-summit-audio-tla-100a": {
       "star": 427,
@@ -1305187,11 +1304374,6 @@
       "star": 427,
       "created_at": "2026-12-14T00:13:57Z",
       "id": 1495626668
-    },
-    "Long-lin2003/redgiant-vfx-supercomp": {
-      "star": 427,
-      "created_at": "2026-12-14T00:38:22Z",
-      "id": 1495643450
     },
     "Qu3ryonline/native-instruments-the-mouth": {
       "star": 427,
@@ -1305238,16 +1304420,6 @@
       "created_at": "2026-12-13T19:22:11Z",
       "id": 1495411418
     },
-    "RamirezGalina44/redgiant-vfx-primatte-keyer": {
-      "star": 428,
-      "created_at": "2026-12-14T00:43:25Z",
-      "id": 1495647049
-    },
-    "Paulasanchez571/spitfire-audio-eric-whitacre-choir": {
-      "star": 428,
-      "created_at": "2026-12-14T00:14:40Z",
-      "id": 1495627163
-    },
     "martins9429/eve-ng": {
       "star": 433,
       "created_at": "2026-12-13T19:13:58Z",
@@ -1305263,45 +1304435,10 @@
       "created_at": "2026-12-14T00:17:51Z",
       "id": 1495629543
     },
-    "proxy-light-12/autodesk-lustre-2026": {
-      "star": 433,
-      "created_at": "2026-12-14T00:16:18Z",
-      "id": 1495628373
-    },
-    "devsmallbuild/notch": {
-      "star": 433,
-      "created_at": "2026-12-13T03:40:00Z",
-      "id": 1494602975
-    },
     "lustewart/plogue-bidule": {
       "star": 433,
       "created_at": "2026-12-14T00:14:37Z",
       "id": 1495627123
-    },
-    "jing-carvalho110/pulseview-sigrok": {
-      "star": 433,
-      "created_at": "2026-12-13T15:13:53Z",
-      "id": 1495166655
-    },
-    "chengpereira17/topcon-magnet-field": {
-      "star": 433,
-      "created_at": "2026-12-13T18:21:28Z",
-      "id": 1495357114
-    },
-    "RadhaAzevedo/orchestral-tools-sine-player": {
-      "star": 434,
-      "created_at": "2026-12-14T00:27:47Z",
-      "id": 1495636292
-    },
-    "lightwoodstack38/blackmagic-fairlight-console-19": {
-      "star": 434,
-      "created_at": "2026-12-14T00:30:44Z",
-      "id": 1495638160
-    },
-    "smallteam9/msab-xry": {
-      "star": 434,
-      "created_at": "2026-12-13T18:42:08Z",
-      "id": 1495376103
     },
     "V1ncent1998/native-instruments-replika-xt": {
       "star": 434,
@@ -1305323,35 +1304460,15 @@
       "created_at": "2026-12-14T00:13:14Z",
       "id": 1495626174
     },
-    "slowloudsnow20/pixologic-zbrush-2025": {
-      "star": 436,
-      "created_at": "2026-12-14T00:17:41Z",
-      "id": 1495629429
-    },
     "Haruhi764/SaturnCAD-Skill": {
       "star": 420,
       "created_at": "2026-11-19T13:54:57Z",
       "id": 1464213796
     },
-    "Obinnaye03/anaconda-navigator-2024": {
-      "star": 443,
-      "created_at": "2026-12-14T00:21:10Z",
-      "id": 1495631862
-    },
     "Fernandob1985/micro": {
       "star": 414,
       "created_at": "2026-12-13T14:00:26Z",
       "id": 1495091019
-    },
-    "roman-ozkan01/redgiant-magic-bullet-film": {
-      "star": 440,
-      "created_at": "2026-12-14T00:18:40Z",
-      "id": 1495630143
-    },
-    "Sofwi/autodesk-artcam-2026": {
-      "star": 420,
-      "created_at": "2026-12-14T00:21:00Z",
-      "id": 1495631741
     },
     "jjcremmers/PyFEM": {
       "star": 402,
@@ -1305362,11 +1304479,6 @@
       "star": 417,
       "created_at": "2026-12-14T00:19:27Z",
       "id": 1495630643
-    },
-    "sandfreeapp/analog-obsession-ldc": {
-      "star": 451,
-      "created_at": "2026-12-14T00:27:56Z",
-      "id": 1495636395
     },
     "perfree/deskglaze": {
       "star": 451,
@@ -1305393,11 +1304505,6 @@
       "created_at": "2026-12-14T00:26:52Z",
       "id": 1495635681
     },
-    "Kojoteam48/seequent-leapfrog-geo": {
-      "star": 431,
-      "created_at": "2026-12-13T18:46:40Z",
-      "id": 1495380240
-    },
     "Lebedev2005/waves-l2-ultramaximizer": {
       "star": 431,
       "created_at": "2026-12-14T00:34:53Z",
@@ -1305408,60 +1304515,15 @@
       "created_at": "2026-12-14T00:14:53Z",
       "id": 1495627341
     },
-    "chukwudi5154/miktex": {
-      "star": 431,
-      "created_at": "2026-12-13T03:16:49Z",
-      "id": 1494588808
-    },
     "valeryz1998/waves-cla-epic": {
       "star": 431,
       "created_at": "2026-12-14T00:16:22Z",
       "id": 1495628427
     },
-    "Labsandwhite66/tal-u-no-lx": {
-      "star": 431,
-      "created_at": "2026-12-14T00:33:18Z",
-      "id": 1495639844
-    },
-    "Devzhu1987/siemens-wincc": {
-      "star": 431,
-      "created_at": "2026-12-13T14:07:29Z",
-      "id": 1495098159
-    },
-    "CoolOnline2008/delftship": {
-      "star": 431,
-      "created_at": "2026-12-13T04:07:11Z",
-      "id": 1494619522
-    },
-    "clarkomkar/tortoisesvn": {
-      "star": 431,
-      "created_at": "2026-12-13T15:01:49Z",
-      "id": 1495154467
-    },
     "True-works/native-instruments-the-finger": {
       "star": 431,
       "created_at": "2026-12-14T00:16:17Z",
       "id": 1495628366
-    },
-    "bearproxy295/hxd": {
-      "star": 424,
-      "created_at": "2026-12-13T15:32:36Z",
-      "id": 1495186601
-    },
-    "sophiapro20/plogue-aria-engine": {
-      "star": 424,
-      "created_at": "2026-12-14T00:31:34Z",
-      "id": 1495638680
-    },
-    "Owl-rock2006/unfiltered-audio-lion": {
-      "star": 424,
-      "created_at": "2026-12-14T00:33:29Z",
-      "id": 1495640007
-    },
-    "John-hoang18/lyx": {
-      "star": 424,
-      "created_at": "2026-12-13T03:33:54Z",
-      "id": 1494599381
     },
     "aydinomar75/brainworx-bx-console-n": {
       "star": 424,
@@ -1305473,50 +1304535,15 @@
       "created_at": "2026-12-14T00:34:02Z",
       "id": 1495640387
     },
-    "Junshukla78/golaem-crowd": {
-      "star": 425,
-      "created_at": "2026-12-13T16:40:29Z",
-      "id": 1495258099
-    },
-    "annafeng09/fontographer": {
-      "star": 425,
-      "created_at": "2026-12-13T11:06:34Z",
-      "id": 1494925897
-    },
-    "Liangpavel/native-instruments-vc-160": {
-      "star": 425,
-      "created_at": "2026-12-14T00:20:59Z",
-      "id": 1495631734
-    },
     "debram1999/jmp-pro": {
       "star": 437,
       "created_at": "2026-12-13T04:00:18Z",
       "id": 1494615313
     },
-    "Calmeida2008/eviews": {
-      "star": 437,
-      "created_at": "2026-12-13T03:07:13Z",
-      "id": 1494582940
-    },
     "arjunp2001/tortoisehg": {
       "star": 437,
       "created_at": "2026-12-13T04:21:44Z",
       "id": 1494628820
-    },
-    "MaheshRibeiro65/audiobro-modern-scoring-strings": {
-      "star": 437,
-      "created_at": "2026-12-14T00:13:23Z",
-      "id": 1495626283
-    },
-    "maszymanski12/rob-papen-sub-boombass-3": {
-      "star": 437,
-      "created_at": "2026-12-14T00:26:16Z",
-      "id": 1495635267
-    },
-    "softcachepatch/x-ways-forensics": {
-      "star": 427,
-      "created_at": "2026-12-13T20:19:35Z",
-      "id": 1495459547
     },
     "Dorothybansal70/fontmake": {
       "star": 427,
@@ -1305543,20 +1304570,10 @@
       "created_at": "2026-12-13T02:53:06Z",
       "id": 1494574645
     },
-    "OksanaZhou09/dassault-catia-v6-2024": {
-      "star": 427,
-      "created_at": "2026-12-14T00:35:17Z",
-      "id": 1495641277
-    },
     "Idesouth/slate-digital-virtual-mix-rack": {
       "star": 427,
       "created_at": "2026-12-13T14:54:18Z",
       "id": 1495146815
-    },
-    "brucesite/brainworx-bx-oberhausen": {
-      "star": 428,
-      "created_at": "2026-12-13T03:47:37Z",
-      "id": 1494607615
     },
     "t3amch/ptc-windchill-13": {
       "star": 428,
@@ -1305573,11 +1304590,6 @@
       "created_at": "2026-12-14T00:24:05Z",
       "id": 1495633878
     },
-    "snowwood1991/performance-samples-fluid-shorts": {
-      "star": 428,
-      "created_at": "2026-12-14T00:28:49Z",
-      "id": 1495636927
-    },
     "nair6763/rob-papen-predator-3": {
       "star": 428,
       "created_at": "2026-12-14T00:17:49Z",
@@ -1305593,40 +1304605,10 @@
       "created_at": "2026-12-14T00:17:32Z",
       "id": 1495629313
     },
-    "Old-tech-fire/reason-studios-reason-13": {
-      "star": 433,
-      "created_at": "2026-12-14T00:25:57Z",
-      "id": 1495635067
-    },
-    "richard7138/luxion-keyshot-pro-2024": {
-      "star": 433,
-      "created_at": "2026-12-14T00:25:55Z",
-      "id": 1495635054
-    },
-    "Riverideowl/fuse-audio-labs-vpre-376": {
-      "star": 433,
-      "created_at": "2026-12-14T00:38:12Z",
-      "id": 1495643326
-    },
-    "Emiliojiang/wolfram-system-modeler": {
-      "star": 433,
-      "created_at": "2026-12-13T15:23:50Z",
-      "id": 1495177153
-    },
     "korkmaznaveen32/autodesk-powershape-2026": {
       "star": 433,
       "created_at": "2026-12-14T00:38:59Z",
       "id": 1495643899
-    },
-    "jagdishh85/gromacs": {
-      "star": 434,
-      "created_at": "2026-12-13T04:37:57Z",
-      "id": 1494638794
-    },
-    "owllogicsoft/redgiant-vfx-chromatic-displacement": {
-      "star": 434,
-      "created_at": "2026-12-14T00:11:42Z",
-      "id": 1495625142
     },
     "scriptpatch717/east-west-hollywood-winds-gold": {
       "star": 434,
@@ -1305648,45 +1304630,10 @@
       "created_at": "2026-12-14T00:26:30Z",
       "id": 1495635431
     },
-    "madhavho07/devious-machines-pitch-monster": {
-      "star": 436,
-      "created_at": "2026-12-14T00:35:48Z",
-      "id": 1495641624
-    },
-    "Sophiadong1993/cinesamples-cinestrings": {
-      "star": 436,
-      "created_at": "2026-12-14T00:32:15Z",
-      "id": 1495639143
-    },
-    "Bestpixel3802/pixar-tractor": {
-      "star": 422,
-      "created_at": "2026-12-13T02:33:20Z",
-      "id": 1494562518
-    },
-    "nandiniherrera/analog-obsession-brit-4k": {
-      "star": 422,
-      "created_at": "2026-12-14T00:16:31Z",
-      "id": 1495628546
-    },
-    "Austinromero1992/ayon": {
-      "star": 422,
-      "created_at": "2026-12-13T18:42:25Z",
-      "id": 1495376384
-    },
     "simsekmason/east-west-voices-of-opera": {
       "star": 442,
       "created_at": "2026-12-14T00:28:34Z",
       "id": 1495636779
-    },
-    "khanhcole/slate-digital-fg-x": {
-      "star": 442,
-      "created_at": "2026-12-13T15:52:04Z",
-      "id": 1495207716
-    },
-    "patchgrey235/jetbrains-datalore-desktop": {
-      "star": 414,
-      "created_at": "2026-12-14T00:29:56Z",
-      "id": 1495637626
     },
     "Petrov-victoria/tal-mod": {
       "star": 439,
@@ -1305698,16 +1304645,6 @@
       "created_at": "2026-12-14T00:16:29Z",
       "id": 1495628519
     },
-    "Net-firE-black/blackmagic-ultrastudio-4k-mini-setup": {
-      "star": 439,
-      "created_at": "2026-12-14T00:25:08Z",
-      "id": 1495634588
-    },
-    "HallSelim53/bentley-openroads": {
-      "star": 420,
-      "created_at": "2026-12-13T02:37:27Z",
-      "id": 1494564996
-    },
     "Yourkaikai/Melos": {
       "star": 402,
       "created_at": "2026-12-04T09:00:00Z",
@@ -1305717,16 +1304654,6 @@
       "star": 402,
       "created_at": "2026-12-19T16:39:24Z",
       "id": 1503467925
-    },
-    "fluxseagood86/slate-digital-verbsuite-classics": {
-      "star": 419,
-      "created_at": "2026-12-13T02:25:04Z",
-      "id": 1494557797
-    },
-    "pandeyhieu/autodesk-moldflow-adviser-2026": {
-      "star": 419,
-      "created_at": "2026-12-14T00:19:01Z",
-      "id": 1495630344
     },
     "romerogabriel6/klevgrand-knorr-bass": {
       "star": 419,
@@ -1305753,16 +1304680,6 @@
       "created_at": "2026-12-14T00:17:00Z",
       "id": 1495628906
     },
-    "paulacooper3/performance-samples-oceania": {
-      "star": 430,
-      "created_at": "2026-12-14T00:20:10Z",
-      "id": 1495631160
-    },
-    "Lataagarwal98/siemens-simcenter-star-ccm-plus": {
-      "star": 430,
-      "created_at": "2026-12-14T00:20:16Z",
-      "id": 1495631251
-    },
     "thembab1999/heavyocity-mosaic-keys": {
       "star": 430,
       "created_at": "2026-12-14T00:16:29Z",
@@ -1305772,16 +1304689,6 @@
       "star": 430,
       "created_at": "2026-12-14T00:19:19Z",
       "id": 1495630562
-    },
-    "querybestcool/tal-noisemaker": {
-      "star": 430,
-      "created_at": "2026-12-14T00:15:43Z",
-      "id": 1495627935
-    },
-    "Realdesign2004/waves-vitamin-sonic-enhancer": {
-      "star": 430,
-      "created_at": "2026-12-14T00:16:24Z",
-      "id": 1495628464
     },
     "Ekaterinayoung/elektron-transfer": {
       "star": 430,
@@ -1305793,20 +1304700,10 @@
       "created_at": "2026-12-14T00:11:45Z",
       "id": 1495625192
     },
-    "app-green-stone1998/vector-canalyzer": {
-      "star": 431,
-      "created_at": "2026-12-13T18:43:58Z",
-      "id": 1495377752
-    },
     "Real-online92/aescripts-pastiche": {
       "star": 431,
       "created_at": "2026-12-14T00:35:32Z",
       "id": 1495641460
-    },
-    "jordansurya71/uad-fairchild-670": {
-      "star": 431,
-      "created_at": "2026-12-13T18:46:42Z",
-      "id": 1495380273
     },
     "ColeEkaterina1986/mremoteng": {
       "star": 431,
@@ -1305817,26 +1304714,6 @@
       "star": 431,
       "created_at": "2026-12-14T00:15:57Z",
       "id": 1495628110
-    },
-    "tolgashukla80/orchestral-tools-berlin-percussion": {
-      "star": 431,
-      "created_at": "2026-12-14T00:37:35Z",
-      "id": 1495642883
-    },
-    "lucassoluti0ns/frida": {
-      "star": 431,
-      "created_at": "2026-12-13T19:06:28Z",
-      "id": 1495397576
-    },
-    "ozkananand75/east-west-hollywood-percussion-gold": {
-      "star": 431,
-      "created_at": "2026-12-14T00:25:51Z",
-      "id": 1495635015
-    },
-    "harishgutierrez1/science-d-visions-3dequalizer": {
-      "star": 431,
-      "created_at": "2026-12-13T03:48:13Z",
-      "id": 1494607967
     },
     "morales815/madrona-labs-virta": {
       "star": 424,
@@ -1305858,21 +1304735,6 @@
       "created_at": "2026-12-14T00:22:41Z",
       "id": 1495632898
     },
-    "bozkurtibrahim/high-logic-font-creator": {
-      "star": 425,
-      "created_at": "2026-12-13T15:25:55Z",
-      "id": 1495179544
-    },
-    "jieherrera/ekahau-site-survey": {
-      "star": 428,
-      "created_at": "2026-12-13T15:21:29Z",
-      "id": 1495174550
-    },
-    "mehmetpeng/image-line-gross-beat": {
-      "star": 428,
-      "created_at": "2026-12-14T00:16:24Z",
-      "id": 1495628451
-    },
     "kusumajoaquin/8dio-adagio-violins": {
       "star": 437,
       "created_at": "2026-12-14T00:11:42Z",
@@ -1305883,75 +1304745,25 @@
       "created_at": "2026-12-14T00:34:19Z",
       "id": 1495640599
     },
-    "mo0n-patch/waves-cla-mix-hub": {
-      "star": 437,
-      "created_at": "2026-12-14T00:37:07Z",
-      "id": 1495642528
-    },
-    "M4slan/heavyocity-novo-modern-strings": {
-      "star": 437,
-      "created_at": "2026-12-14T00:37:02Z",
-      "id": 1495642468
-    },
     "weifuwan/yak-ops": {
       "star": 426,
       "created_at": "2026-07-22T06:45:25Z",
       "id": 1308480540
-    },
-    "Sototimur/native-instruments-vc-2a": {
-      "star": 426,
-      "created_at": "2026-12-14T00:22:39Z",
-      "id": 1495632874
-    },
-    "lindasanders8307/foundry-modo-17": {
-      "star": 433,
-      "created_at": "2026-12-14T00:12:17Z",
-      "id": 1495625537
-    },
-    "alejandroazevedo2007/ecamm-live": {
-      "star": 432,
-      "created_at": "2026-12-13T11:07:44Z",
-      "id": 1494926887
-    },
-    "tran-nitin/autodesk-bifrost-2026": {
-      "star": 432,
-      "created_at": "2026-12-14T00:31:32Z",
-      "id": 1495638661
     },
     "Tarun-cook/foundry-katana-7": {
       "star": 432,
       "created_at": "2026-12-14T00:33:25Z",
       "id": 1495639944
     },
-    "Sundeepslow/softube-weiss-maximizer": {
-      "star": 432,
-      "created_at": "2026-12-14T00:31:00Z",
-      "id": 1495638345
-    },
-    "ShirleyRomanov37/autodesk-nastran-in-cad-2026": {
-      "star": 432,
-      "created_at": "2026-12-14T00:11:46Z",
-      "id": 1495625200
-    },
     "perryirina/klevgrand-squaad": {
       "star": 432,
       "created_at": "2026-12-14T00:17:41Z",
       "id": 1495629426
     },
-    "Chinedug2008/picoscope-7": {
-      "star": 432,
-      "created_at": "2026-12-13T02:54:26Z",
-      "id": 1494575452
-    },
     "Proxycraft116/baby-audio-transit-2": {
       "star": 436,
       "created_at": "2026-12-14T00:13:14Z",
       "id": 1495626171
-    },
-    "st4rrepo/quest-toad-data-point-5": {
-      "star": 436,
-      "created_at": "2026-12-14T00:38:05Z",
-      "id": 1495643248
     },
     "ushaallen/embarcadero-rad-studio-11": {
       "star": 436,
@@ -1305963,11 +1304775,6 @@
       "created_at": "2026-12-14T00:31:33Z",
       "id": 1495638672
     },
-    "studiohillhawk05/klevgrand-faffner": {
-      "star": 435,
-      "created_at": "2026-12-14T00:29:26Z",
-      "id": 1495637306
-    },
     "link-cli09/autodesk-motionbuilder-2026": {
       "star": 435,
       "created_at": "2026-12-14T00:13:52Z",
@@ -1305978,30 +1304785,10 @@
       "created_at": "2026-12-13T20:19:33Z",
       "id": 1495459515
     },
-    "Hillblackide95/the-pixel-farm-pftrack": {
-      "star": 434,
-      "created_at": "2026-12-13T04:29:38Z",
-      "id": 1494633820
-    },
     "sundeepcool16/kilohearts-phase-plant-2": {
       "star": 434,
       "created_at": "2026-12-14T00:21:21Z",
       "id": 1495631992
-    },
-    "nitinnikolaev945/chaos-vantage-2": {
-      "star": 434,
-      "created_at": "2026-12-14T00:39:10Z",
-      "id": 1495644061
-    },
-    "jacquelinegonzalez09/siemens-solid-edge": {
-      "star": 434,
-      "created_at": "2026-12-13T01:32:14Z",
-      "id": 1494526588
-    },
-    "kavyaworks12/insydium-x-particles": {
-      "star": 422,
-      "created_at": "2026-12-13T16:40:52Z",
-      "id": 1495258534
     },
     "liangdouglas4432/vir2-electri6ity": {
       "star": 422,
@@ -1306018,20 +1304805,10 @@
       "created_at": "2026-12-14T00:13:21Z",
       "id": 1495626254
     },
-    "goeljoaquin/vmd": {
-      "star": 439,
-      "created_at": "2026-12-13T03:01:42Z",
-      "id": 1494579793
-    },
     "trivedinatalie/spitfire-audio-ola": {
       "star": 439,
       "created_at": "2026-12-14T00:38:52Z",
       "id": 1495643817
-    },
-    "fedorsystems1987/fiji-imagej": {
-      "star": 419,
-      "created_at": "2026-12-13T14:37:26Z",
-      "id": 1495129393
     },
     "everettjf/MachOExplorer": {
       "star": 631,
@@ -1306053,26 +1304830,6 @@
       "created_at": "2026-12-14T00:24:40Z",
       "id": 1495634297
     },
-    "ibrahimbelyaev1985/movie-magic-budgeting": {
-      "star": 431,
-      "created_at": "2026-12-13T04:31:04Z",
-      "id": 1494634678
-    },
-    "priyajindal02/denise-audio-dragon-fire-2": {
-      "star": 431,
-      "created_at": "2026-12-14T00:19:27Z",
-      "id": 1495630652
-    },
-    "tiwa1997/sidefx-houdini-fx-20-5": {
-      "star": 430,
-      "created_at": "2026-12-14T00:19:33Z",
-      "id": 1495630720
-    },
-    "Lnguyen54/audiothing-miniverse": {
-      "star": 430,
-      "created_at": "2026-12-14T00:31:46Z",
-      "id": 1495638804
-    },
     "soft-lab-works/dassault-abaqus-explicit-2024": {
       "star": 430,
       "created_at": "2026-12-14T00:13:26Z",
@@ -1306082,16 +1304839,6 @@
       "star": 430,
       "created_at": "2026-12-17T07:39:41Z",
       "id": 1500324459
-    },
-    "Parkertimur1999/cinesamples-piano-in-blue": {
-      "star": 430,
-      "created_at": "2026-12-14T00:30:57Z",
-      "id": 1495638309
-    },
-    "redsnow587/arturia-filter-mini": {
-      "star": 430,
-      "created_at": "2026-12-14T00:39:32Z",
-      "id": 1495644270
     },
     "newrain1997/redgate-sql-monitor-12": {
       "star": 430,
@@ -1306103,20 +1304850,10 @@
       "created_at": "2026-12-14T00:38:17Z",
       "id": 1495643381
     },
-    "liangworks/fuse-audio-labs-vcl-515": {
-      "star": 430,
-      "created_at": "2026-12-14T00:23:31Z",
-      "id": 1495633522
-    },
     "kumarguo7595/ansys-ls-dyna-2024-r2": {
       "star": 430,
       "created_at": "2026-12-14T00:38:42Z",
       "id": 1495643694
-    },
-    "emiliobanerjee/vizrt-viz-artist": {
-      "star": 424,
-      "created_at": "2026-12-13T15:05:44Z",
-      "id": 1495158306
     },
     "bearplus321/fossil": {
       "star": 424,
@@ -1306128,25 +1304865,10 @@
       "created_at": "2026-12-14T00:13:24Z",
       "id": 1495626296
     },
-    "margaret-net4085/native-instruments-supercharger": {
-      "star": 423,
-      "created_at": "2026-12-14T00:17:53Z",
-      "id": 1495629573
-    },
-    "Eastbearbird6285/hex-rays-ida-pro": {
-      "star": 437,
-      "created_at": "2026-12-13T02:15:13Z",
-      "id": 1494551670
-    },
     "Ann4227/ampl": {
       "star": 437,
       "created_at": "2026-12-13T02:14:01Z",
       "id": 1494550951
-    },
-    "Vargascharles87/jetbrains-fleet-1-30": {
-      "star": 437,
-      "created_at": "2026-12-14T00:19:09Z",
-      "id": 1495630451
     },
     "SandTech1994/impact-soundworks-pacific-ethereal": {
       "star": 435,
@@ -1306163,30 +1304885,10 @@
       "created_at": "2026-12-14T00:36:22Z",
       "id": 1495642029
     },
-    "Ssokol0v04/rob-papen-rp-amod": {
-      "star": 432,
-      "created_at": "2026-12-14T00:13:14Z",
-      "id": 1495626167
-    },
     "b4gusw2000/etc-eos-family": {
       "star": 432,
       "created_at": "2026-12-13T15:11:00Z",
       "id": 1495163735
-    },
-    "Billysheikh/mastercam": {
-      "star": 432,
-      "created_at": "2026-12-13T19:23:36Z",
-      "id": 1495412742
-    },
-    "bettycosta/superslicer": {
-      "star": 432,
-      "created_at": "2026-12-13T02:43:12Z",
-      "id": 1494568457
-    },
-    "emilymedia/slate-digital-virtual-console-collection": {
-      "star": 439,
-      "created_at": "2026-12-13T01:21:27Z",
-      "id": 1494520626
     },
     "Querfaj/altair-hyperview-2024": {
       "star": 439,
@@ -1306198,16 +1304900,6 @@
       "created_at": "2026-12-14T00:19:41Z",
       "id": 1495630828
     },
-    "GustavoDing/kaleidoscope": {
-      "star": 439,
-      "created_at": "2026-12-13T04:46:39Z",
-      "id": 1494644212
-    },
-    "KilicThanh/redgiant-pluraleyes-4": {
-      "star": 439,
-      "created_at": "2026-12-14T00:32:45Z",
-      "id": 1495639475
-    },
     "raqueljoshi/altair-inspire-2024": {
       "star": 439,
       "created_at": "2026-12-14T00:19:47Z",
@@ -1306217,11 +1304909,6 @@
       "star": 439,
       "created_at": "2026-12-13T03:30:47Z",
       "id": 1494597499
-    },
-    "Deploy-north1985/realflow": {
-      "star": 439,
-      "created_at": "2026-12-13T02:14:39Z",
-      "id": 1494551377
     },
     "DhruvBui04/statgraphics": {
       "star": 439,
@@ -1306243,16 +1304930,6 @@
       "created_at": "2026-12-14T00:34:41Z",
       "id": 1495640840
     },
-    "DanielleLab02/tekla-structures": {
-      "star": 439,
-      "created_at": "2026-12-13T03:47:38Z",
-      "id": 1494607624
-    },
-    "pamelakusuma02/native-instruments-prism": {
-      "star": 439,
-      "created_at": "2026-12-14T00:14:50Z",
-      "id": 1495627299
-    },
     "ninozen/hexo-theme-A4": {
       "star": 599,
       "created_at": "2023-04-14T08:29:49Z",
@@ -1306267,11 +1304944,6 @@
       "star": 450,
       "created_at": "2026-12-14T00:38:41Z",
       "id": 1495643687
-    },
-    "CopperJaguar/voicechanger": {
-      "star": 469,
-      "created_at": "2026-06-10T13:25:41Z",
-      "id": 1265109880
     },
     "Aevella/polaris-local-first": {
       "star": 400,
@@ -1306303,60 +1304975,10 @@
       "created_at": "2026-12-14T00:21:37Z",
       "id": 1495632164
     },
-    "proxydesign50/softube-trident-a-range": {
-      "star": 430,
-      "created_at": "2026-12-14T00:39:49Z",
-      "id": 1495644469
-    },
     "SnehaCosta/orchestral-tools-berlin-brass": {
       "star": 430,
       "created_at": "2026-12-14T00:28:55Z",
       "id": 1495636989
-    },
-    "tiwariphilip52/sidefx-houdini-education": {
-      "star": 429,
-      "created_at": "2026-12-14T00:13:23Z",
-      "id": 1495626279
-    },
-    "Tusharshah58/8dio-century-strings": {
-      "star": 429,
-      "created_at": "2026-12-14T00:39:10Z",
-      "id": 1495644063
-    },
-    "Firecommithawk07/vensim": {
-      "star": 429,
-      "created_at": "2026-12-13T03:52:23Z",
-      "id": 1494610505
-    },
-    "Nikolayworks668/impact-soundworks-shreddage-3-abyss": {
-      "star": 429,
-      "created_at": "2026-12-14T00:21:33Z",
-      "id": 1495632116
-    },
-    "birdmedia03/gurobi-optimizer": {
-      "star": 429,
-      "created_at": "2026-12-13T05:08:38Z",
-      "id": 1494658233
-    },
-    "pankajsanchez81/garritan-stradivari-solo-violin": {
-      "star": 432,
-      "created_at": "2026-12-14T00:21:55Z",
-      "id": 1495632351
-    },
-    "RaulPeng62/u-he-protoverb": {
-      "star": 432,
-      "created_at": "2026-12-14T00:22:18Z",
-      "id": 1495632632
-    },
-    "Idelongbit557/wavemetrics-igor-pro": {
-      "star": 432,
-      "created_at": "2026-12-13T02:03:36Z",
-      "id": 1494544854
-    },
-    "glebsystems7922/renesas-e2-studio": {
-      "star": 432,
-      "created_at": "2026-12-13T14:31:21Z",
-      "id": 1495123171
     },
     "barbarasimmons/cherry-audio-voltage-modular": {
       "star": 432,
@@ -1306378,20 +1305000,10 @@
       "created_at": "2026-12-14T00:28:18Z",
       "id": 1495636621
     },
-    "sorlov91/image-line-poizone": {
-      "star": 441,
-      "created_at": "2026-12-14T00:29:31Z",
-      "id": 1495637339
-    },
     "RossThanh/tracktion-novum": {
       "star": 439,
       "created_at": "2026-12-14T00:29:21Z",
       "id": 1495637253
-    },
-    "Ushakaya3051/autodesk-arnold-renderer": {
-      "star": 438,
-      "created_at": "2026-12-14T00:33:02Z",
-      "id": 1495639656
     },
     "samynhn/LiteCa": {
       "star": 416,
@@ -1306460,11 +1305072,6 @@
       "created_at": "2026-12-13T04:15:17Z",
       "id": 1494624656
     },
-    "southstudio02/spitfire-audio-studio-brass": {
-      "star": 429,
-      "created_at": "2026-12-14T00:28:50Z",
-      "id": 1495636934
-    },
     "sunbharat/mathworks-simulink-2024b": {
       "star": 429,
       "created_at": "2026-12-14T00:43:29Z",
@@ -1306474,11 +1305081,6 @@
       "star": 429,
       "created_at": "2026-12-13T14:59:38Z",
       "id": 1495152195
-    },
-    "Sunshane773/antares-articulator": {
-      "star": 423,
-      "created_at": "2026-12-14T00:29:22Z",
-      "id": 1495637265
     },
     "liangs53/wolfram-alpha-notebook-edition": {
       "star": 432,
@@ -1306490,25 +1305092,10 @@
       "created_at": "2026-12-14T00:39:11Z",
       "id": 1495644069
     },
-    "dangmarilyn59/aveva-system-platform": {
-      "star": 432,
-      "created_at": "2026-12-13T18:31:53Z",
-      "id": 1495366608
-    },
     "quietshellbit89/waves-infected-mushroom-pusher": {
       "star": 432,
       "created_at": "2026-12-14T00:21:45Z",
       "id": 1495632233
-    },
-    "ivanvasiliev3173/qgis": {
-      "star": 435,
-      "created_at": "2026-12-13T15:07:07Z",
-      "id": 1495159721
-    },
-    "ansari-shirley/foundry-hieroplayer": {
-      "star": 435,
-      "created_at": "2026-12-13T14:36:32Z",
-      "id": 1495128450
     },
     "Sea-warm02/videocopilot-optical-flares": {
       "star": 435,
@@ -1306535,70 +1305122,25 @@
       "created_at": "2026-12-09T03:40:45Z",
       "id": 1489341166
     },
-    "parkeromkar1/tal-togu-vocoder": {
-      "star": 426,
-      "created_at": "2026-12-14T00:29:05Z",
-      "id": 1495637103
-    },
-    "Nehahamilton/waves-abbey-road-saturator": {
-      "star": 426,
-      "created_at": "2026-12-14T00:35:29Z",
-      "id": 1495641413
-    },
-    "Amj0nes/colorfront-transkoder": {
-      "star": 429,
-      "created_at": "2026-12-13T04:02:42Z",
-      "id": 1494616743
-    },
     "Silas-02/refined-antigravity": {
       "star": 446,
       "created_at": "2026-06-23T09:17:30Z",
       "id": 1277882963
-    },
-    "Ding-megan2004/soundtoys-decapitator": {
-      "star": 441,
-      "created_at": "2026-12-13T04:09:58Z",
-      "id": 1494621175
-    },
-    "rajivsolutions/impact-soundworks-shreddage-3-stratus": {
-      "star": 441,
-      "created_at": "2026-12-14T00:29:55Z",
-      "id": 1495637611
     },
     "Nodesystems9/image-line-harmless": {
       "star": 438,
       "created_at": "2026-12-14T00:13:21Z",
       "id": 1495626260
     },
-    "ning-trivedi/audio-imperia-jaeger": {
-      "star": 438,
-      "created_at": "2026-12-14T00:32:44Z",
-      "id": 1495639458
-    },
     "Kirillkulkarni/dassault-draftsight-2024": {
       "star": 438,
       "created_at": "2026-12-14T00:11:44Z",
       "id": 1495625178
     },
-    "Stack-build-1997/dassault-simulia-powerflow-2024": {
-      "star": 438,
-      "created_at": "2026-12-14T00:15:02Z",
-      "id": 1495627444
-    },
     "Mahmoudli1999/native-instruments-rc-24": {
       "star": 438,
       "created_at": "2026-12-14T00:25:45Z",
       "id": 1495634945
-    },
-    "OpenCraftLogic/east-west-stormdrum-3": {
-      "star": 435,
-      "created_at": "2026-12-14T00:23:56Z",
-      "id": 1495633789
-    },
-    "StackByteSea85/initial-audio-slice-eq": {
-      "star": 435,
-      "created_at": "2026-12-14T00:36:57Z",
-      "id": 1495642417
     },
     "Stardata986/ansys-maxwell-2024-r2": {
       "star": 435,
@@ -1306614,11 +1305156,6 @@
       "star": 421,
       "created_at": "2026-12-13T04:38:03Z",
       "id": 1494638854
-    },
-    "galinabell/world-machine": {
-      "star": 421,
-      "created_at": "2026-12-13T14:28:50Z",
-      "id": 1495120580
     },
     "joranemla/tailremote": {
       "star": 461,
@@ -1306640,11 +1305177,6 @@
       "created_at": "2026-12-14T00:24:57Z",
       "id": 1495634461
     },
-    "Hverma60/panic-nova": {
-      "star": 426,
-      "created_at": "2026-12-13T02:46:11Z",
-      "id": 1494570446
-    },
     "kimberly-shukla-9/klevgrand-brusfri": {
       "star": 426,
       "created_at": "2026-12-14T00:19:21Z",
@@ -1306660,35 +1305192,15 @@
       "created_at": "2026-12-14T00:14:34Z",
       "id": 1495627084
     },
-    "rain-w4rm-code87/foundry-flix-7": {
-      "star": 426,
-      "created_at": "2026-12-14T00:30:53Z",
-      "id": 1495638250
-    },
     "firehillsnow/strongdm": {
       "star": 441,
       "created_at": "2026-12-13T14:11:29Z",
       "id": 1495102372
     },
-    "sameerozdemir/u-he-triple-cheese": {
-      "star": 441,
-      "created_at": "2026-12-14T00:23:43Z",
-      "id": 1495633654
-    },
     "StudioFast5/steinberg-retrologue-2": {
       "star": 441,
       "created_at": "2026-12-14T00:19:34Z",
       "id": 1495630723
-    },
-    "pramodnet/luxion-keyshot-render": {
-      "star": 441,
-      "created_at": "2026-12-14T00:14:33Z",
-      "id": 1495627077
-    },
-    "joan-avci616/uad-neve-1073-preamp-eq": {
-      "star": 438,
-      "created_at": "2026-12-13T02:41:07Z",
-      "id": 1494567237
     },
     "snow-soft-82/spitfire-audio-bbcso-core": {
       "star": 438,
@@ -1306704,21 +1305216,6 @@
       "star": 441,
       "created_at": "2026-12-14T00:33:32Z",
       "id": 1495640039
-    },
-    "catherineonline1987/accountedge": {
-      "star": 441,
-      "created_at": "2026-12-13T14:16:39Z",
-      "id": 1495107624
-    },
-    "teixeiracharles1999/mathworks-matlab-2024b": {
-      "star": 438,
-      "created_at": "2026-12-14T00:30:04Z",
-      "id": 1495637710
-    },
-    "Okanwilliams08/tektronix-tekscope": {
-      "star": 438,
-      "created_at": "2026-12-13T19:10:09Z",
-      "id": 1495400814
     },
     "cachehighhub/mimolive": {
       "star": 438,
@@ -1306841,11 +1305338,6 @@
       "created_at": "2026-12-22T23:44:52Z",
       "id": 1507879504
     },
-    "hilloldstudio1995/honeyhive": {
-      "star": 425,
-      "created_at": "2026-12-22T22:59:01Z",
-      "id": 1507843029
-    },
     "Marthasoft11/promptlayer": {
       "star": 424,
       "created_at": "2026-12-22T23:32:42Z",
@@ -1306911,11 +1305403,6 @@
       "created_at": "2026-12-22T22:16:41Z",
       "id": 1507806427
     },
-    "kofingo6701/trulens": {
-      "star": 426,
-      "created_at": "2026-12-22T23:35:55Z",
-      "id": 1507872657
-    },
     "flymuxdotdev/suno2api-go": {
       "star": 408,
       "created_at": "2026-11-17T03:19:46Z",
@@ -1306970,11 +1305457,6 @@
       "star": 423,
       "created_at": "2026-12-22T23:36:58Z",
       "id": 1507873422
-    },
-    "daniel-ngo82/qdrant": {
-      "star": 422,
-      "created_at": "2026-12-22T23:43:26Z",
-      "id": 1507878425
     },
     "nodeloud87/marqo": {
       "star": 419,
@@ -1307072,11 +1305554,6 @@
       "star": 424,
       "created_at": "2026-12-22T23:44:20Z",
       "id": 1507879075
-    },
-    "North-hub32/confident-ai": {
-      "star": 424,
-      "created_at": "2026-12-22T22:52:23Z",
-      "id": 1507837283
     },
     "Logic4ppRed/smithery-ai": {
       "star": 420,
@@ -1307193,11 +1305670,6 @@
       "created_at": "2020-04-18T12:43:29Z",
       "id": 256751193
     },
-    "Querycomm1tdeploy/weave-wandb": {
-      "star": 431,
-      "created_at": "2026-12-22T23:32:32Z",
-      "id": 1507870045
-    },
     "Isabellaalekseev/reworkd": {
       "star": 425,
       "created_at": "2026-12-22T23:27:48Z",
@@ -1307313,11 +1305785,6 @@
       "created_at": "2026-12-22T22:44:35Z",
       "id": 1507830451
     },
-    "Patchdesign01/air-music-tech-boom": {
-      "star": 428,
-      "created_at": "2026-12-22T22:44:29Z",
-      "id": 1507830351
-    },
     "murphy7207/air-music-tech-strike-2": {
       "star": 425,
       "created_at": "2026-12-22T22:44:35Z",
@@ -1307378,11 +1305845,6 @@
       "created_at": "2026-12-22T23:45:30Z",
       "id": 1507879982
     },
-    "cesarmoore/liquid-sonics-illusion": {
-      "star": 426,
-      "created_at": "2026-12-22T23:37:41Z",
-      "id": 1507873987
-    },
     "cache-ide-quiet/steel-dev": {
       "star": 426,
       "created_at": "2026-12-22T23:21:03Z",
@@ -1307428,11 +1305890,6 @@
       "created_at": "2026-12-22T23:31:33Z",
       "id": 1507869254
     },
-    "disoto78/deepseek-cli": {
-      "star": 425,
-      "created_at": "2026-12-22T22:52:45Z",
-      "id": 1507837617
-    },
     "Cuongb79/plandex": {
       "star": 425,
       "created_at": "2026-12-22T23:39:19Z",
@@ -1307468,11 +1305925,6 @@
       "created_at": "2026-12-22T22:54:19Z",
       "id": 1507839028
     },
-    "nelson-justin/fabfilter-mixing-bundle": {
-      "star": 417,
-      "created_at": "2026-12-22T22:18:42Z",
-      "id": 1507808328
-    },
     "paohaijiao/jquick-pdf": {
       "star": 400,
       "created_at": "2025-06-21T14:47:50Z",
@@ -1307492,11 +1305944,6 @@
       "star": 400,
       "created_at": "2025-05-24T19:31:52Z",
       "id": 989766763
-    },
-    "Martha-dev-2745/griptape": {
-      "star": 420,
-      "created_at": "2026-12-22T22:58:18Z",
-      "id": 1507842418
     },
     "Avci-farai413/openrouter-sdk": {
       "star": 422,
@@ -1307573,11 +1306020,6 @@
       "created_at": "2026-12-22T22:48:51Z",
       "id": 1507834161
     },
-    "Gunes91/raycast-ai": {
-      "star": 426,
-      "created_at": "2026-12-22T23:24:47Z",
-      "id": 1507863975
-    },
     "Picsou-Finance/picsou-finance": {
       "star": 429,
       "created_at": "2026-03-26T19:24:59Z",
@@ -1307597,11 +1306039,6 @@
       "star": 423,
       "created_at": "2026-12-22T23:47:54Z",
       "id": 1507881787
-    },
-    "jerryansari1992/bolt-diy": {
-      "star": 433,
-      "created_at": "2026-12-22T22:50:13Z",
-      "id": 1507835289
     },
     "Akchopra65/gpt-engineer": {
       "star": 423,
@@ -1307689,11 +1306126,6 @@
       "created_at": "2026-12-22T22:58:39Z",
       "id": 1507842707
     },
-    "mergedataold/synapse-audio-dune-4": {
-      "star": 429,
-      "created_at": "2026-12-22T22:18:41Z",
-      "id": 1507808313
-    },
     "DeployNet552/privategpt": {
       "star": 424,
       "created_at": "2026-12-22T23:28:47Z",
@@ -1307708,11 +1306140,6 @@
       "star": 418,
       "created_at": "2026-12-22T23:21:01Z",
       "id": 1507860896
-    },
-    "dsanchez5682/rizom-lab-rizomuv": {
-      "star": 562,
-      "created_at": "2026-12-13T02:57:05Z",
-      "id": 1494576963
     },
     "antigluten/amgi": {
       "star": 403,
@@ -1307738,11 +1306165,6 @@
       "star": 428,
       "created_at": "2026-12-22T23:38:30Z",
       "id": 1507874587
-    },
-    "richardson-quang1987/uad-ampex-atr-102": {
-      "star": 554,
-      "created_at": "2026-12-13T18:21:17Z",
-      "id": 1495356951
     },
     "anomalyco/bloodshot": {
       "star": 3298,
@@ -1307796,11 +1306218,6 @@
       "created_at": "2026-12-25T23:54:20Z",
       "id": 1511927934
     },
-    "colekojo/slb-petrel": {
-      "star": 565,
-      "created_at": "2026-12-13T14:34:07Z",
-      "id": 1495126068
-    },
     "pattersontariq/vilabs-ravenscroft-275": {
       "star": 565,
       "created_at": "2026-12-14T00:18:12Z",
@@ -1307815,11 +1306232,6 @@
       "star": 565,
       "created_at": "2026-12-13T02:22:50Z",
       "id": 1494556431
-    },
-    "fastapp2003/thinkbox-deadline": {
-      "star": 551,
-      "created_at": "2026-12-13T04:42:12Z",
-      "id": 1494641524
     },
     "iplocate/ip-address-databases": {
       "star": 616,
@@ -1307876,30 +1306288,10 @@
       "created_at": "2026-10-09T06:08:07Z",
       "id": 1411374297
     },
-    "bharatt2002/uad-lexicon-224": {
-      "star": 568,
-      "created_at": "2026-12-13T14:00:19Z",
-      "id": 1495090891
-    },
-    "Rastogi66/tabprofile": {
-      "star": 565,
-      "created_at": "2026-12-13T18:57:30Z",
-      "id": 1495389808
-    },
     "lisastepanov/east-west-silk-world": {
       "star": 554,
       "created_at": "2026-12-14T00:32:53Z",
       "id": 1495639558
-    },
-    "noah-santos23/autodesk-shotgrid": {
-      "star": 554,
-      "created_at": "2026-12-14T00:24:22Z",
-      "id": 1495634093
-    },
-    "sandlakenode/audiothing-dials": {
-      "star": 557,
-      "created_at": "2026-12-14T00:32:01Z",
-      "id": 1495639010
     },
     "naledimoore/ansys-hfss-2024-r2": {
       "star": 557,
@@ -1308067,11 +1306459,6 @@
       "created_at": "2026-12-22T23:00:16Z",
       "id": 1507844111
     },
-    "jian-site/reveal-sound-spire": {
-      "star": 437,
-      "created_at": "2026-12-22T23:35:47Z",
-      "id": 1507872559
-    },
     "jonggul2/InstantGS": {
       "star": 413,
       "created_at": "2026-11-25T06:22:37Z",
@@ -1308087,11 +1306474,6 @@
       "created_at": "2026-12-22T23:22:58Z",
       "id": 1507862548
     },
-    "radhahughes3097/exponential-audio-symphony-3d": {
-      "star": 431,
-      "created_at": "2026-12-22T22:55:06Z",
-      "id": 1507839673
-    },
     "pillai35/valhalla-space-modulator": {
       "star": 417,
       "created_at": "2026-12-22T23:26:48Z",
@@ -1308102,35 +1306484,10 @@
       "created_at": "2026-12-22T23:01:33Z",
       "id": 1507845159
     },
-    "hendersonzhu08/sagemath": {
-      "star": 562,
-      "created_at": "2026-12-13T15:37:08Z",
-      "id": 1495191420
-    },
-    "jacquelinerocha24/manifold": {
-      "star": 567,
-      "created_at": "2026-12-13T04:15:42Z",
-      "id": 1494624971
-    },
-    "Thompsonjessica1995/cinesamples-cinewinds": {
-      "star": 554,
-      "created_at": "2026-12-14T00:11:45Z",
-      "id": 1495625184
-    },
-    "dangsarah/eventide-instant-phaser-mk-ii": {
-      "star": 554,
-      "created_at": "2026-12-13T02:35:17Z",
-      "id": 1494563690
-    },
     "jeffreysystems585/trimble-access": {
       "star": 557,
       "created_at": "2026-12-13T18:34:45Z",
       "id": 1495369225
-    },
-    "ralphsimmons/siemens-calibre": {
-      "star": 557,
-      "created_at": "2026-12-13T18:53:12Z",
-      "id": 1495386131
     },
     "tech-south-18/altair-hypermesh-2024": {
       "star": 559,
@@ -1308151,11 +1306508,6 @@
       "star": 428,
       "created_at": "2026-12-22T23:44:41Z",
       "id": 1507879334
-    },
-    "Hongrastogi39/u-he-uhbik-a": {
-      "star": 428,
-      "created_at": "2026-12-22T23:46:36Z",
-      "id": 1507880788
     },
     "cacheplus/waves-v-eq-3": {
       "star": 428,
@@ -1308216,21 +1306568,6 @@
       "star": 424,
       "created_at": "2026-12-22T23:21:05Z",
       "id": 1507860972
-    },
-    "Dzheng64/ik-multimedia-miroslav-philharmonik-2": {
-      "star": 424,
-      "created_at": "2026-12-22T22:59:52Z",
-      "id": 1507843784
-    },
-    "Mendozadeborah/arturia-clavinet-v": {
-      "star": 424,
-      "created_at": "2026-12-22T22:46:08Z",
-      "id": 1507831750
-    },
-    "araujo-isla-57/ik-multimedia-amplitube-x-gear": {
-      "star": 424,
-      "created_at": "2026-12-22T22:18:29Z",
-      "id": 1507808128
     },
     "ubaada/kimodo-qwen-adapter": {
       "star": 405,
@@ -1308409,11 +1306746,6 @@
       "created_at": "2026-12-14T00:19:41Z",
       "id": 1495630830
     },
-    "Darklabsred/uad-shadow-hills-mastering-compressor": {
-      "star": 559,
-      "created_at": "2026-12-13T03:24:27Z",
-      "id": 1494593585
-    },
     "owlsandopen1989/native-instruments-passive-eq": {
       "star": 558,
       "created_at": "2026-12-14T00:29:16Z",
@@ -1308429,16 +1306761,6 @@
       "created_at": "2026-12-14T00:22:00Z",
       "id": 1495632411
     },
-    "hasanr08/jangafx-embergen": {
-      "star": 556,
-      "created_at": "2026-12-13T04:46:06Z",
-      "id": 1494643864
-    },
-    "Taylor-janet-2007/audiothing-wall-of-sound": {
-      "star": 564,
-      "created_at": "2026-12-14T00:31:42Z",
-      "id": 1495638757
-    },
     "fedorov-rekha/magix-samplitude-pro-x": {
       "star": 564,
       "created_at": "2026-12-13T04:57:57Z",
@@ -1308449,20 +1306771,10 @@
       "created_at": "2026-12-13T14:05:28Z",
       "id": 1495096125
     },
-    "smalldataclient/impact-soundworks-super-audio-cart": {
-      "star": 564,
-      "created_at": "2026-12-14T00:16:36Z",
-      "id": 1495628625
-    },
     "Greensystems4/tone2-ultraspace": {
       "star": 427,
       "created_at": "2026-12-22T23:26:47Z",
       "id": 1507865562
-    },
-    "patchstack1994/arturia-wurli-v": {
-      "star": 427,
-      "created_at": "2026-12-22T22:48:47Z",
-      "id": 1507834097
     },
     "kelechil/ik-multimedia-arc-system-4": {
       "star": 427,
@@ -1308498,11 +1306810,6 @@
       "star": 428,
       "created_at": "2026-12-22T22:59:48Z",
       "id": 1507843718
-    },
-    "PixelGit55/fabfilter-saturn": {
-      "star": 428,
-      "created_at": "2026-12-22T22:57:29Z",
-      "id": 1507841745
     },
     "kevincarter5229/claude-code-hooks": {
       "star": 428,
@@ -1308543,11 +1306850,6 @@
       "star": 424,
       "created_at": "2026-12-22T23:31:55Z",
       "id": 1507869554
-    },
-    "barbar4-wang1992/swe-agent": {
-      "star": 424,
-      "created_at": "2026-12-22T23:37:55Z",
-      "id": 1507874171
     },
     "kyle-labs34/waves-j37-tape": {
       "star": 419,
@@ -1308634,11 +1306936,6 @@
       "created_at": "2026-12-22T23:28:02Z",
       "id": 1507866500
     },
-    "bearplus03/fabfilter-one-3": {
-      "star": 430,
-      "created_at": "2026-12-22T22:56:09Z",
-      "id": 1507840573
-    },
     "lu-kartik/eventide-h3000-band-delays": {
       "star": 430,
       "created_at": "2026-12-22T22:54:12Z",
@@ -1308659,30 +1306956,10 @@
       "created_at": "2026-12-14T00:22:03Z",
       "id": 1495632452
     },
-    "ethannguyen45/siemens-xpedition": {
-      "star": 561,
-      "created_at": "2026-12-13T15:15:58Z",
-      "id": 1495168924
-    },
-    "Paulghosh5583/impact-soundworks-koto-nation": {
-      "star": 564,
-      "created_at": "2026-12-14T00:24:17Z",
-      "id": 1495634031
-    },
     "loudcraftfire2004/klevgrand-digiphaser": {
       "star": 563,
       "created_at": "2026-12-14T00:43:26Z",
       "id": 1495647053
-    },
-    "serkandesign903/8dio-century-brass": {
-      "star": 556,
-      "created_at": "2026-12-14T00:27:46Z",
-      "id": 1495636284
-    },
-    "duhidayat/lightkey": {
-      "star": 556,
-      "created_at": "2026-12-13T15:32:33Z",
-      "id": 1495186549
     },
     "GuptaJudith/soundtoys-devil-loc-deluxe": {
       "star": 428,
@@ -1308749,11 +1307026,6 @@
       "created_at": "2026-12-22T22:16:41Z",
       "id": 1507806431
     },
-    "Kofi-butler/waldorf-pulse-2": {
-      "star": 424,
-      "created_at": "2026-12-22T23:48:37Z",
-      "id": 1507882317
-    },
     "krishnarichardson/cherry-audio-octave-cat": {
       "star": 423,
       "created_at": "2026-12-22T22:50:57Z",
@@ -1308813,11 +1307085,6 @@
       "star": 420,
       "created_at": "2026-12-22T23:37:37Z",
       "id": 1507873940
-    },
-    "DeniseWright7747/waves-scheps-73": {
-      "star": 420,
-      "created_at": "2026-12-22T23:44:00Z",
-      "id": 1507878821
     },
     "Jisheikh/waves-v-eq-4": {
       "star": 420,
@@ -1308899,35 +1307166,15 @@
       "created_at": "2026-12-18T14:05:05Z",
       "id": 1502111887
     },
-    "New-true-node/dassault-abaqus-standard-2024": {
-      "star": 553,
-      "created_at": "2026-12-14T00:17:23Z",
-      "id": 1495629205
-    },
     "Sunwolfdeploy/autodesk-featurecam-2026": {
       "star": 553,
       "created_at": "2026-12-14T00:34:47Z",
       "id": 1495640912
     },
-    "ozkanwawan/dassault-simulia-xflow-2024": {
-      "star": 561,
-      "created_at": "2026-12-14T00:25:49Z",
-      "id": 1495634990
-    },
-    "michaelhenderson49/dassault-geovia-gems-2024": {
-      "star": 561,
-      "created_at": "2026-12-14T00:36:30Z",
-      "id": 1495642117
-    },
     "DeshmukhDong7/splunk-universal-forwarder": {
       "star": 561,
       "created_at": "2026-12-13T14:09:03Z",
       "id": 1495099844
-    },
-    "Powell53/altair-hyperworks-2024": {
-      "star": 558,
-      "created_at": "2026-12-14T00:18:21Z",
-      "id": 1495629892
     },
     "forgeblack07/termius": {
       "star": 547,
@@ -1309181,11 +1307428,6 @@
       "created_at": "2026-06-25T06:21:32Z",
       "id": 1279944629
     },
-    "sdkbranchteam/algoriddim-djay-pro-ai-windows": {
-      "star": 400,
-      "created_at": "2026-12-15T22:25:45Z",
-      "id": 1498432871
-    },
     "polyend/tracker-ce": {
       "star": 400,
       "created_at": "2026-10-26T08:09:30Z",
@@ -1309221,11 +1307463,6 @@
       "created_at": "2026-12-17T01:46:29Z",
       "id": 1500022561
     },
-    "dianecorreia02/ugene": {
-      "star": 560,
-      "created_at": "2026-12-13T14:49:12Z",
-      "id": 1495141582
-    },
     "southlabsdark8/vir2-basis": {
       "star": 560,
       "created_at": "2026-12-14T00:29:42Z",
@@ -1309260,11 +1307497,6 @@
       "star": 427,
       "created_at": "2026-12-22T23:34:04Z",
       "id": 1507871238
-    },
-    "pallaviozcan/liquid-sonics-seventh-heaven-professional": {
-      "star": 418,
-      "created_at": "2026-12-22T23:44:40Z",
-      "id": 1507879328
     },
     "carolynpeng53/arturia-pigments-4": {
       "star": 423,
@@ -1309326,16 +1307558,6 @@
       "created_at": "2026-12-22T22:45:52Z",
       "id": 1507831494
     },
-    "taofedorov231/audio-imperia-decimator": {
-      "star": 566,
-      "created_at": "2026-12-14T00:11:46Z",
-      "id": 1495625198
-    },
-    "dev-small-git1991/precisely-mapinfo-pro": {
-      "star": 552,
-      "created_at": "2026-12-13T04:12:53Z",
-      "id": 1494623058
-    },
     "Moralesdylan2001/baby-audio-magic-dice": {
       "star": 552,
       "created_at": "2026-12-14T00:30:39Z",
@@ -1309355,11 +1307577,6 @@
       "star": 409,
       "created_at": "2026-12-11T05:38:26Z",
       "id": 1492239538
-    },
-    "ApiDataBest/agisoft-metashape": {
-      "star": 555,
-      "created_at": "2026-12-13T02:43:09Z",
-      "id": 1494568419
     },
     "ideogram-oss/ideogram4.6": {
       "star": 400,
@@ -1309502,21 +1307719,6 @@
       "created_at": "2026-12-23T08:49:07Z",
       "id": 1508375396
     },
-    "rudipetrov/reason-studios-objekt": {
-      "star": 402,
-      "created_at": "2026-12-15T22:16:29Z",
-      "id": 1498425382
-    },
-    "qford1991/reason-studios-friktion": {
-      "star": 402,
-      "created_at": "2026-12-15T23:03:53Z",
-      "id": 1498462918
-    },
-    "Daniel-dutta/topaz-jpeg-to-raw-ai": {
-      "star": 407,
-      "created_at": "2026-12-15T22:45:01Z",
-      "id": 1498448377
-    },
     "apache/flink-agentic-streams": {
       "star": 433,
       "created_at": "2025-06-08T11:45:47Z",
@@ -1309532,50 +1307734,15 @@
       "created_at": "2026-12-18T06:24:37Z",
       "id": 1501638364
     },
-    "wbansal94/bandicut-pro": {
-      "star": 400,
-      "created_at": "2026-12-15T22:39:53Z",
-      "id": 1498444425
-    },
-    "Dutta-yogesh/movavi-video-converter-2025-premium": {
-      "star": 405,
-      "created_at": "2026-12-15T22:32:29Z",
-      "id": 1498438116
-    },
-    "Goodplus15/avid-pro-tools-intro": {
-      "star": 400,
-      "created_at": "2026-12-15T22:20:57Z",
-      "id": 1498429057
-    },
-    "whiteidesnow2110/avid-media-composer-first": {
-      "star": 408,
-      "created_at": "2026-12-15T22:29:50Z",
-      "id": 1498436013
-    },
-    "sigittech/movavi-video-editor-2025-business": {
-      "star": 406,
-      "created_at": "2026-12-15T22:33:47Z",
-      "id": 1498439328
-    },
     "SmokingQuack/ultimate-plex-stack": {
       "star": 583,
       "created_at": "2024-02-16T03:45:17Z",
       "id": 758316552
     },
-    "Wijaya-stanislav/tunecore-desktop": {
-      "star": 405,
-      "created_at": "2026-12-15T22:41:48Z",
-      "id": 1498445984
-    },
     "us3ruseruseruser200/patchright-enhanced": {
       "star": 446,
       "created_at": "2026-03-25T18:40:45Z",
       "id": 1191951364
-    },
-    "Tingsokolov/unity-muse": {
-      "star": 402,
-      "created_at": "2026-12-15T23:01:36Z",
-      "id": 1498461318
     },
     "HoodyNetwork/hoody-sdk": {
       "star": 676,
@@ -1309636,70 +1307803,10 @@
       "created_at": "2026-12-18T16:54:16Z",
       "id": 1502314263
     },
-    "brooksrekha/movavi-video-editor-2025-plus": {
-      "star": 404,
-      "created_at": "2026-12-15T22:11:43Z",
-      "id": 1498421316
-    },
-    "gurichardson/speedgrade-cc": {
-      "star": 404,
-      "created_at": "2026-12-15T22:18:38Z",
-      "id": 1498427198
-    },
-    "Chetanm51/prodad-mercalli-v6": {
-      "star": 403,
-      "created_at": "2026-12-15T23:00:06Z",
-      "id": 1498460182
-    },
-    "mergeio4871/magix-movie-studio-2026-platinum": {
-      "star": 402,
-      "created_at": "2026-12-15T22:31:52Z",
-      "id": 1498437643
-    },
-    "mehmetdong/prodad-adorage-3": {
-      "star": 401,
-      "created_at": "2026-12-15T22:45:16Z",
-      "id": 1498448551
-    },
-    "leafeastsync/harrison-ava-mastering-eq": {
-      "star": 405,
-      "created_at": "2026-12-15T23:12:13Z",
-      "id": 1498469280
-    },
-    "bilal5774/vienna-symphonic-library-vienna-suite-pro": {
-      "star": 403,
-      "created_at": "2026-12-15T22:36:16Z",
-      "id": 1498441465
-    },
-    "kofij91/unity-industrial-collection": {
-      "star": 407,
-      "created_at": "2026-12-15T23:13:33Z",
-      "id": 1498470273
-    },
-    "victoria-cruz776/vienna-symphonic-library-vienna-mir-pro-3d": {
-      "star": 404,
-      "created_at": "2026-12-15T22:41:21Z",
-      "id": 1498445616
-    },
-    "rainsouthred08/houdini-engine": {
-      "star": 403,
-      "created_at": "2026-12-15T23:15:42Z",
-      "id": 1498471861
-    },
-    "Teresav74/lumberyard": {
-      "star": 401,
-      "created_at": "2026-12-15T22:18:05Z",
-      "id": 1498426749
-    },
     "agentex-ai/SonicDecision": {
       "star": 433,
       "created_at": "2026-12-20T04:41:25Z",
       "id": 1503982484
-    },
-    "patricia-alekseev/unity-sentis": {
-      "star": 407,
-      "created_at": "2026-12-15T22:59:39Z",
-      "id": 1498459857
     },
     "feice11/mochi-compose": {
       "star": 443,
@@ -1309725,11 +1307832,6 @@
       "created_at": "2026-12-23T22:16:38Z",
       "id": 1509304687
     },
-    "ellisvirginia115/skylum-noiseless-ai": {
-      "star": 404,
-      "created_at": "2026-12-15T22:23:21Z",
-      "id": 1498430950
-    },
     "wellingfeng/UltraGameStudio": {
       "star": 400,
       "created_at": "2026-05-30T08:20:36Z",
@@ -1309745,36 +1307847,6 @@
       "created_at": "2026-05-27T21:51:21Z",
       "id": 1251743578
     },
-    "faststackquery76/mixcraft-10-pro-studio": {
-      "star": 400,
-      "created_at": "2026-12-15T22:38:47Z",
-      "id": 1498443498
-    },
-    "forgewindtrue49/construct-3-personal": {
-      "star": 401,
-      "created_at": "2026-12-15T22:20:12Z",
-      "id": 1498428472
-    },
-    "Blu3Plus87/godot-4-4": {
-      "star": 400,
-      "created_at": "2026-12-15T22:33:24Z",
-      "id": 1498438986
-    },
-    "SvetlanaZheng3950/foundry-colorway-2": {
-      "star": 408,
-      "created_at": "2026-12-15T22:28:50Z",
-      "id": 1498435236
-    },
-    "vega8965/foundry-ocula-5": {
-      "star": 406,
-      "created_at": "2026-12-15T23:03:54Z",
-      "id": 1498462934
-    },
-    "SouzaAlan41/foundry-hieroplayer-15": {
-      "star": 404,
-      "created_at": "2026-12-15T22:27:45Z",
-      "id": 1498434450
-    },
     "MeshCentral-org/MeshAgent": {
       "star": 400,
       "created_at": "2017-10-12T21:26:52Z",
@@ -1309784,26 +1307856,6 @@
       "star": 401,
       "created_at": "2026-06-11T16:40:09Z",
       "id": 1266469959
-    },
-    "High-old-link/clip-studio-tabmate": {
-      "star": 405,
-      "created_at": "2026-12-15T22:16:42Z",
-      "id": 1498425631
-    },
-    "elijahadams5222/soundcloud-for-creators": {
-      "star": 400,
-      "created_at": "2026-12-15T22:44:24Z",
-      "id": 1498447941
-    },
-    "yadavmurat1994/exposure-x7-bundle": {
-      "star": 404,
-      "created_at": "2026-12-15T22:39:37Z",
-      "id": 1498444214
-    },
-    "NelsonRaymond285/reloop-djay-pro": {
-      "star": 400,
-      "created_at": "2026-12-15T23:00:41Z",
-      "id": 1498460613
     },
     "Buwrt/githup": {
       "star": 400,
@@ -1309815,30 +1307867,15 @@
       "created_at": "2022-07-11T11:52:20Z",
       "id": 512735942
     },
-    "bestfree06/otoy-octanerender-2025": {
-      "star": 403,
-      "created_at": "2026-12-15T22:11:49Z",
-      "id": 1498421401
-    },
     "artcc/freelingo": {
       "star": 405,
       "created_at": "2026-04-30T11:43:41Z",
       "id": 1225544568
     },
-    "vinodsite8596/melodics-ultimate": {
-      "star": 401,
-      "created_at": "2026-12-15T22:28:08Z",
-      "id": 1498434712
-    },
     "sergiobanhos/generate-icons": {
       "star": 406,
       "created_at": "2026-11-26T12:22:26Z",
       "id": 1473125505
-    },
-    "marilyn-zhu/spine-essential": {
-      "star": 401,
-      "created_at": "2026-12-15T22:37:25Z",
-      "id": 1498442407
     },
     "vineetchoudhary/Downloader-for-Mac": {
       "star": 866,
@@ -1309882,82 +1307919,12 @@
       "created_at": "2024-08-27T07:08:37Z",
       "id": 848122741
     },
-    "freepatch2/character-creator-4-pipeline": {
-      "star": 408,
-      "created_at": "2026-12-15T23:19:27Z",
-      "id": 1498474649
-    },
-    "manle09/spitfire-audio-bbc-symphony-orchestra-core": {
-      "star": 400,
-      "created_at": "2026-12-15T22:44:11Z",
-      "id": 1498447782
-    },
-    "hedavis76/techsmith-capture": {
-      "star": 404,
-      "created_at": "2026-12-15T22:37:20Z",
-      "id": 1498442328
-    },
-    "TriRamirez/distrokid-desktop": {
-      "star": 408,
-      "created_at": "2026-12-15T22:33:14Z",
-      "id": 1498438818
-    },
-    "Rashid-hughes275/restream-desktop": {
-      "star": 406,
-      "created_at": "2026-12-15T23:20:31Z",
-      "id": 1498475455
-    },
-    "STAR-SKY-FIRE/autodesk-autocad-architecture-2026": {
-      "star": 404,
-      "created_at": "2026-12-15T22:13:22Z",
-      "id": 1498422635
-    },
-    "Halibu02/clo-standalone-2026": {
-      "star": 403,
-      "created_at": "2026-12-15T22:47:42Z",
-      "id": 1498450444
-    },
-    "HasanWeb03/gaea-2-indie": {
-      "star": 401,
-      "created_at": "2026-12-15T22:18:14Z",
-      "id": 1498426877
-    },
-    "WawanWard2008/eastwest-composer-cloud-plus": {
-      "star": 400,
-      "created_at": "2026-12-15T23:00:44Z",
-      "id": 1498460648
-    },
-    "noahrojas/corel-particleshop": {
-      "star": 403,
-      "created_at": "2026-12-15T23:08:59Z",
-      "id": 1498466911
-    },
     "LiteLoaderCC/LiteloaderCC": {
       "star": 1554,
       "created_at": "2026-12-23T04:35:10Z",
       "id": 1508117110,
       "desc": "项目定位与用途:\nLiteLoaderCC 是一款专为 Claude Desktop 客户端设计的插件加载框架。该项目旨在为 Claude 桌面端提供插件扩展能力，允许用户通过安装自定义插件来修改客户端运行行为。其核心定位是打破官方客户端的封闭限制，提供插件化架构，支持用户自主管理功能模块，并附带隐私与风控相关的调查披露报告，致力于增强用户对客户端环境的控制权。\n\n解决的问题:\n该项目主要解决 Claude Desktop 客户端内置的隐私数据采集与设备风控检查问题。官方版本曾包含 umber-finch 设备校验模块及 Glistening Summit 浏览器上报组件，用于收集用户设备与环境信息。LiteLoaderCC 通过提供 anti-check 等插件，帮助用户绕过或禁用这些检查机制，应对客户端频繁更新带来的风控策略变动，缓解用户对于数据上报与账号限制的担忧。\n\n使用场景:\n适用于希望扩展 Claude Desktop 功能、保护个人隐私或规避设备风控检查的桌面端用户。典型场景包括：在 Windows、macOS 及 Linux 系统上运行 Claude 客户端时，通过插件禁用设备指纹采集与网络上报功能；开发者或高级用户利用其插件架构二次开发定制功能；关注 AI 客户端数据安全的用户通过项目披露的风控报告了解官方策略变化并做出应对。\n\n技术架构与特性:\n项目基于 Tauri 框架进行桌面端打包与分发，提供标准化的插件加载机制。核心特性包括内置 anti-check 插件以拦截设备检查与上报请求，支持多地区 VPN 预设配置，并开放插件开发指南供社区二次创作。项目维护独立的风控披露报告仓库，持续追踪官方版本变更。近期版本已迭代至 v1.3.4，配套插件同步更新，并提供详细的安装指引与风险提示文档。",
       "desc_updated_at": "2026-12-30"
-    },
-    "crafele2003/avid-pro-tools-studio": {
-      "star": 406,
-      "created_at": "2026-12-15T23:03:24Z",
-      "id": 1498462568
-    },
-    "branchsnow/boilsoft-video-joiner": {
-      "star": 402,
-      "created_at": "2026-12-15T22:29:18Z",
-      "id": 1498435595
-    },
-    "lakecloudnode/handbrake-nightly": {
-      "star": 401,
-      "created_at": "2026-12-15T22:42:23Z",
-      "id": 1498446408
-    },
-    "Fatima-verma/avid-sibelius-first": {
-      "star": 400,
-      "created_at": "2026-12-15T22:33:11Z",
-      "id": 1498438769
     },
     "hawerjamon/claude-prompts": {
       "star": 437,
@@ -1309989,16 +1307956,6 @@
       "created_at": "2021-09-27T18:28:35Z",
       "id": 410999079
     },
-    "adityalewis/pinnacle-pixie": {
-      "star": 404,
-      "created_at": "2026-12-15T22:47:57Z",
-      "id": 1498450640
-    },
-    "Usantos5/unity-pro-2024-lts": {
-      "star": 404,
-      "created_at": "2026-12-15T23:07:14Z",
-      "id": 1498465466
-    },
     "Motionsites-AI/cinematic-scroll": {
       "star": 408,
       "created_at": "2026-12-25T04:56:32Z",
@@ -1310008,11 +1307965,6 @@
       "star": 402,
       "created_at": "2026-12-24T06:10:45Z",
       "id": 1509694456
-    },
-    "slow-app07/presonus-notion-7": {
-      "star": 404,
-      "created_at": "2026-12-15T22:09:45Z",
-      "id": 1498419632
     },
     "us3ruseruseruser200/claude-motion": {
       "star": 417,
@@ -1310028,11 +1307980,6 @@
       "star": 408,
       "created_at": "2026-12-14T15:10:44Z",
       "id": 1496504004
-    },
-    "yilmazokan7/native-instruments-traktor-dj-2": {
-      "star": 403,
-      "created_at": "2026-12-15T22:18:25Z",
-      "id": 1498427016
     },
     "PicPeak/picpeak": {
       "star": 400,
@@ -1310053,11 +1308000,6 @@
       "star": 400,
       "created_at": "2024-09-27T00:43:59Z",
       "id": 863811129
-    },
-    "commithillproxy/arturia-augmented-voices": {
-      "star": 400,
-      "created_at": "2026-12-15T22:44:17Z",
-      "id": 1498447858
     },
     "smokeeaasd/flawless-ui-ux": {
       "star": 409,
@@ -1310124,11 +1308066,6 @@
       "created_at": "2026-01-24T15:15:58Z",
       "id": 1141274113
     },
-    "BlueQuietRain/u-he-diva": {
-      "star": 633,
-      "created_at": "2026-12-13T02:58:40Z",
-      "id": 1494577959
-    },
     "aurora-develop/GPT2api": {
       "star": 2422,
       "created_at": "2024-04-02T00:57:58Z",
@@ -1310147,16 +1308084,6 @@
       "created_at": "2026-07-26T04:33:57Z",
       "id": 1312494455
     },
-    "Danielapatel57/phase-one-capture-one-pro-25": {
-      "star": 413,
-      "created_at": "2026-12-15T22:33:47Z",
-      "id": 1498439335
-    },
-    "Deepcorehawk/bitwig-studio-5-3": {
-      "star": 413,
-      "created_at": "2026-12-15T22:13:23Z",
-      "id": 1498422647
-    },
     "tidelands/m-flasher": {
       "star": 400,
       "created_at": "2026-10-17T13:03:38Z",
@@ -1310166,21 +1308093,6 @@
       "star": 400,
       "created_at": "2026-10-22T06:20:36Z",
       "id": 1429329231
-    },
-    "hightech04/toon-boom-harmony-24-essentials": {
-      "star": 414,
-      "created_at": "2026-12-15T22:30:15Z",
-      "id": 1498436338
-    },
-    "Leafbranchcore1991/native-instruments-supercharger-gt": {
-      "star": 411,
-      "created_at": "2026-12-15T22:54:04Z",
-      "id": 1498455551
-    },
-    "MarieDogan/keyshot-networkrendering-2024": {
-      "star": 411,
-      "created_at": "2026-12-15T22:47:27Z",
-      "id": 1498450228
     },
     "Davidonchik/rustify": {
       "star": 437,
@@ -1310207,115 +1308119,25 @@
       "created_at": "2026-12-14T00:13:11Z",
       "id": 1495626134
     },
-    "abigaildigital01/fabfilter-pro-ds": {
-      "star": 638,
-      "created_at": "2026-12-13T00:55:21Z",
-      "id": 1494506040
-    },
-    "skozlov81/plogue-chipspeech": {
-      "star": 632,
-      "created_at": "2026-12-14T00:08:09Z",
-      "id": 1495622920
-    },
     "kubai087/lumno-extension": {
       "star": 401,
       "created_at": "2026-01-25T20:27:04Z",
       "id": 1142019171
-    },
-    "Abdullah-green/fraps": {
-      "star": 401,
-      "created_at": "2026-12-15T23:09:13Z",
-      "id": 1498467103
-    },
-    "OwlDevSnow2008/native-instruments-maschine-standalone": {
-      "star": 401,
-      "created_at": "2026-12-15T22:18:09Z",
-      "id": 1498426806
-    },
-    "Suryabarnes4245/vienna-symphonic-library-synchron-strings-pro": {
-      "star": 401,
-      "created_at": "2026-12-15T23:17:51Z",
-      "id": 1498473477
-    },
-    "vishaldigital1990/presonus-progression-4": {
-      "star": 401,
-      "created_at": "2026-12-15T22:15:40Z",
-      "id": 1498424594
-    },
-    "Fgray20/pixologic-zbrushcore-2025": {
-      "star": 401,
-      "created_at": "2026-12-15T22:17:49Z",
-      "id": 1498426523
-    },
-    "hillrepowest/bandlab-membership": {
-      "star": 401,
-      "created_at": "2026-12-15T23:13:17Z",
-      "id": 1498470075
     },
     "slev12397/beautiful-ui": {
       "star": 401,
       "created_at": "2026-07-16T20:26:11Z",
       "id": 1303216009
     },
-    "thakursunil290/arturia-analog-lab-v": {
-      "star": 401,
-      "created_at": "2026-12-15T23:10:07Z",
-      "id": 1498467737
-    },
-    "Pixelowlbit661/n-track-studio-10-suite": {
-      "star": 405,
-      "created_at": "2026-12-15T22:13:35Z",
-      "id": 1498422807
-    },
-    "vargasbhavesh838/eastwest-fab-four": {
-      "star": 405,
-      "created_at": "2026-12-15T22:21:44Z",
-      "id": 1498429672
-    },
-    "AmiraKapoor07/orchestral-tools-tallinn": {
-      "star": 407,
-      "created_at": "2026-12-15T22:22:45Z",
-      "id": 1498430464
-    },
-    "shirley-fisher/autodesk-autocad-map-3d-2026": {
-      "star": 407,
-      "created_at": "2026-12-15T23:10:34Z",
-      "id": 1498468101
-    },
-    "Vladimirowens349/loom-enterprise": {
-      "star": 413,
-      "created_at": "2026-12-15T22:20:10Z",
-      "id": 1498428456
-    },
-    "Saurabhdesign6/ardour-8": {
-      "star": 408,
-      "created_at": "2026-12-15T22:57:42Z",
-      "id": 1498458321
-    },
-    "richardyildirim/rpg-maker-unite": {
-      "star": 408,
-      "created_at": "2026-12-15T22:51:57Z",
-      "id": 1498453955
-    },
     "FC2-Leak-Detector/FC2-Leak-Detector": {
       "star": 448,
       "created_at": "2025-04-04T02:37:48Z",
       "id": 960193936
     },
-    "tc3lik/tracktion-biotek-3": {
-      "star": 414,
-      "created_at": "2026-12-15T23:18:38Z",
-      "id": 1498474049
-    },
     "Roboparty/INTACT-Zero": {
       "star": 411,
       "created_at": "2026-12-23T11:36:39Z",
       "id": 1508568642
-    },
-    "best-deep-sand-402/topaz-gigapixel-ai-7": {
-      "star": 411,
-      "created_at": "2026-12-15T22:27:59Z",
-      "id": 1498434613
     },
     "LocalMaxxer/LocalMaxxer": {
       "star": 530,
@@ -1310327,125 +1308149,20 @@
       "created_at": "2026-12-22T22:16:41Z",
       "id": 1507806429
     },
-    "crawal01/adobe-substance-3d-sampler-2026": {
-      "star": 401,
-      "created_at": "2026-12-15T23:16:01Z",
-      "id": 1498472087
-    },
     "earendil-works/djs": {
       "star": 401,
       "created_at": "2026-11-01T11:56:35Z",
       "id": 1441770585
-    },
-    "marta6502/spitfire-audio-originals-epic-choir": {
-      "star": 401,
-      "created_at": "2026-12-15T23:17:44Z",
-      "id": 1498473390
-    },
-    "mohansari230/motu-digital-performer-11": {
-      "star": 401,
-      "created_at": "2026-12-15T23:05:42Z",
-      "id": 1498464285
-    },
-    "Igorwu06/ujam-virtual-drummer-solid-2": {
-      "star": 401,
-      "created_at": "2026-12-15T23:00:45Z",
-      "id": 1498460662
-    },
-    "dataredowl295/lost-marble-moho-debut-14": {
-      "star": 401,
-      "created_at": "2026-12-15T22:33:18Z",
-      "id": 1498438866
-    },
-    "k4renvu/houdini-apprentice-20": {
-      "star": 404,
-      "created_at": "2026-12-15T22:24:25Z",
-      "id": 1498431777
-    },
-    "LukmanDogan/adobe-substance-3d-designer-2026": {
-      "star": 404,
-      "created_at": "2026-12-15T22:56:51Z",
-      "id": 1498457665
     },
     "earthtojake/swingverse": {
       "star": 404,
       "created_at": "2026-12-13T16:09:21Z",
       "id": 1495225775
     },
-    "judithroy33/xsplit-vcam-premium": {
-      "star": 404,
-      "created_at": "2026-12-15T22:52:52Z",
-      "id": 1498454600
-    },
-    "arjunpillai22/spitfire-audio-symphonic-woodwinds": {
-      "star": 404,
-      "created_at": "2026-12-15T23:17:47Z",
-      "id": 1498473420
-    },
-    "Ribeiroartem/reallusion-skingen": {
-      "star": 404,
-      "created_at": "2026-12-15T22:09:48Z",
-      "id": 1498419680
-    },
     "KEV0143/3": {
       "star": 649,
       "created_at": "2026-04-21T16:29:40Z",
       "id": 1217192081
-    },
-    "riverpixel/reason-studios-europa": {
-      "star": 405,
-      "created_at": "2026-12-15T22:21:26Z",
-      "id": 1498429442
-    },
-    "bitteamlake/impact-soundworks-ventus-winds": {
-      "star": 405,
-      "created_at": "2026-12-15T22:45:17Z",
-      "id": 1498448569
-    },
-    "freitaslata07/native-instruments-enhanced-eq": {
-      "star": 405,
-      "created_at": "2026-12-15T22:15:00Z",
-      "id": 1498423963
-    },
-    "Ajenkins471/soundiron-apocalypse-percussion-ensemble": {
-      "star": 405,
-      "created_at": "2026-12-15T22:09:42Z",
-      "id": 1498419585
-    },
-    "ForgeSkyRiver9440/vmix-pro": {
-      "star": 405,
-      "created_at": "2026-12-15T22:23:20Z",
-      "id": 1498430942
-    },
-    "Rubydemir33/tidal-desktop": {
-      "star": 405,
-      "created_at": "2026-12-15T23:14:03Z",
-      "id": 1498470632
-    },
-    "mahesh-soft16/native-instruments-driver": {
-      "star": 405,
-      "created_at": "2026-12-15T22:14:02Z",
-      "id": 1498423167
-    },
-    "ygibson1995/pioneer-rekordbox-7-core": {
-      "star": 405,
-      "created_at": "2026-12-15T23:09:23Z",
-      "id": 1498467220
-    },
-    "pallavimurphy/serato-scratch-live": {
-      "star": 405,
-      "created_at": "2026-12-15T22:31:15Z",
-      "id": 1498437121
-    },
-    "zhbozkurt/toon-boom-harmony-24-advanced": {
-      "star": 407,
-      "created_at": "2026-12-15T22:08:25Z",
-      "id": 1498418546
-    },
-    "martinjohn08/adobe-photoshop-elements-2026": {
-      "star": 407,
-      "created_at": "2026-12-15T22:09:54Z",
-      "id": 1498419793
     },
     "pandaJS404/ViewRS": {
       "star": 448,
@@ -1310467,31 +1308184,6 @@
       "created_at": "2026-09-14T16:42:22Z",
       "id": 1370241502
     },
-    "sameerpowell/ecamm-live-windows": {
-      "star": 408,
-      "created_at": "2026-12-15T22:08:16Z",
-      "id": 1498418407
-    },
-    "huseyinthompson/autodesk-bim-collaborate-pro": {
-      "star": 408,
-      "created_at": "2026-12-15T22:44:10Z",
-      "id": 1498447760
-    },
-    "pixel-api9312/bitwig-studio-16-track": {
-      "star": 408,
-      "created_at": "2026-12-15T22:14:54Z",
-      "id": 1498423891
-    },
-    "Sbozkurt41/luxion-keyshot-2025": {
-      "star": 408,
-      "created_at": "2026-12-15T23:10:20Z",
-      "id": 1498467915
-    },
-    "DianeMorris07/nemetschek-vectorworks-spotlight-2026": {
-      "star": 408,
-      "created_at": "2026-12-15T23:07:58Z",
-      "id": 1498466056
-    },
     "Marie4403/softube-tape-echoes": {
       "star": 447,
       "created_at": "2026-12-22T23:28:47Z",
@@ -1310507,66 +1308199,6 @@
       "created_at": "2026-12-12T03:41:07Z",
       "id": 1493461274
     },
-    "Victoriaguzman77/ujam-finisher-micro": {
-      "star": 402,
-      "created_at": "2026-12-15T22:24:31Z",
-      "id": 1498431861
-    },
-    "kri5hnaio/project-sam-orchestral-essentials": {
-      "star": 402,
-      "created_at": "2026-12-15T22:25:06Z",
-      "id": 1498432342
-    },
-    "Moonteam58/prism-live-studio": {
-      "star": 402,
-      "created_at": "2026-12-15T22:41:24Z",
-      "id": 1498445656
-    },
-    "banerjeemukesh1987/vmix-gt-title-designer": {
-      "star": 402,
-      "created_at": "2026-12-15T22:08:18Z",
-      "id": 1498418445
-    },
-    "Yusufp1992/steinberg-dorico-elements-5": {
-      "star": 402,
-      "created_at": "2026-12-15T22:11:45Z",
-      "id": 1498421336
-    },
-    "clientrockworks/cinesamples-cineperc-core": {
-      "star": 402,
-      "created_at": "2026-12-15T23:16:21Z",
-      "id": 1498472330
-    },
-    "Open-git45/image-line-fl-studio-21-producer-edition": {
-      "star": 402,
-      "created_at": "2026-12-15T22:39:00Z",
-      "id": 1498443698
-    },
-    "marinajackson09/phase-one-capture-one-for-nikon": {
-      "star": 401,
-      "created_at": "2026-12-15T22:48:23Z",
-      "id": 1498450957
-    },
-    "UcheKulkarni94/cinema-4d-2025": {
-      "star": 401,
-      "created_at": "2026-12-15T22:13:11Z",
-      "id": 1498422503
-    },
-    "Elizabethn52/tracktion-dawesome-novum": {
-      "star": 401,
-      "created_at": "2026-12-15T23:12:16Z",
-      "id": 1498469321
-    },
-    "Devstudio223/eastwest-pianos-platinum": {
-      "star": 401,
-      "created_at": "2026-12-15T22:44:03Z",
-      "id": 1498447679
-    },
-    "MoonBirdProxy/on1-effects-2025": {
-      "star": 401,
-      "created_at": "2026-12-15T23:00:22Z",
-      "id": 1498460384
-    },
     "hCaptcha/hcaptcha-integrations-list": {
       "star": 401,
       "created_at": "2020-04-15T16:41:39Z",
@@ -1310577,70 +1308209,10 @@
       "created_at": "2026-07-31T14:13:01Z",
       "id": 1318419874
     },
-    "Priyakowalczyk/marvelous-designer-14-enterprise": {
-      "star": 401,
-      "created_at": "2026-12-15T22:09:38Z",
-      "id": 1498419525
-    },
-    "adriana-rivera/orchestral-tools-sineplayer": {
-      "star": 407,
-      "created_at": "2026-12-15T22:41:00Z",
-      "id": 1498445310
-    },
-    "linkwest43/eastwest-hollywood-choirs-opus-edition": {
-      "star": 404,
-      "created_at": "2026-12-15T23:05:22Z",
-      "id": 1498464050
-    },
-    "firecommitsky9/cross-dj-pro": {
-      "star": 404,
-      "created_at": "2026-12-15T22:30:06Z",
-      "id": 1498436226
-    },
-    "Abigailo484/reason-studios-monotone": {
-      "star": 404,
-      "created_at": "2026-12-15T22:12:04Z",
-      "id": 1498421585
-    },
-    "Yildiz-zhu/vmix-basic-hd": {
-      "star": 404,
-      "created_at": "2026-12-15T22:26:22Z",
-      "id": 1498433367
-    },
-    "East-app-light/red-giant-keying-suite": {
-      "star": 404,
-      "created_at": "2026-12-15T23:04:08Z",
-      "id": 1498463125
-    },
-    "swkowalski/vienna-symphonic-library-vienna-imperial": {
-      "star": 404,
-      "created_at": "2026-12-15T23:15:21Z",
-      "id": 1498471590
-    },
-    "floresbryan87/autodesk-autocad-plant-3d-2026": {
-      "star": 404,
-      "created_at": "2026-12-15T22:25:00Z",
-      "id": 1498432254
-    },
-    "salmamedia4/skylum-focus-ai": {
-      "star": 405,
-      "created_at": "2026-12-15T22:35:17Z",
-      "id": 1498440648
-    },
-    "Client-sdk30/realflow-10": {
-      "star": 405,
-      "created_at": "2026-12-15T23:17:40Z",
-      "id": 1498473352
-    },
     "deox1111/ps5-library": {
       "star": 405,
       "created_at": "2026-10-05T21:10:03Z",
       "id": 1406383450
-    },
-    "arkadyteam/tracktion-hyperion": {
-      "star": 405,
-      "created_at": "2026-12-15T22:53:08Z",
-      "id": 1498454800
     },
     "cloudleafscript04/output-rev-x-loops": {
       "star": 405,
@@ -1310652,65 +1308224,15 @@
       "created_at": "2026-11-27T07:14:18Z",
       "id": 1474103113
     },
-    "yuan-goel07/spitfire-audio-originals-cinematic-soft-piano": {
-      "star": 412,
-      "created_at": "2026-12-15T22:19:55Z",
-      "id": 1498428223
-    },
     "pretzelai/openlingo": {
       "star": 408,
       "created_at": "2026-02-10T18:24:15Z",
       "id": 1154746905
     },
-    "mishrarashid2000/sgo-mistika-boutique": {
-      "star": 408,
-      "created_at": "2026-12-15T22:08:21Z",
-      "id": 1498418493
-    },
-    "kenneth-bhatt/audio-imperia-chorus": {
-      "star": 408,
-      "created_at": "2026-12-15T22:23:50Z",
-      "id": 1498431328
-    },
-    "GuptaAminata/cartoon-animator-5-pipeline": {
-      "star": 408,
-      "created_at": "2026-12-15T22:08:20Z",
-      "id": 1498418471
-    },
-    "codebearnet984/newbluefx-totalfx": {
-      "star": 408,
-      "created_at": "2026-12-15T22:55:05Z",
-      "id": 1498456325
-    },
-    "fandisystems79/heavyocity-punish": {
-      "star": 408,
-      "created_at": "2026-12-15T22:16:51Z",
-      "id": 1498425755
-    },
-    "CarlRoberts19/soundiron-venus-symphonic-women-s-choir": {
-      "star": 408,
-      "created_at": "2026-12-15T22:48:51Z",
-      "id": 1498451302
-    },
     "taylorotwell/tables": {
       "star": 414,
       "created_at": "2026-12-22T14:21:04Z",
       "id": 1507245078
-    },
-    "joaquwe/fxpansion-strobe-2": {
-      "star": 410,
-      "created_at": "2026-12-15T22:24:24Z",
-      "id": 1498431762
-    },
-    "tusharhub7/cyberlink-photodirector-365": {
-      "star": 410,
-      "created_at": "2026-12-15T23:16:18Z",
-      "id": 1498472292
-    },
-    "RadhaHu/magix-samplitude-pro-x8-suite": {
-      "star": 410,
-      "created_at": "2026-12-15T23:05:48Z",
-      "id": 1498464352
     },
     "joaquinbrown4440/izotope-cascadia": {
       "star": 442,
@@ -1310727,120 +1308249,10 @@
       "created_at": "2026-12-26T19:43:08Z",
       "id": 1512954220
     },
-    "Santoshs2000/reason-studios-reason-13-intro": {
-      "star": 402,
-      "created_at": "2026-12-15T22:19:29Z",
-      "id": 1498427863
-    },
-    "dineshmoore/quixel-megascans": {
-      "star": 402,
-      "created_at": "2026-12-15T23:02:44Z",
-      "id": 1498462078
-    },
-    "patelhong/tracktion-waveform-13-pro": {
-      "star": 402,
-      "created_at": "2026-12-15T22:33:28Z",
-      "id": 1498439053
-    },
-    "Xuealexander/graphicsgale": {
-      "star": 402,
-      "created_at": "2026-12-15T22:35:11Z",
-      "id": 1498440538
-    },
-    "AaronTeam1989/prodad-heroglyph-v4": {
-      "star": 402,
-      "created_at": "2026-12-15T22:57:32Z",
-      "id": 1498458186
-    },
-    "Labgr0up/presonus-studio-one-7-prime": {
-      "star": 401,
-      "created_at": "2026-12-15T22:37:36Z",
-      "id": 1498442550
-    },
-    "Jiandev271/on1-portrait-ai-2025": {
-      "star": 401,
-      "created_at": "2026-12-15T22:25:23Z",
-      "id": 1498432579
-    },
-    "korkmazphilip3/aiseesoft-anymp4-video-converter": {
-      "star": 401,
-      "created_at": "2026-12-15T22:11:28Z",
-      "id": 1498421109
-    },
-    "menonvolkan/epic-games-twinmotion-2025": {
-      "star": 400,
-      "created_at": "2026-12-15T22:35:50Z",
-      "id": 1498441116
-    },
-    "morriskartik/gaea-2-professional": {
-      "star": 400,
-      "created_at": "2026-12-15T23:19:19Z",
-      "id": 1498474558
-    },
-    "fadiegorov1/tracktion-f-em": {
-      "star": 406,
-      "created_at": "2026-12-15T22:27:55Z",
-      "id": 1498434568
-    },
-    "Rosecai2006/soundiron-olympus-elements": {
-      "star": 404,
-      "created_at": "2026-12-15T22:51:50Z",
-      "id": 1498453860
-    },
-    "shengprice1424/soundiron-mars-symphonic-men-s-choir": {
-      "star": 404,
-      "created_at": "2026-12-15T22:25:32Z",
-      "id": 1498432707
-    },
-    "cloudfirecommit/phase-one-capture-one-for-canon": {
-      "star": 404,
-      "created_at": "2026-12-15T22:36:56Z",
-      "id": 1498441997
-    },
-    "tendai-zhu7/unity-enterprise-2024-lts": {
-      "star": 404,
-      "created_at": "2026-12-15T22:51:00Z",
-      "id": 1498453148
-    },
-    "big-leaf-merge/steinberg-absolute-6": {
-      "star": 404,
-      "created_at": "2026-12-15T23:19:51Z",
-      "id": 1498474986
-    },
     "F-e-n-y-x/CarLink": {
       "star": 405,
       "created_at": "2026-10-08T19:39:22Z",
       "id": 1410872457
-    },
-    "ServerLightBlue825/cinesamples-cinestrings-core": {
-      "star": 405,
-      "created_at": "2026-12-15T23:18:20Z",
-      "id": 1498473836
-    },
-    "vandanaivanov/native-instruments-molekular": {
-      "star": 405,
-      "created_at": "2026-12-15T22:11:22Z",
-      "id": 1498421016
-    },
-    "songjerry1994/orchestral-tools-metropolis-ark-2": {
-      "star": 405,
-      "created_at": "2026-12-15T22:13:53Z",
-      "id": 1498423048
-    },
-    "marthazhu64/pulldownit-pro": {
-      "star": 408,
-      "created_at": "2026-12-15T22:24:04Z",
-      "id": 1498431511
-    },
-    "Joshi-polina/arturia-efx-motions": {
-      "star": 412,
-      "created_at": "2026-12-15T22:32:41Z",
-      "id": 1498438301
-    },
-    "zhi-studio/toon-boom-storyboard-pro-24": {
-      "star": 410,
-      "created_at": "2026-12-15T23:19:41Z",
-      "id": 1498474865
     },
     "missuo/MitmCat": {
       "star": 410,
@@ -1310867,175 +1308279,30 @@
       "created_at": "2026-11-05T21:26:10Z",
       "id": 1447531715
     },
-    "Faraiwoods96/otoy-octanerender-studio": {
-      "star": 402,
-      "created_at": "2026-12-15T22:08:18Z",
-      "id": 1498418443
-    },
-    "Sandtech87/terragen-4-professional": {
-      "star": 402,
-      "created_at": "2026-12-15T22:47:04Z",
-      "id": 1498449971
-    },
-    "rojasmonica/imagine-line-deckadance-2": {
-      "star": 402,
-      "created_at": "2026-12-15T22:13:51Z",
-      "id": 1498423018
-    },
-    "Jain-naledi/world-machine-basic": {
-      "star": 402,
-      "created_at": "2026-12-15T22:22:09Z",
-      "id": 1498429962
-    },
-    "NorthLeafSea/adobe-substance-3d-stager-2026": {
-      "star": 402,
-      "created_at": "2026-12-15T22:50:03Z",
-      "id": 1498452272
-    },
-    "pedro-wright/marmoset-hexels-4": {
-      "star": 402,
-      "created_at": "2026-12-15T23:10:24Z",
-      "id": 1498467972
-    },
-    "Bradley-bozkurt203/magix-vegas-pro-22-edit": {
-      "star": 402,
-      "created_at": "2026-12-15T23:02:17Z",
-      "id": 1498461784
-    },
-    "yildizalexis/gamemaker-enterprise": {
-      "star": 402,
-      "created_at": "2026-12-15T22:22:24Z",
-      "id": 1498430163
-    },
-    "greendesign29/magix-vegas-post-22": {
-      "star": 402,
-      "created_at": "2026-12-15T22:23:40Z",
-      "id": 1498431197
-    },
-    "priyakurt2007/reason-studios-mimic": {
-      "star": 400,
-      "created_at": "2026-12-15T23:16:50Z",
-      "id": 1498472699
-    },
     "minhdevtry/agy-byom": {
       "star": 400,
       "created_at": "2026-11-29T17:45:21Z",
       "id": 1476897088
-    },
-    "dungtorres/native-instruments-maschine-mk3": {
-      "star": 400,
-      "created_at": "2026-12-15T22:28:20Z",
-      "id": 1498434867
-    },
-    "beward3/corel-videostudio-ultimate-2025": {
-      "star": 400,
-      "created_at": "2026-12-15T22:28:26Z",
-      "id": 1498434952
-    },
-    "tree-fox-stone/eastwest-symphonic-choirs": {
-      "star": 400,
-      "created_at": "2026-12-15T22:57:04Z",
-      "id": 1498457829
     },
     "UW-Lab/UWLab": {
       "star": 400,
       "created_at": "2025-03-03T00:49:32Z",
       "id": 941738097
     },
-    "idebud1139/grass-valley-edius-x-workgroup": {
-      "star": 400,
-      "created_at": "2026-12-15T22:53:48Z",
-      "id": 1498455350
-    },
-    "webowlgreen/autodesk-fusion-2026": {
-      "star": 406,
-      "created_at": "2026-12-15T23:01:26Z",
-      "id": 1498461178
-    },
     "yreidev/workbuddy2api-panel": {
       "star": 406,
       "created_at": "2026-09-28T13:17:47Z",
       "id": 1392767712
-    },
-    "EmmaAydin6423/topaz-adjust-ai": {
-      "star": 406,
-      "created_at": "2026-12-15T22:27:39Z",
-      "id": 1498434365
-    },
-    "borisbailey2004/bitwig-producer": {
-      "star": 406,
-      "created_at": "2026-12-15T23:14:10Z",
-      "id": 1498470719
-    },
-    "olegt3am96/strezov-sampling-afflatus-chapter-i-strings": {
-      "star": 406,
-      "created_at": "2026-12-15T22:09:53Z",
-      "id": 1498419767
-    },
-    "Wojcik-na591/cinesamples-cinebrass-core": {
-      "star": 406,
-      "created_at": "2026-12-15T22:39:54Z",
-      "id": 1498444439
-    },
-    "Ramirezthomas/adobe-substance-3d-painter-2026": {
-      "star": 404,
-      "created_at": "2026-12-15T22:10:58Z",
-      "id": 1498420694
-    },
-    "Bmorgan2006/motu-machfive-3": {
-      "star": 404,
-      "created_at": "2026-12-15T22:31:31Z",
-      "id": 1498437353
-    },
-    "pandeyyong85/soundtrap-for-education": {
-      "star": 404,
-      "created_at": "2026-12-15T22:26:11Z",
-      "id": 1498433218
-    },
-    "wijayaana05/heavyocity-scoring-guitars-2": {
-      "star": 404,
-      "created_at": "2026-12-15T22:12:05Z",
-      "id": 1498421587
-    },
-    "patchslow7594/blackmagic-atem-software-control": {
-      "star": 404,
-      "created_at": "2026-12-15T22:44:37Z",
-      "id": 1498448097
-    },
-    "Birdwolfopen/cinesamples-cinewinds-core": {
-      "star": 404,
-      "created_at": "2026-12-15T22:52:29Z",
-      "id": 1498454300
-    },
-    "Greendebugh1gh/chaos-v-ray-7-for-revit": {
-      "star": 404,
-      "created_at": "2026-12-15T22:38:52Z",
-      "id": 1498443586
     },
     "kaosZL/ZL_Musicos": {
       "star": 404,
       "created_at": "2026-06-25T09:48:10Z",
       "id": 1280131777
     },
-    "Softpatchtree70/gb-studio": {
-      "star": 412,
-      "created_at": "2026-12-15T22:30:04Z",
-      "id": 1498436207
-    },
     "TongmingLAIC/openvelaAgent": {
       "star": 475,
       "created_at": "2026-11-24T08:11:51Z",
       "id": 1469846910
-    },
-    "mergesun2005/arturia-efx-fragments": {
-      "star": 410,
-      "created_at": "2026-12-15T22:15:15Z",
-      "id": 1498424169
-    },
-    "opensmalltech/autodesk-autocad-mep-2026": {
-      "star": 410,
-      "created_at": "2026-12-15T22:30:05Z",
-      "id": 1498436224
     },
     "jasonwcfan/doctran": {
       "star": 507,
@@ -1311046,71 +1308313,6 @@
       "star": 438,
       "created_at": "2026-12-22T22:53:57Z",
       "id": 1507838675
-    },
-    "long-git-sea9677/spitfire-audio-olafur-arnalds-composer-toolkit": {
-      "star": 402,
-      "created_at": "2026-12-15T22:20:22Z",
-      "id": 1498428611
-    },
-    "SergeyMenon/ujam-beatmaker-nemesis": {
-      "star": 402,
-      "created_at": "2026-12-15T22:24:50Z",
-      "id": 1498432101
-    },
-    "Hill-rain8674/pixel-fx-designer": {
-      "star": 402,
-      "created_at": "2026-12-15T22:30:33Z",
-      "id": 1498436585
-    },
-    "polina-richardson3/xsplit-gamecaster-premium": {
-      "star": 402,
-      "created_at": "2026-12-15T23:10:38Z",
-      "id": 1498468148
-    },
-    "Gitni50/steinberg-groove-agent-5": {
-      "star": 402,
-      "created_at": "2026-12-15T22:36:04Z",
-      "id": 1498441309
-    },
-    "prasetyo-white/maxon-redshift-2025": {
-      "star": 406,
-      "created_at": "2026-12-15T22:22:28Z",
-      "id": 1498430227
-    },
-    "sdk-snow/spitfire-audio-bbc-symphony-orchestra-pro": {
-      "star": 406,
-      "created_at": "2026-12-15T22:11:18Z",
-      "id": 1498420966
-    },
-    "Bayusite284/8dio-lacrimosa-choirs": {
-      "star": 406,
-      "created_at": "2026-12-15T22:13:52Z",
-      "id": 1498423034
-    },
-    "albertof05/xln-audio-life": {
-      "star": 406,
-      "created_at": "2026-12-15T22:15:43Z",
-      "id": 1498424646
-    },
-    "Laur403/ujam-virtual-bassist-rowdy-2": {
-      "star": 406,
-      "created_at": "2026-12-15T22:47:57Z",
-      "id": 1498450638
-    },
-    "Jeffreykumar/ujam-beatmaker-hustle": {
-      "star": 406,
-      "created_at": "2026-12-15T22:28:22Z",
-      "id": 1498434893
-    },
-    "Gardner-zeynep06/telestream-wirecast-gear": {
-      "star": 406,
-      "created_at": "2026-12-15T22:41:40Z",
-      "id": 1498445865
-    },
-    "servermoon35/xsplit-broadcaster-premium": {
-      "star": 401,
-      "created_at": "2026-12-15T22:29:32Z",
-      "id": 1498435789
     },
     "VITA-MLLM/Long-VITA": {
       "star": 400,
@@ -1311132,16 +1308334,6 @@
       "created_at": "2023-12-03T15:53:52Z",
       "id": 726856524
     },
-    "shanekurt36/corel-corelcad-2025": {
-      "star": 400,
-      "created_at": "2026-12-15T22:09:57Z",
-      "id": 1498419823
-    },
-    "jie-aslan7279/phoenix-fd": {
-      "star": 400,
-      "created_at": "2026-12-15T23:04:07Z",
-      "id": 1498463116
-    },
     "pansyjs/watermark": {
       "star": 400,
       "created_at": "2020-11-02T15:01:38Z",
@@ -1311156,11 +1308348,6 @@
       "star": 400,
       "created_at": "2018-03-23T03:17:49Z",
       "id": 126427031
-    },
-    "Debuglab1994/prodad-vitascene-v5": {
-      "star": 400,
-      "created_at": "2026-12-15T22:38:48Z",
-      "id": 1498443508
     },
     "Aetherinox/csf-firewall": {
       "star": 400,
@@ -1311177,61 +1308364,6 @@
       "created_at": "2026-06-11T13:43:16Z",
       "id": 1266297388
     },
-    "pallaviramos/corel-motionstudio-3d": {
-      "star": 400,
-      "created_at": "2026-12-15T23:04:52Z",
-      "id": 1498463659
-    },
-    "dylanmittal/8dio-agitato-legato": {
-      "star": 400,
-      "created_at": "2026-12-15T22:15:48Z",
-      "id": 1498424721
-    },
-    "sdkowl7583/on1-nonoise-ai-2025": {
-      "star": 400,
-      "created_at": "2026-12-15T22:17:03Z",
-      "id": 1498425936
-    },
-    "Haticenikitin/autodesk-alias-concept-2026": {
-      "star": 400,
-      "created_at": "2026-12-15T22:37:54Z",
-      "id": 1498442831
-    },
-    "WilliamsBobby16/vmix-se": {
-      "star": 403,
-      "created_at": "2026-12-15T22:39:22Z",
-      "id": 1498444029
-    },
-    "mikhailovlinh/vienna-symphonic-library-synchron-pianos": {
-      "star": 403,
-      "created_at": "2026-12-15T22:34:05Z",
-      "id": 1498439625
-    },
-    "script-fast-free/spitfire-audio-albion-tundra": {
-      "star": 403,
-      "created_at": "2026-12-15T23:01:56Z",
-      "id": 1498461562
-    },
-    "New-tree07/arturia-efx-refract": {
-      "star": 403,
-      "created_at": "2026-12-15T22:45:47Z",
-      "id": 1498448952
-    },
-    "bigproxydebug/red-giant-vfx-suite-2026": {
-      "star": 403,
-      "created_at": "2026-12-15T23:13:09Z",
-      "id": 1498469980
-    },
-    "PramodChavez6/soundiron-emotional-piano": {
-      "star": 403,
-      "created_at": "2026-12-15T22:14:56Z",
-      "id": 1498423910
-    },
-    "emekac1/cinesamples-musio": {
-      "star": 412,
-      "created_at": "2026-12-15T23:16:00Z",
-      "id": 1498472080
-    },
     "halldivya/plugin-alliance-brainworx-bx-oberhausen": {
       "star": 446,
       "created_at": "2026-12-22T23:21:03Z",
@@ -1311241,21 +1308373,6 @@
       "star": 446,
       "created_at": "2026-11-20T04:47:55Z",
       "id": 1464991020
-    },
-    "ksenia1993/beatsource-dj": {
-      "star": 409,
-      "created_at": "2026-12-15T22:26:12Z",
-      "id": 1498433226
-    },
-    "Okihu71/tracktion-waveform-13-free": {
-      "star": 409,
-      "created_at": "2026-12-15T22:31:18Z",
-      "id": 1498437163
-    },
-    "Net-corE-dark/otoy-octanerender-enterprise": {
-      "star": 409,
-      "created_at": "2026-12-15T22:19:50Z",
-      "id": 1498428143
     },
     "ashhart/HKV": {
       "star": 741,
@@ -1311271,86 +1308388,6 @@
       "star": 426,
       "created_at": "2026-12-24T06:06:07Z",
       "id": 1509690247
-    },
-    "prpetrov5435/vienna-symphonic-library-vienna-ensemble-pro-7": {
-      "star": 402,
-      "created_at": "2026-12-15T22:20:39Z",
-      "id": 1498428836
-    },
-    "Codjua59/vmix-hd": {
-      "star": 406,
-      "created_at": "2026-12-15T22:37:48Z",
-      "id": 1498442731
-    },
-    "Teamcode96/autodesk-docs": {
-      "star": 406,
-      "created_at": "2026-12-15T22:14:45Z",
-      "id": 1498423762
-    },
-    "rafael-media/cinesamples-abbey-road-orchestra": {
-      "star": 406,
-      "created_at": "2026-12-15T22:49:19Z",
-      "id": 1498451686
-    },
-    "Alexandera2004/otoy-octanerender-for-blender": {
-      "star": 406,
-      "created_at": "2026-12-15T22:43:12Z",
-      "id": 1498446986
-    },
-    "Stackcommitsoft/blender-4-3": {
-      "star": 406,
-      "created_at": "2026-12-15T23:13:42Z",
-      "id": 1498470389
-    },
-    "blackdesign58/presonus-studio-one-7-artist": {
-      "star": 406,
-      "created_at": "2026-12-15T22:36:59Z",
-      "id": 1498442026
-    },
-    "dev-soft-8/arturia-augmented-woodwinds": {
-      "star": 406,
-      "created_at": "2026-12-15T22:08:26Z",
-      "id": 1498418561
-    },
-    "Dorothy-smith75/u-he-runciter": {
-      "star": 406,
-      "created_at": "2026-12-15T22:43:33Z",
-      "id": 1498447304
-    },
-    "EkaterinaWorks1989/xsplit-presenter": {
-      "star": 406,
-      "created_at": "2026-12-15T23:15:26Z",
-      "id": 1498471651
-    },
-    "guzman1989/chaos-v-ray-7-for-sketchup": {
-      "star": 403,
-      "created_at": "2026-12-15T22:16:29Z",
-      "id": 1498425375
-    },
-    "Themba-sanchez/arturia-augmented-grand-piano": {
-      "star": 403,
-      "created_at": "2026-12-15T22:08:18Z",
-      "id": 1498418452
-    },
-    "fajaralekseev9/dxtory-pro": {
-      "star": 403,
-      "created_at": "2026-12-15T22:20:20Z",
-      "id": 1498428599
-    },
-    "parthribeiro/thinkbox-deadline-10": {
-      "star": 403,
-      "created_at": "2026-12-15T22:19:31Z",
-      "id": 1498427884
-    },
-    "Butlergerald04/eastwest-ministry-of-rock-2": {
-      "star": 403,
-      "created_at": "2026-12-15T22:29:43Z",
-      "id": 1498435944
-    },
-    "pooja-aguilar/chaos-scans": {
-      "star": 403,
-      "created_at": "2026-12-15T22:28:10Z",
-      "id": 1498434734
     },
     "oxylabs/oxymouse": {
       "star": 403,
@@ -1311377,11 +1308414,6 @@
       "created_at": "2026-05-01T16:31:18Z",
       "id": 1226626731
     },
-    "Query-app52/techsmith-relay": {
-      "star": 400,
-      "created_at": "2026-12-15T22:32:03Z",
-      "id": 1498437780
-    },
     "GGBond-GIS/Orillusion_TileEarth": {
       "star": 400,
       "created_at": "2023-06-03T09:43:46Z",
@@ -1311397,165 +1308429,30 @@
       "created_at": "2020-05-07T19:33:13Z",
       "id": 262141303
     },
-    "wojcikhao41/keyshot-enterprise-2024": {
-      "star": 400,
-      "created_at": "2026-12-15T22:39:18Z",
-      "id": 1498443973
-    },
     "golang/perf": {
       "star": 400,
       "created_at": "2016-12-20T19:47:21Z",
       "id": 76986795
-    },
-    "ramirezshirley136/eastwest-hollywood-solo-violin": {
-      "star": 400,
-      "created_at": "2026-12-15T23:20:17Z",
-      "id": 1498475306
-    },
-    "workswarmloud/spine-professional": {
-      "star": 409,
-      "created_at": "2026-12-15T22:53:36Z",
-      "id": 1498455192
-    },
-    "jenkinsyong4/steinberg-cubase-14-elements": {
-      "star": 409,
-      "created_at": "2026-12-15T22:39:39Z",
-      "id": 1498444249
-    },
-    "Limaramon/reason-studios-reason": {
-      "star": 406,
-      "created_at": "2026-12-15T22:49:01Z",
-      "id": 1498451452
-    },
-    "luopablo/native-instruments-vari-comp": {
-      "star": 406,
-      "created_at": "2026-12-15T22:29:58Z",
-      "id": 1498436121
-    },
-    "Svetlana-silva/bitwig-essentials": {
-      "star": 406,
-      "created_at": "2026-12-15T22:17:49Z",
-      "id": 1498426517
     },
     "sjtu-epcc/HBF-EventLab": {
       "star": 403,
       "created_at": "2026-10-10T07:27:49Z",
       "id": 1412901746
     },
-    "studio-ide62/live2d-cubism-editor": {
-      "star": 403,
-      "created_at": "2026-12-15T22:56:04Z",
-      "id": 1498457061
-    },
-    "frankw8231/magix-sound-forge-pro-18-suite": {
-      "star": 403,
-      "created_at": "2026-12-15T22:55:24Z",
-      "id": 1498456573
-    },
-    "JianWijaya/heavyocity-gravity-pack-2": {
-      "star": 403,
-      "created_at": "2026-12-15T22:40:40Z",
-      "id": 1498445063
-    },
-    "phong-arslan55/filmora-scrn": {
-      "star": 403,
-      "created_at": "2026-12-15T22:42:38Z",
-      "id": 1498446587
-    },
-    "pandeyfeng7/alien-skin-exposure-x7": {
-      "star": 403,
-      "created_at": "2026-12-15T22:35:27Z",
-      "id": 1498440780
-    },
-    "Tendai30/arturia-minifreak-v": {
-      "star": 403,
-      "created_at": "2026-12-15T22:33:48Z",
-      "id": 1498439342
-    },
-    "xuem1ller/topaz-video-enhance-ai-4": {
-      "star": 403,
-      "created_at": "2026-12-15T22:53:26Z",
-      "id": 1498455067
-    },
-    "Christinegunes/magix-spectralayers-pro-11": {
-      "star": 409,
-      "created_at": "2026-12-15T22:58:16Z",
-      "id": 1498458748
-    },
     "reubenstr/ElectroPup": {
       "star": 400,
       "created_at": "2024-08-25T17:31:34Z",
       "id": 847390503
-    },
-    "gardner780/snagit-2025": {
-      "star": 400,
-      "created_at": "2026-12-15T22:35:51Z",
-      "id": 1498441143
     },
     "etewiah/awesome-real-estate": {
       "star": 400,
       "created_at": "2017-08-07T03:56:17Z",
       "id": 99534860
     },
-    "trungru1z8/otoy-octanerender-for-unity": {
-      "star": 400,
-      "created_at": "2026-12-15T22:08:15Z",
-      "id": 1498418389
-    },
-    "Red-de5ign9847/foundry-hiero-15": {
-      "star": 400,
-      "created_at": "2026-12-15T22:46:07Z",
-      "id": 1498449180
-    },
-    "theresarogers/chaos-v-ray-7-for-maya": {
-      "star": 400,
-      "created_at": "2026-12-15T22:08:16Z",
-      "id": 1498418418
-    },
     "carolynparker6312/fabfilter-pro-q-3": {
       "star": 452,
       "created_at": "2026-12-22T22:56:15Z",
       "id": 1507840660
-    },
-    "Annarivera34/strezov-sampling-thunder-ensemble-brass": {
-      "star": 403,
-      "created_at": "2026-12-15T23:13:44Z",
-      "id": 1498470419
-    },
-    "HungEvans90/toon-boom-harmony-24-premium": {
-      "star": 403,
-      "created_at": "2026-12-15T22:43:37Z",
-      "id": 1498447366
-    },
-    "coremoonlabs9448/mixxx-2-4": {
-      "star": 403,
-      "created_at": "2026-12-15T22:58:59Z",
-      "id": 1498459326
-    },
-    "code-small08/doodly-enterprise": {
-      "star": 403,
-      "created_at": "2026-12-15T22:12:11Z",
-      "id": 1498421673
-    },
-    "marcusdeshmukh/spitfire-audio-chamber-strings": {
-      "star": 403,
-      "created_at": "2026-12-15T22:38:03Z",
-      "id": 1498442931
-    },
-    "treestarcode/topaz-denoise-ai-4": {
-      "star": 403,
-      "created_at": "2026-12-15T22:40:43Z",
-      "id": 1498445091
-    },
-    "BhaveshAslan19/ohm-studio-pro": {
-      "star": 403,
-      "created_at": "2026-12-15T22:51:48Z",
-      "id": 1498453848
-    },
-    "kgomez4734/sidefx-houdini-20-5": {
-      "star": 403,
-      "created_at": "2026-12-15T22:46:15Z",
-      "id": 1498449285
     },
     "fisherwan47/softube-mastering-transformer": {
       "star": 441,
@@ -1311622,31 +1308519,6 @@
       "star": 1295,
       "created_at": "2022-02-17T04:02:18Z",
       "id": 460275381
-    },
-    "Grace-kusuma/stride-engine": {
-      "star": 425,
-      "created_at": "2026-12-15T22:18:30Z",
-      "id": 1498427076
-    },
-    "High-repo-hub/movavi-slideshow-maker-2025": {
-      "star": 444,
-      "created_at": "2026-12-15T22:27:55Z",
-      "id": 1498434565
-    },
-    "hrogers1989/aura-video-editor": {
-      "star": 439,
-      "created_at": "2026-12-15T23:05:22Z",
-      "id": 1498464044
-    },
-    "azevedoirfan63/magix-movie-studio-2026-suite": {
-      "star": 432,
-      "created_at": "2026-12-15T22:47:05Z",
-      "id": 1498449992
-    },
-    "Colinio4424/acdsee-luxea-video-editor-7": {
-      "star": 448,
-      "created_at": "2026-12-15T22:10:21Z",
-      "id": 1498420186
     },
     "AliSharjeell/BUADive": {
       "star": 713,
@@ -1311729,56 +1308601,6 @@
       "gh_desc": "container image to single executable compiler",
       "id": 759159073
     },
-    "shaneozkan/steinberg-wavelab-elements-12": {
-      "star": 442,
-      "created_at": "2026-12-15T23:11:22Z",
-      "id": 1498468661
-    },
-    "poojaalvarez/filmora-business": {
-      "star": 436,
-      "created_at": "2026-12-15T22:47:56Z",
-      "id": 1498450631
-    },
-    "Juan-dubey2004/cyberlink-colordirector-365": {
-      "star": 435,
-      "created_at": "2026-12-15T22:50:38Z",
-      "id": 1498452814
-    },
-    "Fast-plus1990/newbluefx-titler-pro-7-ultimate": {
-      "star": 428,
-      "created_at": "2026-12-15T22:33:44Z",
-      "id": 1498439292
-    },
-    "Clientnetpatch72/iclone-8-pipeline": {
-      "star": 440,
-      "created_at": "2026-12-15T22:42:47Z",
-      "id": 1498446686
-    },
-    "greenowlpatch63/epic-games-unreal-engine-5-5": {
-      "star": 433,
-      "created_at": "2026-12-15T23:04:40Z",
-      "id": 1498463496
-    },
-    "Rudib2004/chaos-v-ray-7-for-unreal": {
-      "star": 430,
-      "created_at": "2026-12-15T22:12:02Z",
-      "id": 1498421547
-    },
-    "svetlanataylor/quixel-bridge": {
-      "star": 427,
-      "created_at": "2026-12-15T22:42:00Z",
-      "id": 1498446124
-    },
-    "bayusoft2038/o3de-open-3d-engine": {
-      "star": 438,
-      "created_at": "2026-12-15T23:03:14Z",
-      "id": 1498462444
-    },
-    "woods6205/ren-py-8": {
-      "star": 435,
-      "created_at": "2026-12-15T23:09:33Z",
-      "id": 1498467329
-    },
     "Erraticer/errasynth": {
       "star": 408,
       "created_at": "2026-10-18T07:27:47Z",
@@ -1311823,11 +1308645,6 @@
       "gh_desc": "📈 Beautiful, high-performance Graphs and Charts for React Native built with Skia",
       "id": 486967534
     },
-    "kaminskilawrence42/world-machine-2024-pro": {
-      "star": 441,
-      "created_at": "2026-12-15T22:11:19Z",
-      "id": 1498420977
-    },
     "rehuan/AI-ANSWER-ASSISTANT": {
       "star": 400,
       "created_at": "2025-12-16T07:04:06Z",
@@ -1311837,11 +1308654,6 @@
       "star": 400,
       "created_at": "2026-03-18T21:50:10Z",
       "id": 1185714860
-    },
-    "Syncdebugsmall72/vienna-symphonic-library-bbo-prometheus": {
-      "star": 436,
-      "created_at": "2026-12-15T22:37:13Z",
-      "id": 1498442214
     },
     "Li-Evan/BloomTutor": {
       "star": 402,
@@ -1311882,21 +1308694,6 @@
       "star": 433,
       "created_at": "2026-11-29T18:44:27Z",
       "id": 1476948936
-    },
-    "romana81/avid-newscutter": {
-      "star": 446,
-      "created_at": "2026-12-15T22:23:37Z",
-      "id": 1498431147
-    },
-    "KernelOwlOld/avid-pro-tools-artist": {
-      "star": 436,
-      "created_at": "2026-12-15T22:42:51Z",
-      "id": 1498446722
-    },
-    "tendaikuznetsov/audio-imperia-talos-vol-1": {
-      "star": 432,
-      "created_at": "2026-12-15T23:07:05Z",
-      "id": 1498465349
     },
     "liuguowei4/LocalDoc": {
       "star": 408,
@@ -1312000,20 +1308797,10 @@
       "gh_desc": "Browser extension to curate, annotate, and discuss the most valuable content and ideas on the web. As individuals, teams and communities.",
       "id": 86941132
     },
-    "bear-solutions2005/serato-sample-2": {
-      "star": 438,
-      "created_at": "2026-12-15T22:52:35Z",
-      "id": 1498454377
-    },
     "matheusmongarde/pega-oferta": {
       "star": 403,
       "created_at": "2026-11-26T22:27:22Z",
       "id": 1473732246
-    },
-    "Igorcbraz/GitAscii": {
-      "star": 400,
-      "created_at": "2026-07-28T19:01:49Z",
-      "id": 1315342334
     },
     "zhinea/tinydroid": {
       "star": 1002,
@@ -1312052,70 +1308839,15 @@
       "created_at": "2011-10-12T23:39:37Z",
       "id": 2566218
     },
-    "georgeruiz9434/eastwest-stormdrum-3": {
-      "star": 443,
-      "created_at": "2026-12-15T22:56:15Z",
-      "id": 1498457183
-    },
     "OpenRaiser/EduGraph": {
       "star": 425,
       "created_at": "2026-11-09T05:22:11Z",
       "id": 1450967846
     },
-    "CacheLabs2006/acdsee-gemstone-photo-editor-12": {
-      "star": 440,
-      "created_at": "2026-12-15T22:36:07Z",
-      "id": 1498441344
-    },
-    "wei-murphy1989/chaos-v-ray-7-for-houdini": {
-      "star": 440,
-      "created_at": "2026-12-15T23:14:33Z",
-      "id": 1498471004
-    },
-    "Dustewart/houdini-indie-20": {
-      "star": 440,
-      "created_at": "2026-12-15T22:09:42Z",
-      "id": 1498419587
-    },
     "iexexchanger/tron-api-php": {
       "star": 435,
       "created_at": "2018-09-11T08:25:37Z",
       "id": 148285134
-    },
-    "AmberFedorov897/chaos-v-ray-7-for-rhino": {
-      "star": 437,
-      "created_at": "2026-12-15T22:49:58Z",
-      "id": 1498452199
-    },
-    "CarmenOzkan/construct-3-business": {
-      "star": 437,
-      "created_at": "2026-12-15T22:26:39Z",
-      "id": 1498433600
-    },
-    "Servsip/native-instruments-phasis": {
-      "star": 443,
-      "created_at": "2026-12-15T23:09:35Z",
-      "id": 1498467340
-    },
-    "daniel-barnes2005/toontrack-metal-machine-ezx": {
-      "star": 443,
-      "created_at": "2026-12-15T22:15:20Z",
-      "id": 1498424261
-    },
-    "gunesmohamed/heavyocity-symphonic-destruction": {
-      "star": 440,
-      "created_at": "2026-12-15T22:10:05Z",
-      "id": 1498419933
-    },
-    "Iyer229/e-on-vue-infinite": {
-      "star": 440,
-      "created_at": "2026-12-15T23:01:27Z",
-      "id": 1498461192
-    },
-    "Baker-alan/impact-soundworks-shreddage-3-precision": {
-      "star": 431,
-      "created_at": "2026-12-15T23:10:05Z",
-      "id": 1498467706
     },
     "Link-248/asterwake": {
       "star": 411,
@@ -1312127,11 +1308859,6 @@
       "created_at": "2026-09-26T18:12:57Z",
       "id": 1389630159
     },
-    "juzhang1999/ai-image-enlarger-pro": {
-      "star": 434,
-      "created_at": "2026-12-15T23:08:32Z",
-      "id": 1498466526
-    },
     "Sensifai-BV/hydra": {
       "star": 407,
       "created_at": "2026-08-15T14:20:36Z",
@@ -1312141,21 +1308868,6 @@
       "star": 591,
       "created_at": "2026-10-12T12:30:06Z",
       "id": 1415571946
-    },
-    "stephanieworks/toontrack-grand-piano-ezx": {
-      "star": 440,
-      "created_at": "2026-12-15T23:14:29Z",
-      "id": 1498470931
-    },
-    "ifeanyiward/on1-sky-swap-ai": {
-      "star": 439,
-      "created_at": "2026-12-15T22:10:14Z",
-      "id": 1498420070
-    },
-    "annabennett6/thinkbox-krakatoa-mx": {
-      "star": 431,
-      "created_at": "2026-12-15T22:51:13Z",
-      "id": 1498453369
     },
     "MadStudioRoblox/ProfileStore": {
       "star": 401,
@@ -1312177,16 +1308889,6 @@
       "created_at": "2018-08-04T14:47:00Z",
       "id": 143537200
     },
-    "zainabnguyen/e-on-vue-xstream": {
-      "star": 454,
-      "created_at": "2026-12-15T22:23:28Z",
-      "id": 1498431037
-    },
-    "Peoliveira5720/arturia-v-collection-11": {
-      "star": 457,
-      "created_at": "2026-12-15T23:08:36Z",
-      "id": 1498466571
-    },
     "meowsora/bloub": {
       "star": 457,
       "created_at": "2026-12-15T16:17:54Z",
@@ -1312201,66 +1308903,6 @@
       "star": 971,
       "created_at": "2026-12-23T17:13:21Z",
       "id": 1508986927
-    },
-    "Semyon487/red-giant-universe-2026": {
-      "star": 436,
-      "created_at": "2026-12-15T23:17:48Z",
-      "id": 1498473425
-    },
-    "galihansari20/cyberlink-media-suite-365": {
-      "star": 436,
-      "created_at": "2026-12-15T22:53:18Z",
-      "id": 1498454936
-    },
-    "jagdish-solutions975/spitfire-audio-albion-neo": {
-      "star": 436,
-      "created_at": "2026-12-15T22:33:28Z",
-      "id": 1498439050
-    },
-    "showard1985/reason-studios-reason-lite": {
-      "star": 436,
-      "created_at": "2026-12-15T22:26:17Z",
-      "id": 1498433287
-    },
-    "gonzalezguo1987/zynewave-podium-4": {
-      "star": 436,
-      "created_at": "2026-12-15T23:08:34Z",
-      "id": 1498466544
-    },
-    "adelza1990/movavi-academic": {
-      "star": 437,
-      "created_at": "2026-12-15T22:21:29Z",
-      "id": 1498429480
-    },
-    "Labrainflux/epic-games-realitycapture": {
-      "star": 437,
-      "created_at": "2026-12-15T23:02:00Z",
-      "id": 1498461599
-    },
-    "nodesun939/autodesk-flare-2026": {
-      "star": 439,
-      "created_at": "2026-12-15T22:31:46Z",
-      "id": 1498437556
-    },
-    "dedishah/mixvibes-remixlive": {
-      "star": 444,
-      "created_at": "2026-12-15T22:40:22Z",
-      "id": 1498444808
-    },
-    "vxiao264/on1-photo-raw-2025": {
-      "star": 444,
-      "created_at": "2026-12-15T22:42:27Z",
-      "id": 1498446449
-    },
-    "lake-dev-client864/rebus-farm-service": {
-      "star": 442,
-      "created_at": "2026-12-15T23:00:38Z",
-      "id": 1498460569
-    },
-    "Ucheaslan2008/virtualdj-2024-pro": {
-      "star": 442,
-      "created_at": "2026-12-15T22:22:40Z",
-      "id": 1498430397
     },
     "nishant-Tiwari24/notype": {
       "star": 413,
@@ -1312297,16 +1308939,6 @@
       "created_at": "2026-10-06T13:58:52Z",
       "id": 1407399172
     },
-    "Albertchauhan/wirecast-studio-16": {
-      "star": 433,
-      "created_at": "2026-12-15T23:15:07Z",
-      "id": 1498471418
-    },
-    "farai5966/native-instruments-choral": {
-      "star": 433,
-      "created_at": "2026-12-15T23:03:54Z",
-      "id": 1498462943
-    },
     "justinterviewed/interview-questions": {
       "star": 970,
       "created_at": "2026-12-22T04:08:36Z",
@@ -1312321,21 +1308953,6 @@
       "star": 435,
       "created_at": "2026-11-24T09:29:34Z",
       "id": 1469930750
-    },
-    "studiowebwood/arturia-microfreak-v": {
-      "star": 435,
-      "created_at": "2026-12-15T23:06:34Z",
-      "id": 1498464949
-    },
-    "AnilCarter/tracktion-collective": {
-      "star": 444,
-      "created_at": "2026-12-15T23:07:04Z",
-      "id": 1498465338
-    },
-    "Turner2005/steinberg-cubase-14-pro": {
-      "star": 444,
-      "created_at": "2026-12-15T23:14:53Z",
-      "id": 1498471247
     },
     "RokkuDayo/ForzaXboxOne_ExtraOptions": {
       "star": 409,
@@ -1312382,11 +1308999,6 @@
       "created_at": "2026-12-22T22:46:22Z",
       "id": 1507831977
     },
-    "shan-sanchez/eastwest-voices-of-soul": {
-      "star": 447,
-      "created_at": "2026-12-15T23:07:14Z",
-      "id": 1498465468
-    },
     "7-Zip-ZS/7-Zip-zstd": {
       "star": 7213,
       "created_at": "2016-06-25T19:19:58Z",
@@ -1312417,56 +1309029,6 @@
       "id": 1514814516,
       "desc": "项目定位与用途:\nDroidmony是一款在Android手机上直接运行华为HarmonyOS 7的开源应用。它无需Root权限或虚拟机环境，旨在将手机版与桌面版HarmonyOS移植至非华为Android设备。该项目通过替换系统内核的方式，使用户能够在现有Android硬件上体验完整的鸿蒙操作系统界面与基础功能，目前仍处于开发测试阶段，支持部分高通骁龙机型。\n\n解决的问题:\n该项目主要解决非华为Android设备用户无法原生体验HarmonyOS生态的痛点。传统方案依赖虚拟机或Root修改系统，存在性能损耗大、兼容性差或操作门槛高等问题。Droidmony通过直接接管CPU运行与内核替换机制，在保持系统轻量化的同时，实现了鸿蒙界面与底层硬件的初步对接，降低了跨系统体验的技术门槛。\n\n使用场景:\n目标用户为热衷于系统移植、鸿蒙生态体验者及开发者。典型场景包括：在支持的高通骁龙手机上并行运行多个鸿蒙容器以测试应用；利用GPU加速查看120Hz流畅的桌面与设置界面；通过内置工具修改设备信息、开启Root Shell或安装未签名HAP应用；以及通过三指菜单调出PC键盘与性能监控面板进行日常交互与调试。\n\n技术架构与特性:\n项目采用运行时替换内核的架构，程序直接运行于手机CPU。核心特性包括支持多容器隔离、调用手机GPU实现120Hz图形渲染与WebGL、同步Android网络与电池状态、支持安装未签名HAP应用及内置Root Shell与日志查看工具。近期提交持续优化帧率同步、Mali GPU驱动适配及终端刷新问题，但蓝牙、NFC、通话等硬件功能尚未支持。",
       "desc_updated_at": "2026-12-30"
-    },
-    "ahmeta2/vmix-call": {
-      "star": 435,
-      "created_at": "2026-12-15T22:54:32Z",
-      "id": 1498455891
-    },
-    "Henderson-sofia/gamemaker-studio-2-ultimate": {
-      "star": 435,
-      "created_at": "2026-12-15T22:50:15Z",
-      "id": 1498452471
-    },
-    "Core-rain2005/chaos-phoenix-5": {
-      "star": 444,
-      "created_at": "2026-12-15T22:17:56Z",
-      "id": 1498426621
-    },
-    "dmitryteam/spitfire-audio-bbc-symphony-orchestra-discover": {
-      "star": 430,
-      "created_at": "2026-12-15T23:00:35Z",
-      "id": 1498460534
-    },
-    "teabi49/native-instruments-freak": {
-      "star": 439,
-      "created_at": "2026-12-15T23:01:08Z",
-      "id": 1498460974
-    },
-    "linkoldgood/movavi-picverse-2": {
-      "star": 439,
-      "created_at": "2026-12-15T22:51:13Z",
-      "id": 1498453367
-    },
-    "OwlLabs2003/project-sam-swing-more": {
-      "star": 439,
-      "created_at": "2026-12-15T22:15:40Z",
-      "id": 1498424591
-    },
-    "zielinskidiane/eastwest-spaces-ii": {
-      "star": 442,
-      "created_at": "2026-12-15T23:08:35Z",
-      "id": 1498466565
-    },
-    "irfansystems/mixcraft-10-recording-studio": {
-      "star": 442,
-      "created_at": "2026-12-15T22:24:22Z",
-      "id": 1498431741
-    },
-    "Dhruvdesign93/eastwest-hollywood-solo-cello": {
-      "star": 442,
-      "created_at": "2026-12-15T22:26:15Z",
-      "id": 1498433268
     },
     "kevin-2023-code/Tech-OA-Questions": {
       "star": 404,
@@ -1312528,100 +1309090,25 @@
       "created_at": "2026-12-28T07:09:24Z",
       "id": 1514758103
     },
-    "Camilak908/reallusion-headshot-plug-in": {
-      "star": 435,
-      "created_at": "2026-12-15T22:08:17Z",
-      "id": 1498418421
-    },
-    "CardosoJordan/harrison-mixbus32c-10": {
-      "star": 435,
-      "created_at": "2026-12-15T22:59:14Z",
-      "id": 1498459542
-    },
-    "marilynio43/filmlight-baselight-student": {
-      "star": 435,
-      "created_at": "2026-12-15T23:14:58Z",
-      "id": 1498471304
-    },
-    "Poojatarasov40/arturia-augmented-brass": {
-      "star": 430,
-      "created_at": "2026-12-15T22:41:08Z",
-      "id": 1498445441
-    },
-    "SeaFlux696/chaos-v-ray-7-for-cinema-4d": {
-      "star": 430,
-      "created_at": "2026-12-15T22:43:59Z",
-      "id": 1498447630
-    },
     "SawellApp/Daily-H1B-Sponsorship-Positions-2027": {
       "star": 423,
       "created_at": "2026-12-27T09:28:02Z",
       "id": 1513558830
-    },
-    "jacobvar94/clip-studio-modeler": {
-      "star": 438,
-      "created_at": "2026-12-15T22:58:17Z",
-      "id": 1498458768
-    },
-    "rainclientbuild/phase-one-capture-one-enterprise": {
-      "star": 438,
-      "created_at": "2026-12-15T22:47:36Z",
-      "id": 1498450367
-    },
-    "clouddevsea/magix-acid-pro-11-suite": {
-      "star": 441,
-      "created_at": "2026-12-15T22:42:20Z",
-      "id": 1498446347
-    },
-    "Phillipsheather34/thinkbox-stoke-mx": {
-      "star": 427,
-      "created_at": "2026-12-15T22:46:44Z",
-      "id": 1498449687
-    },
-    "wallace-betty05/8dio-majestica": {
-      "star": 426,
-      "created_at": "2026-12-15T22:53:29Z",
-      "id": 1498455097
     },
     "jaykwok/jav-sub": {
       "star": 404,
       "created_at": "2026-05-03T05:28:37Z",
       "id": 1227745768
     },
-    "harold-online1663/filmlight-baselight-editions": {
-      "star": 450,
-      "created_at": "2026-12-15T22:59:03Z",
-      "id": 1498459376
-    },
     "huggingface/oppi": {
       "star": 421,
       "created_at": "2026-11-27T07:51:51Z",
       "id": 1474136960
     },
-    "Davidmittal/genarts-sapphire": {
-      "star": 435,
-      "created_at": "2026-12-15T23:01:36Z",
-      "id": 1498461326
-    },
-    "jiang-keith43/spitfire-audio-albion-colossus": {
-      "star": 435,
-      "created_at": "2026-12-15T22:33:53Z",
-      "id": 1498439441
-    },
-    "Pratamaanil/otoy-octanerender-prime": {
-      "star": 438,
-      "created_at": "2026-12-15T22:34:11Z",
-      "id": 1498439710
-    },
     "egoist/asuka": {
       "star": 403,
       "created_at": "2026-10-29T17:21:52Z",
       "id": 1438739024
-    },
-    "petersonantonio476/magix-vegas-dvd-architect": {
-      "star": 449,
-      "created_at": "2026-12-15T23:15:43Z",
-      "id": 1498471867
     },
     "phoneintel/phoneintel": {
       "star": 400,
@@ -1312643,30 +1309130,10 @@
       "created_at": "2025-05-20T06:42:45Z",
       "id": 986807456
     },
-    "Dogangopal1992/fxpansion-bfd3": {
-      "star": 432,
-      "created_at": "2026-12-15T23:16:10Z",
-      "id": 1498472199
-    },
     "JoseSethi23/heavyocity-forzo-modern-brass": {
       "star": 458,
       "created_at": "2026-12-15T22:11:20Z",
       "id": 1498420999
-    },
-    "ForgeKernelGit477/native-instruments-komplete-15-ultimate-collectors-edition": {
-      "star": 438,
-      "created_at": "2026-12-15T23:18:54Z",
-      "id": 1498474243
-    },
-    "olga-alekseev/output-analog-strings": {
-      "star": 438,
-      "created_at": "2026-12-15T22:46:47Z",
-      "id": 1498449739
-    },
-    "douglas8058/adobe-incopy-2026": {
-      "star": 441,
-      "created_at": "2026-12-15T22:51:25Z",
-      "id": 1498453535
     },
     "choprashashank05/waves-tune": {
       "star": 486,
@@ -1312698,31 +1309165,6 @@
       "created_at": "2026-12-13T13:43:35Z",
       "id": 1495073695
     },
-    "cliemeh91/on1-resize-ai-2025": {
-      "star": 441,
-      "created_at": "2026-12-15T22:43:43Z",
-      "id": 1498447429
-    },
-    "quiet-debug-south/videoscribe-pro": {
-      "star": 432,
-      "created_at": "2026-12-15T22:37:52Z",
-      "id": 1498442810
-    },
-    "Owlstackpatch/audiomodern-riffer-3": {
-      "star": 432,
-      "created_at": "2026-12-15T22:32:11Z",
-      "id": 1498437870
-    },
-    "shorthawknew/cyberlink-audiodirector-365": {
-      "star": 432,
-      "created_at": "2026-12-15T22:21:48Z",
-      "id": 1498429717
-    },
-    "KarimDelgado648/fxhome-hitfilm-pro-2024": {
-      "star": 438,
-      "created_at": "2026-12-15T22:09:49Z",
-      "id": 1498419697
-    },
     "unobserved-io/Furtherance": {
       "star": 400,
       "created_at": "2022-02-18T15:16:43Z",
@@ -1312733,20 +1309175,10 @@
       "created_at": "2026-12-27T14:16:30Z",
       "id": 1513840871
     },
-    "Belyaevprecious1990/adobe-character-animator-2026": {
-      "star": 432,
-      "created_at": "2026-12-15T22:55:24Z",
-      "id": 1498456572
-    },
     "cirrus-agents/cirrus-search": {
       "star": 415,
       "created_at": "2026-12-16T18:51:04Z",
       "id": 1499669905
-    },
-    "naveenpeng/pyxel-edit": {
-      "star": 446,
-      "created_at": "2026-12-15T23:02:37Z",
-      "id": 1498461995
     },
     "OpenCut-app/editor": {
       "star": 79587,
@@ -1313025,21 +1309457,6 @@
       "desc": "项目定位与用途:\nThinkRail 是一款由 JetBrains 孵化的智能代理型集成开发环境。它围绕 pi 编码代理构建，旨在通过持续学习项目上下文来优化开发体验。项目核心在于提供丰富的交互界面，使代理能够基于活体规范与可复用技能积累持久的项目知识，并逐步构建自身能力。同时，项目正逐步完善扩展支持，允许代理根据用户的实际工作流自主创建所需工具，实现开发环境的自我进化。\n\n解决的问题:\n传统开发环境中，AI 代理往往缺乏对项目的长期记忆与上下文理解，导致重复劳动与指令偏差。ThinkRail 通过引入隔离工作区与活体规范机制，解决了代理知识碎片化与并行任务冲突的问题。它将工作严格隔离在独立的 git worktree 中，避免代理操作干扰主分支，同时通过持久化规范记录与技能复用，使代理能够准确理解项目架构，显著降低人工干预成本与合并冲突风险。\n\n使用场景:\n该项目主要面向需要进行复杂功能开发、多分支并行迭代或频繁进行代码重构的开发者。典型场景包括：利用隔离工作区进行特性开发或实验性重构，代理在独立分支上并行执行任务后自动合并有效结果；结合活体规范进行长期项目维护，使代理持续学习代码库演进；以及通过自定义扩展与技能库，适配特定技术栈或企业内部开发规范，提升自动化编码效率。\n\n技术架构与特性:\n项目底层依托 pi 编码代理与 git worktree 实现工作区隔离与并行处理，支持将现有工作区直接挂载或直接在项目根目录操作。架构上采用工作区、规范与技能三层知识管理模型，代理操作结果与代码变更实时同步至规范树。近期更新显示项目已集成多语言本地化支持，修复了特定大模型流式解析问题，并持续优化首次运行引导与界面组件系统，呈现桌面与 Web 端协同演进路线。",
       "desc_updated_at": "2026-10-28"
     },
-    "IceNetworkCompress/lossless-scaling": {
-      "star": 1035,
-      "created_at": "2026-06-10T18:05:31Z",
-      "id": 1265375251
-    },
-    "StoragePhase/GTA-6-KytyPS5-GTA6-GTAVI": {
-      "star": 1046,
-      "created_at": "2026-09-26T23:54:51Z",
-      "id": 1389889007
-    },
-    "Winnerencondense/Rob-Run-Cheats": {
-      "star": 1045,
-      "created_at": "2026-09-26T23:54:14Z",
-      "id": 1389888703
-    },
     "ZiChuanLan/Resource-radar": {
       "star": 542,
       "created_at": "2026-11-12T09:08:11Z",
@@ -1313052,30 +1309469,15 @@
       "created_at": "2026-09-19T10:13:26Z",
       "id": 1377011754
     },
-    "sunelephanttruss/Rob-Run-Renz-External": {
-      "star": 1280,
-      "created_at": "2026-09-27T04:55:11Z",
-      "id": 1390142791
-    },
     "hannob/passportcerts": {
       "star": 428,
       "created_at": "2026-12-18T19:46:43Z",
       "id": 1502488304
     },
-    "Carmenn2008/8dio-hybrid-tools-series": {
-      "star": 454,
-      "created_at": "2026-12-15T22:31:47Z",
-      "id": 1498437570
-    },
     "Noblenacabin/creamapi": {
       "star": 1749,
       "created_at": "2026-06-22T23:06:55Z",
       "id": 1277455570
-    },
-    "Gripamongfreeze/Valorant-Menu": {
-      "star": 2402,
-      "created_at": "2026-06-10T18:11:15Z",
-      "id": 1265380422
     },
     "andrewtdiz/anime-pilot": {
       "star": 1157,
@@ -1313088,11 +1309490,6 @@
       "star": 466,
       "created_at": "2026-12-28T17:24:40Z",
       "id": 1515465395
-    },
-    "ExcellenceHorse/Lossless-Scaling-FrameGen": {
-      "star": 963,
-      "created_at": "2026-10-16T12:24:12Z",
-      "id": 1422127922
     },
     "ken-0819/SIM-Air": {
       "star": 431,
@@ -1313156,11 +1309553,6 @@
       "created_at": "2026-11-19T19:56:50Z",
       "id": 1464601861
     },
-    "protonmonitortwist/GTA-6-RENZ-PC-PORT": {
-      "star": 504,
-      "created_at": "2026-09-27T04:56:15Z",
-      "id": 1390144182
-    },
     "wanghao221/moyu": {
       "star": 1130,
       "created_at": "2021-09-22T03:10:47Z",
@@ -1313170,11 +1309562,6 @@
       "star": 434,
       "created_at": "2026-06-10T18:08:21Z",
       "id": 1265377809
-    },
-    "FreewayHelper45/roblox-solara": {
-      "star": 1050,
-      "created_at": "2026-10-03T07:56:40Z",
-      "id": 1402851131
     },
     "elsyegvirre/Clipboard-crypto-guard": {
       "star": 477,
@@ -1313190,11 +1309577,6 @@
       "star": 951,
       "created_at": "2026-10-03T07:57:09Z",
       "id": 1402851903
-    },
-    "FogTsuchikage/Lossless-Scaling-Desktop": {
-      "star": 1108,
-      "created_at": "2026-12-29T21:05:14Z",
-      "id": 1517209808
     },
     "tinkerglass-org/tinkerglass": {
       "star": 401,
@@ -1313236,11 +1309618,6 @@
       "created_at": "2026-08-23T23:49:01Z",
       "id": 1344324855
     },
-    "Centeroverball/gta6-pc-port-windows": {
-      "star": 413,
-      "created_at": "2026-09-27T10:26:35Z",
-      "id": 1390629591
-    },
     "TeamBitChord/BitChord-PC": {
       "star": 408,
       "created_at": "2026-12-16T10:17:53Z",
@@ -1313271,11 +1309648,6 @@
       "created_at": "2026-12-28T20:20:34Z",
       "id": 1515658454
     },
-    "cligir800/grass-valley-edius-x-pro": {
-      "star": 484,
-      "created_at": "2026-12-15T22:49:31Z",
-      "id": 1498451825
-    },
     "uamo11/OpenManager": {
       "star": 608,
       "created_at": "2026-10-29T16:28:14Z",
@@ -1313286,11 +1309658,6 @@
       "created_at": "2026-12-28T08:46:30Z",
       "id": 1514856878
     },
-    "emberlightningabide/GTA-VI-PC-PORT": {
-      "star": 1428,
-      "created_at": "2026-06-10T18:09:05Z",
-      "id": 1265378450
-    },
     "SSS-Sunshine/QwenDive": {
       "star": 401,
       "created_at": "2026-12-26T10:37:48Z",
@@ -1313300,11 +1309667,6 @@
       "star": 597,
       "created_at": "2026-12-23T20:03:51Z",
       "id": 1509178319
-    },
-    "nataliarichardson/phase-one-capture-one-for-sony": {
-      "star": 459,
-      "created_at": "2026-12-15T22:08:18Z",
-      "id": 1498418450
     },
     "jotage0410/genealogia-brasil": {
       "star": 489,
@@ -1313340,16 +1309702,6 @@
       "star": 410,
       "created_at": "2026-12-04T11:34:08Z",
       "id": 1483419469
-    },
-    "StarAdvisorFlash/rob-run-cheats": {
-      "star": 1224,
-      "created_at": "2026-06-10T18:05:18Z",
-      "id": 1265375055
-    },
-    "John-brown2/skylum-luminar-ai": {
-      "star": 481,
-      "created_at": "2026-12-15T22:25:37Z",
-      "id": 1498432774
     },
     "haumacher/phoneblock": {
       "star": 400,
@@ -1313500,6 +1309852,742 @@
       "star": 426,
       "created_at": "2026-10-29T05:03:04Z",
       "id": 1437969335
+    },
+    "ilyssa-software/jarvis": {
+      "star": 1461,
+      "created_at": "2025-08-19T18:27:53Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "assistant",
+        "health",
+        "machine-learning",
+        "mcp",
+        "nutrition",
+        "privacy",
+        "private",
+        "search",
+        "searching",
+        "voice"
+      ],
+      "gh_desc": "A 100% private AI voice assistant that lives on your computer (works offline). Talk naturally as if Jarvis is a third person in the room, and get conversational responses. It remembers everything, knows location and time, can check the web, control Chrome, track nutrition, and more with support for unlimited MCPs / tools without context rot.",
+      "id": 1040940947
+    },
+    "future-agi/trajectdb": {
+      "star": 463,
+      "created_at": "2026-12-14T13:27:06Z",
+      "id": 1496369507
+    },
+    "nickvasilescu/bot-hq": {
+      "star": 400,
+      "created_at": "2026-11-11T08:23:30Z",
+      "id": 1453710213
+    },
+    "mnfst/manifest": {
+      "star": 7335,
+      "created_at": "2022-09-27T16:33:35Z",
+      "desc": "智能模型路由系统，可帮助个人 AI 代理降低高达 70% 的调用成本。",
+      "language": "TypeScript",
+      "topics": [
+        "cheap",
+        "cost-tracking",
+        "hermes-agent",
+        "llm-observability",
+        "llm-router",
+        "open",
+        "openclaw",
+        "openclaw-extension",
+        "openclaw-plugin",
+        "personal-ai",
+        "token-tracking"
+      ],
+      "desc_updated_at": "2026-05-19",
+      "gh_desc": "Smart Model Routing for Personal AI Agents. Cut Costs up to 70% 🦞👧🦚",
+      "id": 542185751
+    },
+    "simeronAI/marlin": {
+      "star": 420,
+      "created_at": "2026-12-24T13:38:43Z",
+      "id": 1510168906
+    },
+    "lukaizj/prompt-gallery": {
+      "star": 626,
+      "created_at": "2026-12-24T03:18:41Z",
+      "id": 1509545434
+    },
+    "guchengwuyue/yshop-crm": {
+      "star": 1813,
+      "created_at": "2019-11-07T13:53:52Z",
+      "desc": "",
+      "language": "Java",
+      "topics": [],
+      "gh_desc": "yshop-crm意象CRM系统(支持企业微信)，专门为企业销售团队量身定制的工具(且支持多租户与SCRM企业微信)，全面解决企业销售团队的全流程客户服务难题旨在助力企业销售全流程精细化、数字化管理，全面解决企业销售团绩，技术： SpringBoot3、Spring Security OAuth2、MybatisPlus、SpringSecurity、jwt、redis、Vue3的前后端分离的系统",
+      "id": 220248572
+    },
+    "dragonflydb/piko": {
+      "star": 2178,
+      "created_at": "2024-03-19T05:45:47Z",
+      "desc": "",
+      "language": "Go",
+      "topics": [
+        "golang",
+        "http",
+        "http-proxy",
+        "reverse-proxy",
+        "tunneling"
+      ],
+      "gh_desc": "An open-source alternative to Ngrok, designed to serve production traffic and be simple to host (particularly on Kubernetes)",
+      "id": 774198099
+    },
+    "electkismet/AxData": {
+      "star": 402,
+      "created_at": "2026-07-05T23:30:52Z",
+      "id": 1290413181
+    },
+    "web-devkits/Wasmnizer-ts": {
+      "star": 400,
+      "created_at": "2023-09-07T10:37:56Z",
+      "id": 688431872
+    },
+    "majidmanzarpour/blender-game-skills": {
+      "star": 403,
+      "created_at": "2026-09-24T00:08:40Z",
+      "id": 1384352924
+    },
+    "DeadInternetStudios/wet-pixels": {
+      "star": 2710,
+      "created_at": "2026-12-30T17:21:59Z",
+      "id": 1518415022
+    },
+    "thumanggors/cancut": {
+      "star": 507,
+      "created_at": "2026-12-28T04:40:20Z",
+      "id": 1514621812
+    },
+    "owndev/Open-WebUI-Functions": {
+      "star": 400,
+      "created_at": "2025-01-26T14:09:44Z",
+      "id": 922548230
+    },
+    "toadmytoad/ironbar": {
+      "star": 1420,
+      "created_at": "2022-08-13T20:24:06Z",
+      "desc": "",
+      "language": "Rust",
+      "topics": [
+        "bar",
+        "desktop",
+        "gtk",
+        "gtk-layer-shell",
+        "gtk4",
+        "hyprland",
+        "ironbar",
+        "niri",
+        "rust",
+        "sway",
+        "wayland",
+        "wlroots"
+      ],
+      "gh_desc": "Customisable Wayland GTK4 bar written in Rust.",
+      "id": 524500186
+    },
+    "strands-agents/strands-decider": {
+      "star": 407,
+      "created_at": "2026-09-29T16:36:38Z",
+      "id": 1395995350
+    },
+    "kevinzhow/mili-tts": {
+      "star": 613,
+      "created_at": "2026-12-28T07:32:55Z",
+      "id": 1514781827
+    },
+    "Rain-kl/OpenFlare": {
+      "star": 402,
+      "created_at": "2026-03-09T15:20:39Z",
+      "id": 1176984194
+    },
+    "WhiteBr1ck/MyPlayerGO": {
+      "star": 408,
+      "created_at": "2026-12-18T14:43:33Z",
+      "id": 1502156542
+    },
+    "ubden/coff.dev": {
+      "star": 1572,
+      "created_at": "2023-01-20T14:13:04Z",
+      "id": 591338018
+    },
+    "kilolonion/agent-vscreen": {
+      "star": 414,
+      "created_at": "2026-11-07T15:51:54Z",
+      "id": 1449503656
+    },
+    "Mars-CRM-Agent/OpenSkydive": {
+      "star": 410,
+      "created_at": "2026-12-15T12:05:46Z",
+      "id": 1497727887
+    },
+    "QwenLM/open-computer-use": {
+      "star": 400,
+      "created_at": "2026-06-01T08:10:48Z",
+      "id": 1255841045
+    },
+    "ArcAnima/SnapRef": {
+      "star": 403,
+      "created_at": "2026-10-29T12:54:40Z",
+      "id": 1438419719
+    },
+    "OpenGhostAgent/OpenGhost": {
+      "star": 420,
+      "created_at": "2026-09-25T12:32:32Z",
+      "id": 1387462962
+    },
+    "chengrouter/chengos": {
+      "star": 400,
+      "created_at": "2026-04-28T00:03:01Z",
+      "id": 1223023145
+    },
+    "w95/awesome-claude-corporate-skills": {
+      "star": 400,
+      "created_at": "2026-02-26T09:22:49Z",
+      "id": 1167421624
+    },
+    "Forever-Engine/NVForever": {
+      "star": 404,
+      "created_at": "2026-10-06T17:02:47Z",
+      "id": 1407663999
+    },
+    "anomalyco/bleed": {
+      "star": 465,
+      "created_at": "2026-12-29T14:47:44Z",
+      "id": 1516759185
+    },
+    "AffPapa/Kaban": {
+      "star": 886,
+      "created_at": "2026-12-30T10:28:40Z",
+      "id": 1517932807
+    },
+    "yuzhiqiang1993/ScanX": {
+      "star": 2050,
+      "created_at": "2017-07-20T07:44:55Z",
+      "desc": "",
+      "language": "Java",
+      "topics": [
+        "google-zxing",
+        "zxing",
+        "zxing-library",
+        "zxing-qrcode"
+      ],
+      "gh_desc": "基于zxing的扫一扫，优化了扫描二维码速度，集成最新版本的jar包（zxing-core.jar 3.3.3），集成简单，速度快，可配置颜色，还有闪光灯，解析二维码图片，生成二维码等功能",
+      "id": 97806136
+    },
+    "wieslawsoltes/FerroUI": {
+      "star": 400,
+      "created_at": "2026-10-05T10:37:05Z",
+      "id": 1405576478
+    },
+    "d8349565/pdf-manage": {
+      "star": 402,
+      "created_at": "2026-10-10T12:10:22Z",
+      "id": 1413147607
+    },
+    "jhqxxx/aha": {
+      "star": 400,
+      "created_at": "2025-09-21T02:12:09Z",
+      "id": 1060986550
+    },
+    "caelyreth/incipit": {
+      "star": 400,
+      "created_at": "2026-10-28T05:14:28Z",
+      "id": 1436631025
+    },
+    "sam5epi0l/BotTuber": {
+      "star": 400,
+      "created_at": "2022-01-11T02:10:31Z",
+      "id": 446647062
+    },
+    "M87shaonv/workdaddy-M87": {
+      "star": 403,
+      "created_at": "2026-12-04T03:43:56Z",
+      "id": 1482984277
+    },
+    "Ajian-Motion/ajian-motion": {
+      "star": 430,
+      "created_at": "2026-12-24T12:24:24Z",
+      "id": 1510086073
+    },
+    "hashgraph-online/awesome-blood": {
+      "star": 408,
+      "created_at": "2026-12-23T15:57:08Z",
+      "id": 1508890826
+    },
+    "CrowdHailer/eyg-lang": {
+      "star": 403,
+      "created_at": "2021-07-15T11:03:40Z",
+      "id": 386258665
+    },
+    "will127534/FourThirdsEye": {
+      "star": 400,
+      "created_at": "2024-06-14T05:55:01Z",
+      "id": 814989802
+    },
+    "Alexxdal/ESP32WifiPhisher": {
+      "star": 400,
+      "created_at": "2024-11-15T15:49:56Z",
+      "id": 889096331
+    },
+    "El-EnderJ/NeoCalculator": {
+      "star": 400,
+      "created_at": "2026-02-15T16:07:36Z",
+      "id": 1158585927
+    },
+    "SupercmoHQ/superCMO-skills": {
+      "star": 403,
+      "created_at": "2026-07-24T11:38:27Z",
+      "id": 1310971691
+    },
+    "OskarGroth/ZeroKit": {
+      "star": 403,
+      "created_at": "2026-12-18T20:22:18Z",
+      "id": 1502519581
+    },
+    "luisMDev/game-mechanics-skill": {
+      "star": 483,
+      "created_at": "2026-12-30T01:21:27Z",
+      "id": 1517420558
+    },
+    "DuarteSantos8/openNutrition": {
+      "star": 410,
+      "created_at": "2026-10-09T13:09:00Z",
+      "id": 1411867049
+    },
+    "vasanthv/veenew": {
+      "star": 4193,
+      "created_at": "2020-03-10T05:59:00Z",
+      "desc": "",
+      "language": "JavaScript",
+      "topics": [],
+      "gh_desc": "Free group video call for the web. No signups. No downloads.",
+      "id": 246220204
+    },
+    "modulegumshoeyell/Rob-Run-Cheats": {
+      "star": 1035,
+      "created_at": "2026-09-26T23:55:15Z",
+      "id": 1389889218
+    },
+    "SamuraiServant/roblox-solara": {
+      "star": 1034,
+      "created_at": "2026-09-26T23:55:29Z",
+      "id": 1389889317
+    },
+    "neowarbleryell/canva-pro": {
+      "star": 876,
+      "created_at": "2026-06-10T15:03:12Z",
+      "id": 1265207528
+    },
+    "fuzionix/muse-os": {
+      "star": 419,
+      "created_at": "2026-12-27T06:31:12Z",
+      "id": 1513414907
+    },
+    "every-app/openhawk": {
+      "star": 633,
+      "created_at": "2026-12-28T18:16:03Z",
+      "id": 1515525498
+    },
+    "athuld/GoAndBypassCloudflare": {
+      "star": 400,
+      "created_at": "2026-12-18T19:29:05Z",
+      "id": 1502472523
+    },
+    "mino-minomushi/NatuPy": {
+      "star": 722,
+      "created_at": "2026-12-29T07:20:14Z",
+      "id": 1516241454
+    },
+    "trianglewarriorheed/Lossless-Scaling-FrameGen": {
+      "star": 650,
+      "created_at": "2026-09-26T23:55:48Z",
+      "id": 1389889472
+    },
+    "tmxk2020/ysp-live": {
+      "star": 417,
+      "created_at": "2026-10-30T09:02:48Z",
+      "id": 1439497275
+    },
+    "javicordero/cajonera": {
+      "star": 445,
+      "created_at": "2026-12-11T18:11:41Z",
+      "id": 1493024179
+    },
+    "canraenn9/solis": {
+      "star": 428,
+      "created_at": "2026-12-25T07:46:19Z",
+      "id": 1511098591
+    },
+    "34306/jinsb": {
+      "star": 559,
+      "created_at": "2026-12-30T14:23:02Z",
+      "id": 1518196844
+    },
+    "paintblacksmithheart/gta-6-density": {
+      "star": 490,
+      "created_at": "2026-09-27T10:21:01Z",
+      "id": 1390624375
+    },
+    "rokartur/bettercmdtab": {
+      "star": 569,
+      "created_at": "2026-05-22T13:50:33Z",
+      "id": 1246732609
+    },
+    "numtide/iets": {
+      "star": 405,
+      "created_at": "2026-09-16T17:29:05Z",
+      "id": 1373416872
+    },
+    "lyfiiu/FluidCursor": {
+      "star": 404,
+      "created_at": "2026-12-19T05:58:20Z",
+      "id": 1502909876
+    },
+    "traefik49/rustcht": {
+      "star": 466,
+      "created_at": "2026-12-26T20:46:02Z",
+      "id": 1513007709
+    },
+    "xraymemory/shrooms.md": {
+      "star": 694,
+      "created_at": "2026-12-30T15:46:02Z",
+      "id": 1518299922
+    },
+    "Spynovastaple/Lossless-Scaling-Desktop": {
+      "star": 1154,
+      "created_at": "2026-12-30T18:40:25Z",
+      "id": 1518505458
+    },
+    "kolbicz/Cyanide-terminus": {
+      "star": 602,
+      "created_at": "2026-12-26T03:18:04Z",
+      "id": 1512059343
+    },
+    "mattt/plonge": {
+      "star": 405,
+      "created_at": "2026-11-07T15:44:04Z",
+      "id": 1449497024
+    },
+    "TrueObject/chsrc": {
+      "star": 6802,
+      "created_at": "2023-09-03T01:36:28Z",
+      "desc": "",
+      "language": "C",
+      "topics": [
+        "archlinux",
+        "brew",
+        "c11",
+        "cargo",
+        "composer",
+        "cpan",
+        "debian",
+        "fedora",
+        "flathub",
+        "gem",
+        "guix",
+        "linux",
+        "macos",
+        "maven",
+        "nix",
+        "npm",
+        "pip",
+        "raku",
+        "ubuntu",
+        "windows"
+      ],
+      "gh_desc": "chsrc 全平台通用换源工具与框架. Change Source everywhere for every software",
+      "id": 686497147
+    },
+    "Lawyer-ray/FachuanHybridSystem": {
+      "star": 439,
+      "created_at": "2025-12-24T10:34:16Z",
+      "id": 1122237703
+    },
+    "HM-dev3/GameZ": {
+      "star": 416,
+      "created_at": "2026-11-28T19:36:19Z",
+      "id": 1475936382
+    },
+    "Scrakk-Team/bamboui": {
+      "star": 421,
+      "created_at": "2026-12-23T21:43:37Z",
+      "id": 1509274896
+    },
+    "SZK01010101010101/tesla-rootssh": {
+      "star": 424,
+      "created_at": "2026-12-23T06:46:21Z",
+      "id": 1508240560
+    },
+    "dxu/wobble-fx": {
+      "star": 411,
+      "created_at": "2026-12-23T21:23:37Z",
+      "id": 1509256058
+    },
+    "xskysharma/1-wave": {
+      "star": 407,
+      "created_at": "2026-12-26T19:04:09Z",
+      "id": 1512918578
+    },
+    "OmniAI-Lab-CUHKSZ/REAL_JEV": {
+      "star": 401,
+      "created_at": "2026-10-27T03:04:24Z",
+      "id": 1435182063
+    },
+    "Trinkle23897/beating-neural-nets": {
+      "star": 401,
+      "created_at": "2026-12-24T09:54:45Z",
+      "id": 1509927852
+    },
+    "Kaiser-DMr/Tesla-USB-Root": {
+      "star": 448,
+      "created_at": "2026-12-24T06:24:40Z",
+      "id": 1509707832
+    },
+    "stlin256/paper-broadside": {
+      "star": 806,
+      "created_at": "2026-12-29T07:53:03Z",
+      "id": 1516276481
+    },
+    "subliminal-org/subliminal": {
+      "star": 2651,
+      "created_at": "2011-07-05T00:24:23Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [],
+      "gh_desc": "Subtitles, faster than your thoughts",
+      "id": 1998014
+    },
+    "fjordmotormantomb/Rob-Run-Renz-Menu": {
+      "star": 1116,
+      "created_at": "2026-09-27T04:56:57Z",
+      "id": 1390144961
+    },
+    "Cyberdesgrid/Canva-Pro-Renz": {
+      "star": 681,
+      "created_at": "2026-09-27T04:56:15Z",
+      "id": 1390144184
+    },
+    "Hyori14/Test": {
+      "star": 642,
+      "created_at": "2026-12-29T09:18:25Z",
+      "id": 1516370892
+    },
+    "Mukicheung/Cue": {
+      "star": 413,
+      "created_at": "2026-10-11T11:47:52Z",
+      "id": 1414281907
+    },
+    "paipiange2/easygame": {
+      "star": 544,
+      "created_at": "2026-12-26T06:02:46Z",
+      "id": 1512174517
+    },
+    "SmokeSpinnerLine19/GTA-6-KytyPS5-GTA6-GTAVI": {
+      "star": 1060,
+      "created_at": "2026-09-26T23:55:54Z",
+      "id": 1389889521
+    },
+    "SmallOldRed2004/steinberg-halion-7": {
+      "star": 772,
+      "created_at": "2026-12-14T00:28:01Z",
+      "id": 1495636454
+    },
+    "limczhh/HyperLyric": {
+      "star": 401,
+      "created_at": "2026-03-16T15:30:43Z",
+      "id": 1183416563
+    },
+    "brightcraft/moonlight-tizen": {
+      "star": 401,
+      "created_at": "2023-11-02T18:32:27Z",
+      "id": 713545799
+    },
+    "lmdk1/AI-Ranklist": {
+      "star": 448,
+      "created_at": "2026-12-24T07:29:10Z",
+      "id": 1509772451
+    },
+    "Watchdogitsme/Win-lite": {
+      "star": 405,
+      "created_at": "2026-12-19T07:46:12Z",
+      "id": 1502991265
+    },
+    "Dafenxz0/blooddesk": {
+      "star": 614,
+      "created_at": "2026-12-26T23:14:01Z",
+      "id": 1513119743
+    },
+    "Sonicatpuzzle/lossless-scaling": {
+      "star": 1081,
+      "created_at": "2026-06-10T18:13:38Z",
+      "id": 1265382577
+    },
+    "buildcores/buildcores-open-db": {
+      "star": 400,
+      "created_at": "2025-04-03T12:04:57Z",
+      "id": 959820279
+    },
+    "sbaiahmed1/react-native-blur": {
+      "star": 400,
+      "created_at": "2025-06-13T03:34:57Z",
+      "id": 1001233029
+    },
+    "elder-plinius/GL4SS": {
+      "star": 400,
+      "created_at": "2026-07-31T04:18:54Z",
+      "id": 1317920550
+    },
+    "kimsooyoung/robotics_python": {
+      "star": 400,
+      "created_at": "2023-01-21T05:51:21Z",
+      "id": 591570423
+    },
+    "MTG/freesound": {
+      "star": 400,
+      "created_at": "2012-11-07T18:25:03Z",
+      "id": 6583992
+    },
+    "orlp/foldhash": {
+      "star": 400,
+      "created_at": "2024-08-12T20:26:13Z",
+      "id": 841644408
+    },
+    "poteto/verification-skill-example": {
+      "star": 447,
+      "created_at": "2026-07-30T20:07:47Z",
+      "id": 1317644120
+    },
+    "mihawk-99/PS5_Mariachii": {
+      "star": 402,
+      "created_at": "2026-12-20T04:43:08Z",
+      "id": 1503983509
+    },
+    "MiddleSupplier/voicechanger": {
+      "star": 582,
+      "created_at": "2026-06-10T18:08:29Z",
+      "id": 1265377918
+    },
+    "Lenfaa/SayHand": {
+      "star": 441,
+      "created_at": "2026-12-25T16:20:19Z",
+      "id": 1511572878
+    },
+    "hmason/pretraining-handbook": {
+      "star": 475,
+      "created_at": "2026-12-24T22:13:59Z",
+      "id": 1510680442
+    },
+    "Playmate111/Playmate2": {
+      "star": 427,
+      "created_at": "2025-10-13T08:39:54Z",
+      "id": 1075248313
+    },
+    "vahmoh/Veda": {
+      "star": 415,
+      "created_at": "2026-10-03T04:01:30Z",
+      "id": 1402635154
+    },
+    "cedar2025/Xboard-Node": {
+      "star": 400,
+      "created_at": "2026-03-14T17:45:53Z",
+      "id": 1181844192
+    },
+    "djc/oxish": {
+      "star": 400,
+      "created_at": "2025-01-08T13:49:38Z",
+      "id": 913861095
+    },
+    "rokartur/betteraudio": {
+      "star": 466,
+      "created_at": "2023-12-23T20:45:42Z",
+      "id": 735147494
+    },
+    "upchr/meow": {
+      "star": 517,
+      "created_at": "2026-11-09T07:36:07Z",
+      "id": 1451065801
+    },
+    "Capitalflocry/Renz-Hack-Client": {
+      "star": 452,
+      "created_at": "2026-08-21T14:55:48Z",
+      "id": 1341925704
+    },
+    "awesamarth/bloodify": {
+      "star": 430,
+      "created_at": "2026-12-27T18:08:59Z",
+      "id": 1514100127
+    },
+    "ajstrick81/morphe-androidtv-patches": {
+      "star": 400,
+      "created_at": "2026-05-16T21:28:43Z",
+      "id": 1241018623
+    },
+    "soyeb-jim285/hyprfm": {
+      "star": 400,
+      "created_at": "2026-03-26T06:40:01Z",
+      "id": 1192376096
+    },
+    "klirichek/zj-58": {
+      "star": 400,
+      "created_at": "2014-08-09T09:35:50Z",
+      "id": 22783271
+    },
+    "OneMoh/html-explainer": {
+      "star": 400,
+      "created_at": "2026-09-21T04:42:31Z",
+      "id": 1379093818
+    },
+    "shibten/SOLBE": {
+      "star": 480,
+      "created_at": "2026-12-30T10:46:28Z",
+      "id": 1517951512
+    },
+    "AgentExams/OlympicBench": {
+      "star": 412,
+      "created_at": "2026-12-08T17:01:07Z",
+      "id": 1488772328
+    },
+    "saferwall/pe": {
+      "star": 400,
+      "created_at": "2021-01-30T22:37:51Z",
+      "id": 334526274
+    },
+    "FPNDev/wpods": {
+      "star": 400,
+      "created_at": "2026-10-25T18:50:30Z",
+      "id": 1433525752
+    },
+    "Oliver-1-1/GhostMapper": {
+      "star": 400,
+      "created_at": "2023-10-31T11:26:33Z",
+      "id": 712388981
+    },
+    "buyun00/Summon-Bot": {
+      "star": 400,
+      "created_at": "2026-10-18T13:51:45Z",
+      "id": 1424427834
+    },
+    "yeonholee50/ampyfin": {
+      "star": 427,
+      "created_at": "2024-09-25T09:03:03Z",
+      "id": 862829962
+    },
+    "sqlsec/Snapdragon-Hackintosh": {
+      "star": 449,
+      "created_at": "2026-12-12T18:49:32Z",
+      "id": 1494252868
+    },
+    "aitvbee/tvbee-store": {
+      "star": 423,
+      "created_at": "2026-12-15T12:04:03Z",
+      "id": 1497725949
     }
   }
 }
