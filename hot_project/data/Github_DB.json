@@ -6213,31 +6213,6 @@
       "gh_desc": "Browser automation CLI for AI agents",
       "id": 1132001614
     },
-    "bytedance/UI-TARS-desktop": {
-      "star": 38340,
-      "created_at": "2025-01-19T09:04:43Z",
-      "desc": "项目定位与用途：\nUI-TARS-desktop 是由字节跳动推出的开源多模态 AI 智能体框架，旨在连接前沿 AI 模型与智能体基础设施。该项目定位为桌面端的智能操作平台，通过集成视觉语言模型与智能体技术，赋予 AI 理解图形用户界面并执行复杂任务的能力。其核心目标是构建一个通用的智能体栈，使 AI 能够像人类一样操作电脑软件，实现从感知到执行的闭环，推动多模态智能体在桌面环境中的落地应用。\n\n解决的问题：\n该项目主要解决传统 AI 模型难以直接操作图形用户界面、无法自主完成跨软件复杂任务的核心痛点。现有的大模型通常局限于文本交互，缺乏对屏幕视觉信息的深度理解及鼠标键盘的精准控制能力。UI-TARS-desktop 通过引入视觉感知与动作规划机制，填补了 AI 从“对话”到“实操”的鸿沟，解决了自动化流程中需要人工介入操作 GUI 的瓶颈，提升了任务执行的自主性与泛化能力。\n\n使用场景：\n典型应用场景包括桌面自动化办公、跨应用数据流转、复杂软件操作辅助及系统运维任务。目标用户涵盖需要提升工作效率的办公人员、致力于开发智能体应用的开发者以及希望探索 AI 自主操作能力的研究人员。例如，用户可让 AI 自动完成从浏览器获取数据并录入到本地文档的全流程，或在多个专业软件间进行协同操作，无需编写繁琐的脚本代码即可实现智能化交互。\n\n技术架构与特性：\n技术架构基于多模态智能体栈，融合了视觉语言模型与智能体基础设施，支持浏览器使用及计算机操作。核心特性包括对 GUI 界面的视觉理解、基于 MCP 协议的扩展能力以及模块化设计。项目标签显示其具备多模态感知、智能体编排及底层驱动能力，能够灵活适配不同的模型与工具链，通过标准化的接口连接各类 AI 模型，实现高效的视觉 - 动作协同，为构建下一代桌面智能体提供坚实基础。",
-      "language": "TypeScript",
-      "topics": [
-        "agent",
-        "agent-tars",
-        "browser-use",
-        "computer-use",
-        "cowork",
-        "gui-agent",
-        "gui-operator",
-        "mcp",
-        "mcp-server",
-        "multimodal",
-        "tars",
-        "ui-tars",
-        "vision",
-        "vlm"
-      ],
-      "desc_updated_at": "2026-05-02",
-      "gh_desc": "The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra",
-      "id": 918932603
-    },
     "ashishpatel26/500-AI-Agents-Projects": {
       "star": 35312,
       "created_at": "2024-12-20T13:37:15Z",
@@ -176045,15 +176020,6 @@
       "gh_desc": "Declarative pure-SQL schema management for MySQL and MariaDB",
       "id": 72486161
     },
-    "paullarionov/claude-certified-architect": {
-      "star": 4191,
-      "created_at": "2026-03-14T15:42:24Z",
-      "desc": "",
-      "language": "HTML",
-      "topics": [],
-      "gh_desc": "This repository contains study materials for the **Claude Certified Architect — Foundations** certification.",
-      "id": 1181765719
-    },
     "f0ng/autoDecoder": {
       "star": 1421,
       "created_at": "2022-03-26T10:13:56Z",
@@ -209033,15 +208999,6 @@
       ],
       "gh_desc": "Programming in MS Paint",
       "id": 113689101
-    },
-    "unixhot/waf": {
-      "star": 1450,
-      "created_at": "2015-09-14T02:22:41Z",
-      "desc": "",
-      "language": "Lua",
-      "topics": [],
-      "gh_desc": "使用Nginx+Lua实现的WAF（版本v1.0）",
-      "id": 42422224
     },
     "devopsgroup-io/vagrant-hostmanager": {
       "star": 1464,
@@ -271579,30 +271536,6 @@
       "language": "C++",
       "topics": [],
       "id": 24993103
-    },
-    "openaudible/openaudible": {
-      "star": 1822,
-      "created_at": "2017-12-18T23:54:26Z",
-      "desc": "",
-      "language": "Java",
-      "topics": [
-        "aax",
-        "audible",
-        "audible-converter",
-        "audio",
-        "audiobook",
-        "audiobook-manager",
-        "audiobook-player",
-        "book",
-        "desktop-application",
-        "linux",
-        "m4b",
-        "mac",
-        "mp3",
-        "windows"
-      ],
-      "gh_desc": "Audiobook Manager for Audible Users",
-      "id": 114699273
     },
     "ExpediaGroup/graphql-kotlin": {
       "star": 1803,
@@ -478905,27 +478838,6 @@
       "gh_desc": "A Central Control Plane for AWS Permissions and Access",
       "id": 221489076
     },
-    "lonng/nano": {
-      "star": 3212,
-      "created_at": "2017-08-02T06:05:14Z",
-      "desc": "",
-      "language": "Go",
-      "topics": [
-        "distributed-systems",
-        "game",
-        "golang",
-        "json",
-        "lightweight",
-        "micro",
-        "networking",
-        "protobuf",
-        "server",
-        "tcp-server",
-        "websocket-server"
-      ],
-      "gh_desc": "Lightweight, facility, high performance golang based game server framework",
-      "id": 99078544
-    },
     "intel/acat": {
       "star": 3232,
       "created_at": "2015-02-17T22:36:34Z",
@@ -659721,25 +659633,6 @@
       "gh_desc": "Generate types and converters from JSON, Schema, and GraphQL",
       "id": 97062850
     },
-    "bulletphysics/bullet3": {
-      "star": 14636,
-      "created_at": "2011-04-12T18:45:08Z",
-      "desc": "",
-      "language": "C++",
-      "topics": [
-        "computer-animation",
-        "game-development",
-        "kinematics",
-        "pybullet",
-        "reinforcement-learning",
-        "robotics",
-        "simulation",
-        "simulator",
-        "virtual-reality"
-      ],
-      "gh_desc": "Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.",
-      "id": 1605598
-    },
     "virgili0/Virgilio": {
       "star": 14907,
       "created_at": "2019-03-12T18:45:36Z",
@@ -780751,11 +780644,6 @@
       "created_at": "2018-09-03T08:48:59Z",
       "id": 147177211
     },
-    "farseer-go/fs": {
-      "star": 550,
-      "created_at": "2022-07-11T15:58:27Z",
-      "id": 512821805
-    },
     "Saseke/poseidon": {
       "star": 547,
       "created_at": "2018-09-20T12:18:58Z",
@@ -783220,11 +783108,6 @@
       "star": 959,
       "created_at": "2019-10-23T05:36:59Z",
       "id": 216976365
-    },
-    "lonng/nanoserver": {
-      "star": 954,
-      "created_at": "2018-06-12T03:19:29Z",
-      "id": 137011273
     },
     "wingkwong/leetcode-the-hard-way": {
       "star": 953,
@@ -817249,11 +817132,6 @@
       "created_at": "2012-03-13T17:56:05Z",
       "id": 3709502
     },
-    "Adamant-im/adamant": {
-      "star": 928,
-      "created_at": "2017-09-21T08:25:56Z",
-      "id": 104321627
-    },
     "paulmillr/noble-hashes": {
       "star": 895,
       "created_at": "2021-10-06T18:39:37Z",
@@ -817323,11 +817201,6 @@
       "star": 843,
       "created_at": "2014-05-09T21:11:10Z",
       "id": 19625745
-    },
-    "Adamant-im/adamant-tradebot": {
-      "star": 839,
-      "created_at": "2020-03-12T07:20:00Z",
-      "id": 246768611
     },
     "bonesoul/CoiniumServ": {
       "star": 836,
@@ -817408,11 +817281,6 @@
       "star": 787,
       "created_at": "2018-04-23T00:45:12Z",
       "id": 130620696
-    },
-    "Adamant-im/adamant-im": {
-      "star": 787,
-      "created_at": "2017-09-22T20:46:48Z",
-      "id": 104517377
     },
     "taniman/profit-trailer": {
       "star": 785,
@@ -830919,11 +830787,6 @@
       "created_at": "2016-04-11T17:15:56Z",
       "id": 55992036
     },
-    "everett7623/airport-recommendations-2026": {
-      "star": 555,
-      "created_at": "2026-01-29T07:17:25Z",
-      "id": 1144903702
-    },
     "comunica/comunica": {
       "star": 575,
       "created_at": "2017-10-18T01:57:55Z",
@@ -835873,11 +835736,6 @@
       "star": 520,
       "created_at": "2026-02-10T15:09:13Z",
       "id": 1154594201
-    },
-    "Adamant-im/adamant-console": {
-      "star": 509,
-      "created_at": "2018-02-13T15:39:43Z",
-      "id": 121400596
     },
     "gabr42/OmniThreadLibrary": {
       "star": 508,
@@ -849086,11 +848944,6 @@
       "star": 604,
       "created_at": "2023-01-15T15:00:48Z",
       "id": 589244984
-    },
-    "pieroproietti/penguins-eggs-legacy": {
-      "star": 582,
-      "created_at": "2017-10-22T04:57:33Z",
-      "id": 107838602
     },
     "Koha-Community/Koha": {
       "star": 579,
@@ -868029,11 +867882,6 @@
       "star": 1078,
       "created_at": "2015-02-28T00:29:35Z",
       "id": 31445351
-    },
-    "jla524/fromthetensor": {
-      "star": 1084,
-      "created_at": "2022-04-10T04:55:23Z",
-      "id": 479916584
     },
     "freebasic/fbc": {
       "star": 1100,
@@ -914828,11 +914676,6 @@
       "created_at": "2023-03-12T11:07:23Z",
       "id": 612912524
     },
-    "GordonHong/dokit": {
-      "star": 528,
-      "created_at": "2019-10-16T02:03:07Z",
-      "id": 215434833
-    },
     "locationtech/geowave": {
       "star": 526,
       "created_at": "2014-06-03T15:39:29Z",
@@ -917479,11 +917322,6 @@
       "star": 575,
       "created_at": "2018-01-25T16:19:07Z",
       "id": 118936964
-    },
-    "Adamant-im/ETH-transactions-storage": {
-      "star": 575,
-      "created_at": "2018-10-26T07:49:19Z",
-      "id": 154797391
     },
     "Uniswap/v3-sdk": {
       "star": 566,
@@ -1073715,11 +1073553,6 @@
       "created_at": "2013-08-20T05:44:28Z",
       "id": 12235576
     },
-    "rphl/corona-widget": {
-      "star": 624,
-      "created_at": "2020-10-29T11:02:04Z",
-      "id": 308300676
-    },
     "Blecki/dwarfcorp": {
       "star": 624,
       "created_at": "2015-05-29T22:48:46Z",
@@ -1114684,11 +1114517,6 @@
       "created_at": "2019-04-18T19:19:55Z",
       "id": 182144708
     },
-    "tkosminov/nestjs-example": {
-      "star": 402,
-      "created_at": "2019-03-17T13:34:06Z",
-      "id": 176105789
-    },
     "lupu60/nestjs-toolbox": {
       "star": 402,
       "created_at": "2019-09-02T05:45:38Z",
@@ -1128758,11 +1128586,6 @@
       "created_at": "2014-01-16T03:48:22Z",
       "id": 15957187
     },
-    "Adamant-im/adamant-api-jsclient": {
-      "star": 479,
-      "created_at": "2018-11-27T15:55:17Z",
-      "id": 159361055
-    },
     "CoxxA/bitcoin-ahr999-HODL": {
       "star": 478,
       "created_at": "2020-08-23T11:46:02Z",
@@ -1131220,11 +1131043,6 @@
       "created_at": "2016-11-17T03:42:03Z",
       "id": 73987566
     },
-    "Adamant-im/pool": {
-      "star": 498,
-      "created_at": "2022-10-27T16:34:42Z",
-      "id": 558485710
-    },
     "MixinNetwork/android-app": {
       "star": 497,
       "created_at": "2018-04-27T04:33:24Z",
@@ -1131289,11 +1131107,6 @@
       "star": 472,
       "created_at": "2023-10-25T10:21:57Z",
       "id": 709750012
-    },
-    "Adamant-im/adamant-exchangebot": {
-      "star": 470,
-      "created_at": "2019-05-27T19:22:53Z",
-      "id": 188897992
     },
     "hackingthemarkets/tradingview-binance-strategy-alert-webhook": {
       "star": 464,
@@ -1131584,11 +1131397,6 @@
       "star": 486,
       "created_at": "2019-03-18T19:55:16Z",
       "id": 176359515
-    },
-    "EyuCoder/chatgpt-pro": {
-      "star": 483,
-      "created_at": "2022-12-23T12:28:03Z",
-      "id": 581518971
     },
     "EveSunMaple/Frosti": {
       "star": 482,
@@ -1132489,11 +1132297,6 @@
       "star": 402,
       "created_at": "2021-12-11T01:55:36Z",
       "id": 437162940
-    },
-    "neovim/homebrew-neovim": {
-      "star": 400,
-      "created_at": "2014-11-06T06:49:53Z",
-      "id": 26257767
     },
     "aws/bedrock-agentcore-starter-toolkit": {
       "star": 499,
@@ -1133770,16 +1133573,6 @@
       "created_at": "2022-11-07T22:40:19Z",
       "id": 563098217
     },
-    "Adamant-im/adamant-iOS": {
-      "star": 477,
-      "created_at": "2018-02-10T18:58:24Z",
-      "id": 121044572
-    },
-    "Adamant-im/adamant-explorer": {
-      "star": 476,
-      "created_at": "2017-09-22T11:50:35Z",
-      "id": 104468851
-    },
     "ethpandaops/ethereum-package": {
       "star": 473,
       "created_at": "2022-10-27T14:32:05Z",
@@ -1134639,11 +1134432,6 @@
       "star": 405,
       "created_at": "2021-09-16T11:04:34Z",
       "id": 407130594
-    },
-    "viko16/vue-ghpages-blog": {
-      "star": 400,
-      "created_at": "2015-11-17T09:47:58Z",
-      "id": 46337788
     },
     "AugurProject/augur-ui": {
       "star": 400,
@@ -1149852,11 +1149640,6 @@
       "star": 435,
       "created_at": "2020-04-28T18:26:49Z",
       "id": 259718912
-    },
-    "botiverse/agent-vault": {
-      "star": 435,
-      "created_at": "2026-02-19T04:29:51Z",
-      "id": 1161411885
     },
     "YJDoc2/8086-Emulator": {
       "star": 435,
@@ -1165946,11 +1165729,6 @@
       "star": 401,
       "created_at": "2017-09-24T00:32:17Z",
       "id": 104607892
-    },
-    "s282730788/RealTool": {
-      "star": 401,
-      "created_at": "2022-10-18T11:15:17Z",
-      "id": 553535906
     },
     "CreativeTools/3DBenchy": {
       "star": 401,
@@ -1204902,11 +1204680,6 @@
       "created_at": "2021-04-28T01:08:06Z",
       "id": 362297303
     },
-    "reveny/Android-GUI-Injector": {
-      "star": 443,
-      "created_at": "2022-10-06T18:03:06Z",
-      "id": 546828303
-    },
     "benb0jangles/FlySky-i6-Mod-": {
       "star": 443,
       "created_at": "2015-11-24T19:06:40Z",
@@ -1221527,11 +1221300,6 @@
       "created_at": "2014-03-14T02:28:45Z",
       "id": 17733039
     },
-    "Adamant-im/adamant-coinoptimus": {
-      "star": 417,
-      "created_at": "2023-03-27T15:00:12Z",
-      "id": 619860182
-    },
     "spatie/laravel-varnish": {
       "star": 417,
       "created_at": "2016-11-04T09:43:27Z",
@@ -1228166,11 +1227934,6 @@
       "star": 471,
       "created_at": "2022-04-26T00:12:58Z",
       "id": 485575526
-    },
-    "pwncollege/dojo": {
-      "star": 471,
-      "created_at": "2019-08-30T18:49:25Z",
-      "id": 205439527
     },
     "mushanshitiancai/vscode-paste-image": {
       "star": 471,
@@ -1239540,11 +1239303,6 @@
       "id": 1267145484,
       "desc": "项目定位与用途:\nMagnitude 是一款开源的模型推理引擎，旨在将大型模型智能分散部署于用户的 GPU、内存与 SSD 中，使其能够在日常使用的 Mac 和 PC 上流畅运行。该项目提供跨平台客户端与命令行工具，支持一键连接用户现有的 AI 代理或开发环境，降低本地运行开源模型的门槛，让开发者与爱好者无需依赖云端算力即可在本地设备上进行模型推理与交互。\n\n解决的问题:\n传统本地大模型推理高度依赖昂贵的专业硬件或云端 API，普通用户往往因显存不足或算力受限而无法运行开源模型。Magnitude 通过跨硬件资源调度技术，有效缓解了单一设备显存瓶颈问题，使模型能够自动拆分并协同利用 GPU、系统内存与固态硬盘。同时，它简化了本地推理服务的配置流程，解决了多平台兼容差、与现有开发工具链集成困难等痛点。\n\n使用场景:\n该项目主要面向个人开发者、独立软件工程师及 AI 爱好者。典型场景包括：在消费级笔记本或台式机本地运行开源大语言模型进行代码辅助与文本生成；结合现有 AI 代理工具实现离线或低延迟的本地化智能交互；在注重数据隐私的环境中部署私有化推理服务。此外，服务器管理员也可通过 CLI 或 Docker 快速搭建轻量级本地推理节点，满足日常开发与测试需求。\n\n技术架构与特性:\n项目采用跨平台架构设计，全面支持 Apple Silicon、NVIDIA、AMD、Intel 芯片及纯 CPU 环境，并提供多系统安装包。核心特性包括模型资源跨硬件的智能调度、一键式代理工具集成以及基于 Electron 的桌面客户端。近期提交记录显示项目持续优化 CUDA 与 Vulkan 底层计算管线，修复了流状态同步与内存屏障问题，并完善了版本更新恢复机制，保障了多硬件环境下的推理稳定性。",
       "desc_updated_at": "2026-12-09"
-    },
-    "s1dashu/director": {
-      "star": 468,
-      "created_at": "2026-07-31T13:32:12Z",
-      "id": 1318382587
     },
     "aqm857886159/Nomi": {
       "star": 403,
@@ -1264936,11 +1264694,6 @@
       "created_at": "2025-04-18T19:35:44Z",
       "id": 968815309
     },
-    "mw00/project-maya": {
-      "star": 511,
-      "created_at": "2026-10-06T22:55:13Z",
-      "id": 1407997858
-    },
     "ARahim3/DigUp": {
       "star": 1317,
       "created_at": "2026-10-08T20:37:51Z",
@@ -1274036,11 +1273789,6 @@
       "created_at": "2010-03-16T18:45:15Z",
       "id": 565426
     },
-    "oosexgang/hakios-xnu-kernel": {
-      "star": 648,
-      "created_at": "2026-10-22T06:20:11Z",
-      "id": 1429328794
-    },
     "auscaster/icey": {
       "star": 1365,
       "created_at": "2012-02-23T11:55:51Z",
@@ -1276053,13 +1275801,6 @@
       "created_at": "2014-02-08T10:56:32Z",
       "id": 16641254
     },
-    "realidkroo/Mochy-Music": {
-      "star": 406,
-      "created_at": "2026-06-15T12:13:15Z",
-      "id": 1270126592,
-      "desc": "项目定位与用途:\nMochy Music 是一款面向 Android 平台的开源现代音乐播放器。该项目致力于提供界面简洁、设计时尚的音频播放体验，内置丰富的基础与进阶功能。作为完全开源的项目，它旨在为用户提供一个轻量且高度可定制的本地音乐管理工具，满足日常听歌、歌单整理与音频播放的核心需求。\n\n解决的问题:\n该项目主要解决商业音乐软件普遍存在的数据收集与隐私泄露问题，明确承诺不收集用户数据。同时，针对现有播放器界面陈旧或功能臃肿的痛点，Mochy Music 以现代化设计语言重构交互逻辑，并提供开源透明的代码库，让用户能够放心使用并参与反馈，特别适合对隐私安全与界面美观有较高要求的用户群体。\n\n使用场景:\n适用于搭载 Android 8.0 及以上系统的移动设备，主要面向注重个人隐私的音乐爱好者、开源软件支持者以及喜欢自定义播放器的极客用户。典型场景包括本地音乐文件的批量管理与播放、歌单创建与切换、以及通过开源社区反馈参与产品迭代测试。目前项目处于测试阶段，适合愿意包容潜在缺陷并协助排查问题的早期体验者。\n\n技术架构与特性:\n项目基于 Android 平台开发，最低兼容 Android 8.0 系统。核心特性包括现代化 UI 设计、开源透明架构以及活跃的社区协作模式。近期更新聚焦于功能优化与交互打磨，例如新增流媒体应用链接解析器、优化分享功能、修复界面点击反馈动画等。项目通过 Figma 维护公开路线图，并依托 Discord 社区收集测试反馈，整体采用敏捷迭代方式推进功能完善。",
-      "desc_updated_at": "2026-12-09"
-    },
     "modelflare-ai/AnyModelBot": {
       "star": 787,
       "created_at": "2026-10-27T08:51:18Z",
@@ -1276761,11 +1276502,6 @@
       "star": 401,
       "created_at": "2025-12-13T04:17:53Z",
       "id": 1115547684
-    },
-    "botiverse/oar": {
-      "star": 414,
-      "created_at": "2026-08-05T06:55:45Z",
-      "id": 1323733328
     },
     "amanthanvi/noctty": {
       "star": 507,
@@ -1285664,11 +1285400,6 @@
       "created_at": "2025-03-07T03:00:11Z",
       "id": 944248124
     },
-    "af-desktop/AF-Media-Bar": {
-      "star": 440,
-      "created_at": "2026-08-06T18:40:08Z",
-      "id": 1325668685
-    },
     "yinsuecci/mockrunning": {
       "star": 402,
       "created_at": "2026-09-23T10:32:57Z",
@@ -1293873,11 +1293604,6 @@
       "created_at": "2025-12-15T11:56:42Z",
       "id": 1116799827
     },
-    "open-web-security/open-suite": {
-      "star": 674,
-      "created_at": "2026-10-19T03:29:08Z",
-      "id": 1425063138
-    },
     "armory3d/armory_legacy": {
       "star": 3311,
       "created_at": "2015-10-29T18:27:56Z",
@@ -1295312,11 +1295038,6 @@
       "star": 401,
       "created_at": "2025-10-25T15:50:00Z",
       "id": 1083230283
-    },
-    "gminustwo/primerecomp": {
-      "star": 401,
-      "created_at": "2026-10-25T17:46:03Z",
-      "id": 1433470657
     },
     "w0ts/Launchpad95": {
       "star": 400,
@@ -1298218,11 +1297939,6 @@
       "created_at": "2017-03-12T02:46:59Z",
       "id": 84694964
     },
-    "RicerBoy/DropItLikeItsHot": {
-      "star": 413,
-      "created_at": "2026-11-24T18:30:20Z",
-      "id": 1470619518
-    },
     "businiaoyo/paperfly-stage": {
       "star": 411,
       "created_at": "2026-11-14T14:37:15Z",
@@ -1299800,11 +1299516,6 @@
       "created_at": "2026-11-25T09:36:01Z",
       "id": 1471556756
     },
-    "ziangcao0312/PhysX-3D": {
-      "star": 400,
-      "created_at": "2025-07-09T09:23:34Z",
-      "id": 1016619396
-    },
     "KellerJordan/cifar10-airbench": {
       "star": 400,
       "created_at": "2024-03-20T11:20:13Z",
@@ -1300109,11 +1299820,6 @@
       "created_at": "2026-02-17T09:49:43Z",
       "id": 1159896891
     },
-    "guruswarupa/PearUI": {
-      "star": 401,
-      "created_at": "2026-11-25T15:36:15Z",
-      "id": 1471995211
-    },
     "xintu1314/screenbench": {
       "star": 401,
       "created_at": "2026-11-30T14:56:27Z",
@@ -1300413,11 +1300119,6 @@
       "gh_desc": "The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.",
       "id": 1159938129
     },
-    "daugf2527/maiyulao-cad": {
-      "star": 610,
-      "created_at": "2026-12-09T00:13:59Z",
-      "id": 1489181077
-    },
     "cactus-compute/jacobi": {
       "star": 5544,
       "created_at": "2025-04-23T14:33:43Z",
@@ -1300482,11 +1300183,6 @@
       "id": 1308157901,
       "desc": "项目定位与用途:\nNOCA是NVIDIA推出的实验性工具包，专为研究人员设计，用于在桌面应用程序、浏览器和终端中安全地运行和评估AI智能体。该工具允许用户通过单一终端跨多台桌面设备并行执行任务，支持灵活配置用于规划与执行的模型，并提供对工具审批、操作记录及执行结果的全面检查功能，旨在为AI智能体桌面交互研究提供完整的实验配置、运行与观测能力。\n\n解决的问题:\n当前AI智能体在桌面环境中的自主操作缺乏统一的安全约束与实验观测手段，研究人员难以有效验证沙箱策略、凭证隔离与工具审批机制对智能体行为的实际影响。NOCA通过分离智能体沙箱与目标机器控制器，提供标准化的任务执行框架与操作录制机制，帮助研究者系统分析智能体将自然语言目标转化为跨应用操作的规划与执行过程，并精准定位失败案例与越权风险。\n\n使用场景:\n主要面向AI安全与智能体行为研究领域的科研人员及开发者。典型应用包括：在隔离的目标机器上部署并测试不同大模型对桌面自动化任务的处理能力；通过单一终端并发管理多台虚拟机与沙箱的实验任务；对比评估不同规划与执行模型在浏览器操作、图形界面控制及终端命令交互中的表现；以及利用操作回放与中间状态记录功能，深入分析智能体在复杂桌面环境中的行为轨迹与异常中断。\n\n技术架构与特性:\n项目采用智能体与目标机器分离的架构，核心由NOCA工具链与NVIDIA OpenShell沙箱环境协同构成。OpenShell负责提供具备文件系统与网络访问运行时控制的安全沙箱，而控制器通过目标用户会话直接作用于独立的目标机器。系统支持多模型配置切换、并行任务编排、操作审批拦截与全链路行为录制。近期更新持续优化Windows与Linux控制器兼容性、动作去重及SBOM提取机制。",
       "desc_updated_at": "2026-12-23"
-    },
-    "Valen-Team/open-skydive": {
-      "star": 429,
-      "created_at": "2026-12-15T05:01:15Z",
-      "id": 1497285959
     },
     "ssesweb/local-mcp": {
       "star": 444,
@@ -1302046,11 +1301742,6 @@
       "created_at": "2026-12-13T18:49:01Z",
       "id": 1495382351
     },
-    "mywallet-org/mytonwallet": {
-      "star": 778,
-      "created_at": "2022-08-28T00:05:31Z",
-      "id": 529723544
-    },
     "caddyserver/cache-handler": {
       "star": 400,
       "created_at": "2020-03-24T16:26:43Z",
@@ -1303305,11 +1302996,6 @@
       "star": 492,
       "created_at": "2026-12-18T20:07:16Z",
       "id": 1502506582
-    },
-    "yyexee/nautilus-trader": {
-      "star": 416,
-      "created_at": "2026-12-12T17:16:16Z",
-      "id": 1494163107
     },
     "openJiuwen-ai/agentos-enterprise": {
       "star": 403,
@@ -1305433,11 +1305119,6 @@
       "created_at": "2026-12-22T23:47:24Z",
       "id": 1507881391
     },
-    "zeraix/zeraix": {
-      "star": 400,
-      "created_at": "2026-07-14T03:12:28Z",
-      "id": 1299952233
-    },
     "mbutler65/triton-inference-server": {
       "star": 425,
       "created_at": "2026-12-22T22:20:03Z",
@@ -1306014,11 +1305695,6 @@
       "star": 409,
       "created_at": "2026-11-26T12:44:02Z",
       "id": 1473148930
-    },
-    "Rain-patch-385/atomic-agents": {
-      "star": 423,
-      "created_at": "2026-12-22T22:48:51Z",
-      "id": 1507834161
     },
     "Picsou-Finance/picsou-finance": {
       "star": 429,
@@ -1307396,13 +1307072,6 @@
       "created_at": "2026-12-16T05:48:06Z",
       "id": 1498783808
     },
-    "sharemarinehallway/Val-Menu": {
-      "star": 628,
-      "created_at": "2026-09-27T04:54:29Z",
-      "id": 1390142059,
-      "desc": "项目定位与用途:\nVal-Menu 是一款面向 Windows 平台的模组菜单工具，主要作为 Renz Mod 的配套组件运行。其核心用途是在游戏运行过程中提供一套内置的交互界面，玩家只需在游戏内按下 INSERT 键即可快速调出该菜单。该项目目前处于早期开发阶段，初始提交于 2026 年 9 月，后续主要围绕安装说明与界面展示进行文档完善，旨在为特定游戏模组提供便捷的功能控制入口。\n\n解决的问题:\n该项目主要解决游戏模组缺乏直观操作界面的痛点。通过集成 Val-Menu，玩家无需依赖外部配置文件或复杂的命令行操作，即可在游戏运行时直接通过快捷键调出菜单进行参数调整或功能切换。这种设计降低了模组的使用门槛，提升了游玩时的交互效率，确保玩家能够顺畅地管理 Renz Mod 的各项设置。\n\n使用场景:\n该工具适用于已安装 Renz Mod 的 Windows 游戏玩家。典型场景包括在游戏进行过程中实时开启或关闭模组功能、调整游戏参数或切换预设选项。目标用户为熟悉模组安装流程、追求便捷游戏内交互体验的 PC 端玩家。用户需先下载并解压文件，通过 Renz Mod 启动游戏后，即可在游玩时随时呼出菜单进行即时操作。\n\n技术架构与特性:\n基于现有信息，该项目为轻量级 Windows 客户端组件，依赖 Renz Mod 环境运行。核心特性为游戏内快捷键触发机制，通过 INSERT 键实现菜单的即时调取与隐藏。项目采用模块化安装流程，包含下载、解压及与主模组联动启动的步骤。由于公开资料有限，具体编程语言、底层注入方式及详细功能列表暂无法确认，整体架构偏向于游戏内 UI 覆盖层。",
-      "desc_updated_at": "2026-12-30"
-    },
     "dnair105/soundtoys-sie-q": {
       "star": 421,
       "created_at": "2026-12-22T23:41:49Z",
@@ -1307930,11 +1307599,6 @@
       "star": 437,
       "created_at": "2026-12-20T20:59:37Z",
       "id": 1504824878
-    },
-    "zeeekh35k/moli": {
-      "star": 416,
-      "created_at": "2026-12-13T11:11:21Z",
-      "id": 1494929863
     },
     "rdborg/Mediarium": {
       "star": 402,
@@ -1308819,11 +1308483,6 @@
       "created_at": "2026-12-23T12:31:26Z",
       "id": 1508630983
     },
-    "ranktradesmanprotect/mfg-unlocker": {
-      "star": 603,
-      "created_at": "2026-06-10T18:06:32Z",
-      "id": 1265376178
-    },
     "Ping-2o/lara-f2": {
       "star": 740,
       "created_at": "2026-12-26T03:44:53Z",
@@ -1309055,11 +1308714,6 @@
       "created_at": "2026-08-16T02:12:37Z",
       "id": 1335559977
     },
-    "Headmaster218/MoE4All": {
-      "star": 400,
-      "created_at": "2026-08-15T06:11:16Z",
-      "id": 1334839328
-    },
     "opentracing-contrib/java-spring-cloud": {
       "star": 400,
       "created_at": "2017-07-11T14:56:50Z",
@@ -1309189,11 +1308843,6 @@
       "desc_updated_at": "2026-08-19",
       "gh_desc": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        OpenCut-app /\n\n      OpenCut  \n\n    \n      The open-source CapCut alternative",
       "id": 1006414368
-    },
-    "Inertiashustore/chatgpt-jailbreak": {
-      "star": 401,
-      "created_at": "2026-06-10T18:07:05Z",
-      "id": 1265376679
     },
     "velobase/ai-saas-kit": {
       "star": 585,
@@ -1309557,11 +1309206,6 @@
       "star": 1130,
       "created_at": "2021-09-22T03:10:47Z",
       "id": 409048369
-    },
-    "TrackerHalberdier/samsung-frp-bypass": {
-      "star": 434,
-      "created_at": "2026-06-10T18:08:21Z",
-      "id": 1265377809
     },
     "elsyegvirre/Clipboard-crypto-guard": {
       "star": 477,
@@ -1310037,11 +1309681,6 @@
       "created_at": "2026-10-29T12:54:40Z",
       "id": 1438419719
     },
-    "OpenGhostAgent/OpenGhost": {
-      "star": 420,
-      "created_at": "2026-09-25T12:32:32Z",
-      "id": 1387462962
-    },
     "chengrouter/chengos": {
       "star": 400,
       "created_at": "2026-04-28T00:03:01Z",
@@ -1310106,11 +1309745,6 @@
       "created_at": "2022-01-11T02:10:31Z",
       "id": 446647062
     },
-    "M87shaonv/workdaddy-M87": {
-      "star": 403,
-      "created_at": "2026-12-04T03:43:56Z",
-      "id": 1482984277
-    },
     "Ajian-Motion/ajian-motion": {
       "star": 430,
       "created_at": "2026-12-24T12:24:24Z",
@@ -1310170,20 +1309804,10 @@
       "gh_desc": "Free group video call for the web. No signups. No downloads.",
       "id": 246220204
     },
-    "modulegumshoeyell/Rob-Run-Cheats": {
-      "star": 1035,
-      "created_at": "2026-09-26T23:55:15Z",
-      "id": 1389889218
-    },
     "SamuraiServant/roblox-solara": {
       "star": 1034,
       "created_at": "2026-09-26T23:55:29Z",
       "id": 1389889317
-    },
-    "neowarbleryell/canva-pro": {
-      "star": 876,
-      "created_at": "2026-06-10T15:03:12Z",
-      "id": 1265207528
     },
     "fuzionix/muse-os": {
       "star": 419,
@@ -1310229,11 +1309853,6 @@
       "star": 559,
       "created_at": "2026-12-30T14:23:02Z",
       "id": 1518196844
-    },
-    "paintblacksmithheart/gta-6-density": {
-      "star": 490,
-      "created_at": "2026-09-27T10:21:01Z",
-      "id": 1390624375
     },
     "rokartur/bettercmdtab": {
       "star": 569,
@@ -1310364,16 +1309983,6 @@
       "gh_desc": "Subtitles, faster than your thoughts",
       "id": 1998014
     },
-    "fjordmotormantomb/Rob-Run-Renz-Menu": {
-      "star": 1116,
-      "created_at": "2026-09-27T04:56:57Z",
-      "id": 1390144961
-    },
-    "Cyberdesgrid/Canva-Pro-Renz": {
-      "star": 681,
-      "created_at": "2026-09-27T04:56:15Z",
-      "id": 1390144184
-    },
     "Hyori14/Test": {
       "star": 642,
       "created_at": "2026-12-29T09:18:25Z",
@@ -1310388,11 +1309997,6 @@
       "star": 544,
       "created_at": "2026-12-26T06:02:46Z",
       "id": 1512174517
-    },
-    "SmokeSpinnerLine19/GTA-6-KytyPS5-GTA6-GTAVI": {
-      "star": 1060,
-      "created_at": "2026-09-26T23:55:54Z",
-      "id": 1389889521
     },
     "SmallOldRed2004/steinberg-halion-7": {
       "star": 772,
@@ -1310469,11 +1310073,6 @@
       "created_at": "2026-12-20T04:43:08Z",
       "id": 1503983509
     },
-    "MiddleSupplier/voicechanger": {
-      "star": 582,
-      "created_at": "2026-06-10T18:08:29Z",
-      "id": 1265377918
-    },
     "Lenfaa/SayHand": {
       "star": 441,
       "created_at": "2026-12-25T16:20:19Z",
@@ -1310534,11 +1310133,6 @@
       "created_at": "2026-03-26T06:40:01Z",
       "id": 1192376096
     },
-    "klirichek/zj-58": {
-      "star": 400,
-      "created_at": "2014-08-09T09:35:50Z",
-      "id": 22783271
-    },
     "OneMoh/html-explainer": {
       "star": 400,
       "created_at": "2026-09-21T04:42:31Z",
@@ -1310588,6 +1310182,607 @@
       "star": 423,
       "created_at": "2026-12-15T12:04:03Z",
       "id": 1497725949
+    },
+    "s1dashu/video-director": {
+      "star": 468,
+      "created_at": "2026-07-31T13:32:12Z",
+      "id": 1318382587
+    },
+    "CentralWarbler/chatgpt-jailbreak": {
+      "star": 604,
+      "created_at": "2026-06-10T18:30:32Z",
+      "id": 1265397095
+    },
+    "cosai-oasis/project-codeguard": {
+      "star": 400,
+      "created_at": "2026-01-22T10:48:04Z",
+      "id": 1139735006
+    },
+    "realchendahuang/tonenote": {
+      "star": 402,
+      "created_at": "2026-11-22T11:52:33Z",
+      "id": 1467508465
+    },
+    "mw00/MayaEngine": {
+      "star": 511,
+      "created_at": "2026-10-06T22:55:13Z",
+      "id": 1407997858
+    },
+    "rainyZhou2/SreAgentHarness": {
+      "star": 401,
+      "created_at": "2026-11-06T00:47:25Z",
+      "id": 1447672794
+    },
+    "indahcajames65/wan-video-cost-comparison": {
+      "star": 863,
+      "created_at": "2026-12-31T20:44:38Z",
+      "id": 1519913642
+    },
+    "destacalestari56/wan-motion-review": {
+      "star": 996,
+      "created_at": "2026-12-31T20:57:16Z",
+      "id": 1519922232
+    },
+    "mywallet-io/mywallet": {
+      "star": 778,
+      "created_at": "2022-08-28T00:05:31Z",
+      "id": 529723544
+    },
+    "tuzuminami/symplect3d": {
+      "star": 424,
+      "created_at": "2026-12-27T01:39:36Z",
+      "id": 1513214878
+    },
+    "nano-ecosystem/nano": {
+      "star": 3212,
+      "created_at": "2017-08-02T06:05:14Z",
+      "desc": "",
+      "language": "Go",
+      "topics": [
+        "distributed-systems",
+        "game",
+        "golang",
+        "json",
+        "lightweight",
+        "micro",
+        "networking",
+        "protobuf",
+        "server",
+        "tcp-server",
+        "websocket-server"
+      ],
+      "gh_desc": "Lightweight, facility, high performance golang based game server framework",
+      "id": 99078544
+    },
+    "sums001/Deepseek-API": {
+      "star": 400,
+      "created_at": "2026-06-27T13:55:27Z",
+      "id": 1282233511
+    },
+    "PVRLabs/statlite": {
+      "star": 404,
+      "created_at": "2026-07-14T16:49:50Z",
+      "id": 1300740351
+    },
+    "Valen-Team/Valen-Skydive": {
+      "star": 429,
+      "created_at": "2026-12-15T05:01:15Z",
+      "id": 1497285959
+    },
+    "lusor-ai/phone-cli": {
+      "star": 557,
+      "created_at": "2026-12-25T19:42:26Z",
+      "id": 1511747999
+    },
+    "hindsightai/flywheel": {
+      "star": 1080,
+      "created_at": "2026-10-21T00:35:31Z",
+      "id": 1427708827
+    },
+    "elie222/botdirectory.ai": {
+      "star": 401,
+      "created_at": "2026-08-17T18:23:44Z",
+      "id": 1337506732
+    },
+    "V3sr/chonk.cpp": {
+      "star": 400,
+      "created_at": "2026-12-18T10:16:36Z",
+      "id": 1501868908
+    },
+    "kantiai/kanti-tts": {
+      "star": 428,
+      "created_at": "2026-12-27T08:41:03Z",
+      "id": 1513518097
+    },
+    "ai-forever/Kandinsky3D": {
+      "star": 449,
+      "created_at": "2026-12-29T23:02:26Z",
+      "id": 1517313547
+    },
+    "UrosNikolic/bloodql": {
+      "star": 413,
+      "created_at": "2026-12-23T14:29:44Z",
+      "id": 1508778091
+    },
+    "uxiaohan/vhAstro-Theme": {
+      "star": 400,
+      "created_at": "2025-02-12T01:54:49Z",
+      "id": 931270155
+    },
+    "terraform-routeros/terraform-provider-routeros": {
+      "star": 400,
+      "created_at": "2021-12-10T03:19:23Z",
+      "id": 436836258
+    },
+    "osert-org/osert-suite": {
+      "star": 674,
+      "created_at": "2026-10-19T03:29:08Z",
+      "id": 1425063138
+    },
+    "unixhot/opswaf": {
+      "star": 1450,
+      "created_at": "2015-09-14T02:22:41Z",
+      "desc": "",
+      "language": "Lua",
+      "topics": [],
+      "gh_desc": "使用Nginx+Lua实现的WAF（版本v1.0）",
+      "id": 42422224
+    },
+    "isuzu-shiranui/UnityMCP": {
+      "star": 400,
+      "created_at": "2025-04-16T05:00:13Z",
+      "id": 967201453
+    },
+    "ANDRETRIPOL/OpenGhost": {
+      "star": 420,
+      "created_at": "2026-09-25T12:32:32Z",
+      "id": 1387462962
+    },
+    "EyuCoder/omni": {
+      "star": 483,
+      "created_at": "2022-12-23T12:28:03Z",
+      "id": 581518971
+    },
+    "lhz56/bento": {
+      "star": 401,
+      "created_at": "2026-11-09T19:22:00Z",
+      "id": 1451783733
+    },
+    "lusor-ai/blood-phone": {
+      "star": 433,
+      "created_at": "2026-12-26T14:32:09Z",
+      "id": 1512637949
+    },
+    "farseer-go/golang": {
+      "star": 550,
+      "created_at": "2022-07-11T15:58:27Z",
+      "id": 512821805
+    },
+    "artrayrayray/tornadocash-withdraw": {
+      "star": 904,
+      "created_at": "2026-12-13T21:19:50Z",
+      "id": 1495507905
+    },
+    "DasDarki/grit": {
+      "star": 402,
+      "created_at": "2026-09-22T16:22:09Z",
+      "id": 1381921625
+    },
+    "eversinc33/Karyo": {
+      "star": 411,
+      "created_at": "2026-11-27T00:09:31Z",
+      "id": 1473796068
+    },
+    "KartoffelToby/better-thermostat-ui-card": {
+      "star": 400,
+      "created_at": "2021-12-17T14:55:54Z",
+      "id": 439367892
+    },
+    "anomalyco/blood-web": {
+      "star": 521,
+      "created_at": "2026-12-26T05:38:53Z",
+      "id": 1512156765
+    },
+    "cheditx/apple-music-rust": {
+      "star": 502,
+      "created_at": "2026-12-15T13:57:18Z",
+      "id": 1497861636
+    },
+    "yyexee/zidonghua-shentou": {
+      "star": 416,
+      "created_at": "2026-12-12T17:16:16Z",
+      "id": 1494163107
+    },
+    "zeeekh35k/ai-jailbreak": {
+      "star": 416,
+      "created_at": "2026-12-13T11:11:21Z",
+      "id": 1494929863
+    },
+    "bikinmotion/bloodmotion": {
+      "star": 499,
+      "created_at": "2026-12-26T07:11:59Z",
+      "id": 1512229509
+    },
+    "FerriteFW/ferrite": {
+      "star": 400,
+      "created_at": "2026-10-23T05:59:08Z",
+      "id": 1430639694
+    },
+    "SunneV/Eteru-ThreeJS-VFX": {
+      "star": 406,
+      "created_at": "2026-12-17T17:54:41Z",
+      "id": 1501030347
+    },
+    "Celswin/dokit": {
+      "star": 528,
+      "created_at": "2019-10-16T02:03:07Z",
+      "id": 215434833
+    },
+    "M87shaonv/WorkBabby": {
+      "star": 403,
+      "created_at": "2026-12-04T03:43:56Z",
+      "id": 1482984277
+    },
+    "lcoutodemos/figOS": {
+      "star": 403,
+      "created_at": "2026-12-15T04:07:11Z",
+      "id": 1497242202
+    },
+    "Igorcbraz/GitAscii": {
+      "star": 400,
+      "created_at": "2026-07-28T19:01:49Z",
+      "id": 1315342334
+    },
+    "oosexgang/hxnu-mainline-kernel": {
+      "star": 648,
+      "created_at": "2026-10-22T06:20:11Z",
+      "id": 1429328794
+    },
+    "mattypark/Motion-graphics-skill": {
+      "star": 400,
+      "created_at": "2026-10-08T23:39:21Z",
+      "id": 1411063630
+    },
+    "maiyulao-collective/maiyulao-cad": {
+      "star": 610,
+      "created_at": "2026-12-09T00:13:59Z",
+      "id": 1489181077
+    },
+    "jyronee/fromthetensor": {
+      "star": 1084,
+      "created_at": "2022-04-10T04:55:23Z",
+      "id": 479916584
+    },
+    "omegat-org/omegat": {
+      "star": 531,
+      "created_at": "2015-11-06T04:08:11Z",
+      "id": 45658500
+    },
+    "starwalkercolumn/valorant-menu": {
+      "star": 562,
+      "created_at": "2026-06-10T18:30:07Z",
+      "id": 1265396742
+    },
+    "everett7623/airport-recommendations": {
+      "star": 555,
+      "created_at": "2026-01-29T07:17:25Z",
+      "id": 1144903702
+    },
+    "GrowingGit/GitHub-English-Top-Charts": {
+      "star": 2401,
+      "created_at": "2021-12-19T09:58:06Z",
+      "id": 439828469
+    },
+    "colombo-77/Trapman": {
+      "star": 1546,
+      "created_at": "2026-12-28T20:59:58Z",
+      "id": 1515697284
+    },
+    "toyxyz/Anime-Character-AI-Guide": {
+      "star": 644,
+      "created_at": "2026-12-30T08:02:13Z",
+      "id": 1517775349
+    },
+    "s-kris/transfuse": {
+      "star": 755,
+      "created_at": "2026-12-29T10:14:30Z",
+      "id": 1516434041
+    },
+    "af-desktop/AF-Desktop": {
+      "star": 440,
+      "created_at": "2026-08-06T18:40:08Z",
+      "id": 1325668685
+    },
+    "PsychePenguin/mfg-unlocker": {
+      "star": 1106,
+      "created_at": "2026-06-10T18:04:41Z",
+      "id": 1265374543
+    },
+    "maxleolee-eng/myTV": {
+      "star": 404,
+      "created_at": "2026-10-24T12:55:34Z",
+      "id": 1432182440
+    },
+    "QinglanSFR/dsh-QingLanPierce": {
+      "star": 404,
+      "created_at": "2026-11-10T12:17:41Z",
+      "id": 1452622954
+    },
+    "zyl6932/HyperMusicCover": {
+      "star": 401,
+      "created_at": "2026-09-08T15:31:07Z",
+      "id": 1361568706
+    },
+    "mccding/Snapdragon8Elite-Hackintosh": {
+      "star": 420,
+      "created_at": "2026-12-20T01:55:02Z",
+      "id": 1503882380
+    },
+    "ChronomancerContact/Renz-Val-Menu": {
+      "star": 589,
+      "created_at": "2026-09-27T04:57:43Z",
+      "id": 1390145848
+    },
+    "villagegunnerremedy/Rob-Run-Renz-External": {
+      "star": 1185,
+      "created_at": "2026-09-27T04:57:38Z",
+      "id": 1390145739
+    },
+    "JadeTraderSlash/GTA-VI-PC-PORT": {
+      "star": 1425,
+      "created_at": "2026-06-10T18:32:10Z",
+      "id": 1265398633
+    },
+    "aigamedev916/anime-body": {
+      "star": 404,
+      "created_at": "2026-12-27T13:19:08Z",
+      "id": 1513777852
+    },
+    "fast-rua/ORA": {
+      "star": 404,
+      "created_at": "2026-10-12T02:48:30Z",
+      "id": 1414978497
+    },
+    "deaconblue5/GunRun": {
+      "star": 401,
+      "created_at": "2026-12-28T12:21:36Z",
+      "id": 1515092059
+    },
+    "tszheichoi/awesome-sensor-logger": {
+      "star": 401,
+      "created_at": "2022-06-10T17:36:07Z",
+      "id": 502129301
+    },
+    "Tazmyan/LarpCode": {
+      "star": 401,
+      "created_at": "2026-11-15T16:52:03Z",
+      "id": 1459024047
+    },
+    "xkqin/SpatialRT": {
+      "star": 411,
+      "created_at": "2026-12-08T12:51:43Z",
+      "id": 1488459673
+    },
+    "frisk1127/c001apk-Revived": {
+      "star": 431,
+      "created_at": "2026-01-16T20:40:43Z",
+      "id": 1135953440
+    },
+    "hyperlogue/catchlight": {
+      "star": 401,
+      "created_at": "2026-09-07T02:43:40Z",
+      "id": 1359679974
+    },
+    "ycwdjb599-hub/ThreadFit": {
+      "star": 401,
+      "created_at": "2026-12-20T05:30:44Z",
+      "id": 1504013475
+    },
+    "guruswarupa/MangoUI": {
+      "star": 401,
+      "created_at": "2026-11-25T15:36:15Z",
+      "id": 1471995211
+    },
+    "MengTo/fil": {
+      "star": 414,
+      "created_at": "2026-12-25T03:34:11Z",
+      "id": 1510897224
+    },
+    "DavidBellamy/claude-sift-beacon-evidence": {
+      "star": 541,
+      "created_at": "2026-12-31T04:38:19Z",
+      "id": 1519002046
+    },
+    "pwncollege/pwncollege": {
+      "star": 471,
+      "created_at": "2019-08-30T18:49:25Z",
+      "id": 205439527
+    },
+    "hagezi/dns-servers": {
+      "star": 810,
+      "created_at": "2025-11-24T15:54:33Z",
+      "id": 1103236571
+    },
+    "oarstack/oar": {
+      "star": 414,
+      "created_at": "2026-08-05T06:55:45Z",
+      "id": 1323733328
+    },
+    "nano-ecosystem/nanoserver": {
+      "star": 954,
+      "created_at": "2018-06-12T03:19:29Z",
+      "id": 137011273
+    },
+    "notmaj0r/CheatRunner": {
+      "star": 404,
+      "created_at": "2026-05-23T07:34:55Z",
+      "id": 1247350262
+    },
+    "Gridthemold34/Rob-Run-Cheats": {
+      "star": 1016,
+      "created_at": "2026-09-26T23:55:49Z",
+      "id": 1389889483
+    },
+    "dream-company-2026/agent-vault": {
+      "star": 435,
+      "created_at": "2026-02-19T04:29:51Z",
+      "id": 1161411885
+    },
+    "penguins-eggs/penguins-eggs-legacy": {
+      "star": 582,
+      "created_at": "2017-10-22T04:57:33Z",
+      "id": 107838602
+    },
+    "coreos/coreos-assembler": {
+      "star": 400,
+      "created_at": "2018-05-18T20:07:27Z",
+      "id": 133999225
+    },
+    "dingminhua/dsh-connect-trae": {
+      "star": 400,
+      "created_at": "2026-08-28T13:32:13Z",
+      "id": 1349635927
+    },
+    "dogadmin/windodws-logs-analysis": {
+      "star": 400,
+      "created_at": "2020-03-18T09:40:00Z",
+      "id": 248190731
+    },
+    "mswdev/orca-fleet-monitor": {
+      "star": 400,
+      "created_at": "2026-11-12T00:42:03Z",
+      "id": 1454660025
+    },
+    "deepinstinct/DCOMUploadExec": {
+      "star": 400,
+      "created_at": "2024-11-13T16:05:29Z",
+      "id": 887984411
+    },
+    "CHN-HelloWorld/GIML": {
+      "star": 402,
+      "created_at": "2025-10-10T04:44:03Z",
+      "id": 1073413720
+    },
+    "m2kar/KaoYan-English": {
+      "star": 400,
+      "created_at": "2020-06-10T13:29:22Z",
+      "id": 271284769
+    },
+    "ArmchairDevelopers/Kyber": {
+      "star": 400,
+      "created_at": "2022-03-03T20:01:56Z",
+      "id": 465866797
+    },
+    "Autumn-27/Norma": {
+      "star": 400,
+      "created_at": "2026-07-20T12:03:26Z",
+      "id": 1306563821
+    },
+    "gytis-ivaskevicius/high-quality-nix-content": {
+      "star": 400,
+      "created_at": "2021-05-28T18:31:02Z",
+      "id": 371788069
+    },
+    "m5stack/M5GFX": {
+      "star": 400,
+      "created_at": "2021-05-28T07:32:36Z",
+      "id": 371618551
+    },
+    "yagami-hue/MisaTV": {
+      "star": 409,
+      "created_at": "2026-10-18T08:19:38Z",
+      "id": 1424147781
+    },
+    "serkanyersen/dotstate": {
+      "star": 400,
+      "created_at": "2025-12-20T03:35:57Z",
+      "id": 1119888702
+    },
+    "hcodes/snowflakes": {
+      "star": 400,
+      "created_at": "2015-12-27T07:57:28Z",
+      "id": 48637349
+    },
+    "erikwb/blueferry": {
+      "star": 400,
+      "created_at": "2026-08-09T13:11:47Z",
+      "id": 1328816077
+    },
+    "CityProtectorImplode/anydesk": {
+      "star": 438,
+      "created_at": "2026-06-10T18:27:14Z",
+      "id": 1265394319
+    },
+    "ybshayu/NiSA-Launcher": {
+      "star": 403,
+      "created_at": "2026-11-30T13:19:26Z",
+      "id": 1477886221
+    },
+    "MiohalationM/zteplus": {
+      "star": 540,
+      "created_at": "2026-12-11T18:53:04Z",
+      "id": 1493065167
+    },
+    "ADeltaX/MobileShell": {
+      "star": 400,
+      "created_at": "2019-03-09T01:03:43Z",
+      "id": 174632273
+    },
+    "mypaint/libmypaint": {
+      "star": 400,
+      "created_at": "2014-06-11T14:31:54Z",
+      "id": 20728367
+    },
+    "FrogGuaGuaGua/HighSchoolMathematics": {
+      "star": 400,
+      "created_at": "2024-03-29T16:04:32Z",
+      "id": 779343753
+    },
+    "VN-Linux-Family/CaramOS": {
+      "star": 400,
+      "created_at": "2026-02-24T07:02:35Z",
+      "id": 1165442641
+    },
+    "reveny/Android-Injector": {
+      "star": 443,
+      "created_at": "2022-10-06T18:03:06Z",
+      "id": 546828303
+    },
+    "UniXNU/UniXNU-sheng": {
+      "star": 412,
+      "created_at": "2026-10-19T10:47:03Z",
+      "id": 1425469865
+    },
+    "bulletphysics/bullet4": {
+      "star": 14636,
+      "created_at": "2011-04-12T18:45:08Z",
+      "desc": "",
+      "language": "C++",
+      "topics": [
+        "computer-animation",
+        "game-development",
+        "kinematics",
+        "pybullet",
+        "reinforcement-learning",
+        "robotics",
+        "simulation",
+        "simulator",
+        "virtual-reality"
+      ],
+      "gh_desc": "Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.",
+      "id": 1605598
+    },
+    "The-Mochy-Projects/Mochy-Music": {
+      "star": 406,
+      "created_at": "2026-06-15T12:13:15Z",
+      "id": 1270126592,
+      "desc": "项目定位与用途:\nMochy Music 是一款面向 Android 平台的开源现代音乐播放器。该项目致力于提供界面简洁、设计时尚的音频播放体验，内置丰富的基础与进阶功能。作为完全开源的项目，它旨在为用户提供一个轻量且高度可定制的本地音乐管理工具，满足日常听歌、歌单整理与音频播放的核心需求。\n\n解决的问题:\n该项目主要解决商业音乐软件普遍存在的数据收集与隐私泄露问题，明确承诺不收集用户数据。同时，针对现有播放器界面陈旧或功能臃肿的痛点，Mochy Music 以现代化设计语言重构交互逻辑，并提供开源透明的代码库，让用户能够放心使用并参与反馈，特别适合对隐私安全与界面美观有较高要求的用户群体。\n\n使用场景:\n适用于搭载 Android 8.0 及以上系统的移动设备，主要面向注重个人隐私的音乐爱好者、开源软件支持者以及喜欢自定义播放器的极客用户。典型场景包括本地音乐文件的批量管理与播放、歌单创建与切换、以及通过开源社区反馈参与产品迭代测试。目前项目处于测试阶段，适合愿意包容潜在缺陷并协助排查问题的早期体验者。\n\n技术架构与特性:\n项目基于 Android 平台开发，最低兼容 Android 8.0 系统。核心特性包括现代化 UI 设计、开源透明架构以及活跃的社区协作模式。近期更新聚焦于功能优化与交互打磨，例如新增流媒体应用链接解析器、优化分享功能、修复界面点击反馈动画等。项目通过 Figma 维护公开路线图，并依托 Discord 社区收集测试反馈，整体采用敏捷迭代方式推进功能完善。",
+      "desc_updated_at": "2026-12-09"
+    },
+    "gminustwo/reprimed": {
+      "star": 401,
+      "created_at": "2026-10-25T17:46:03Z",
+      "id": 1433470657
     }
   }
 }
