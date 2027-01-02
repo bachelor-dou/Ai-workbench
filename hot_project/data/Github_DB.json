@@ -100141,24 +100141,6 @@
       "gh_desc": "CLI for adding customizable and re-usable chat components to your applications. Build beautiful chat interfaces in minutes.",
       "id": 746181527
     },
-    "typicode/mistcss": {
-      "star": 1628,
-      "created_at": "2024-02-25T17:52:23Z",
-      "desc": "",
-      "language": "JavaScript",
-      "topics": [
-        "css",
-        "css-in-js",
-        "next",
-        "nextjs",
-        "react",
-        "remix",
-        "remix-run",
-        "styling"
-      ],
-      "gh_desc": "Create visual components for React without JavaScript or TypeScript.  Leverage native HTML and CSS. It's an alternative to CSS-in-JS and CSS modules.",
-      "id": 763157777
-    },
     "hanford/next-offline": {
       "star": 1599,
       "created_at": "2018-02-07T18:33:43Z",
@@ -222782,22 +222764,6 @@
       "topics": [],
       "gh_desc": "A lightweight and simple plugin manager for ZSH",
       "id": 26930983
-    },
-    "themactep/thingino-firmware": {
-      "star": 1831,
-      "created_at": "2022-06-08T19:33:26Z",
-      "desc": "",
-      "language": "Shell",
-      "topics": [
-        "buildroot-external-tree",
-        "firmware",
-        "ingenic",
-        "ip-camera",
-        "ipc",
-        "ipcamera"
-      ],
-      "gh_desc": "Open-source firmware for Ingenic SoC IP cameras",
-      "id": 501385974
     },
     "Valkirie/HandheldCompanion": {
       "star": 1686,
@@ -350736,17 +350702,6 @@
       "gh_desc": "USB Rubber Ducky type scripts written for the DigiSpark.",
       "id": 89399112
     },
-    "sahibjotsaggu/San-Francisco-Pro-Fonts": {
-      "star": 2239,
-      "created_at": "2017-11-14T18:37:15Z",
-      "desc": "",
-      "language": "",
-      "topics": [
-        "fonts"
-      ],
-      "gh_desc": "The entire collection of San Francisco Pro Fonts",
-      "id": 110729559
-    },
     "mfrachet/rn-placeholder": {
       "star": 2129,
       "created_at": "2017-05-07T16:22:54Z",
@@ -395083,36 +395038,6 @@
       ],
       "gh_desc": "🌱💧 An open source DIY soil moisture sensor",
       "id": 337864647
-    },
-    "TruCopilot/phpfastcache": {
-      "star": 2407,
-      "created_at": "2013-04-27T19:07:21Z",
-      "desc": "",
-      "language": "PHP",
-      "topics": [
-        "arangodb",
-        "cache",
-        "cassandra",
-        "couchbase",
-        "couchdb",
-        "driver",
-        "dynamodb",
-        "firestore",
-        "memcached",
-        "mongodb",
-        "php",
-        "php7",
-        "php8",
-        "phpfastcache",
-        "predis",
-        "redis",
-        "solr",
-        "speed",
-        "ssdb",
-        "website"
-      ],
-      "gh_desc": "A high-performance backend cache system.  It is intended for use in speeding up dynamic web applications by alleviating database load.  Well implemented, it can drops the database load to almost nothing, yielding faster page load times for users, better resource utilization.  It is simple yet powerful. ",
-      "id": 9719670
     },
     "fatih/gomodifytags": {
       "star": 2389,
@@ -794134,11 +794059,6 @@
       "created_at": "2023-02-22T18:47:52Z",
       "id": 605242810
     },
-    "valentjn/ltex-ls": {
-      "star": 932,
-      "created_at": "2019-09-01T20:35:21Z",
-      "id": 205729403
-    },
     "bluenviron/gortsplib": {
       "star": 931,
       "created_at": "2020-01-20T09:08:24Z",
@@ -873134,11 +873054,6 @@
       "created_at": "2015-09-21T23:18:59Z",
       "id": 42899001
     },
-    "aklomp/base64": {
-      "star": 1013,
-      "created_at": "2013-09-24T07:46:42Z",
-      "id": 13057937
-    },
     "uber/h3-py": {
       "star": 1028,
       "created_at": "2018-06-12T22:39:59Z",
@@ -896422,11 +896337,6 @@
       "star": 907,
       "created_at": "2018-03-18T10:30:26Z",
       "id": 125713913
-    },
-    "valentjn/vscode-ltex": {
-      "star": 906,
-      "created_at": "2019-09-01T20:37:44Z",
-      "id": 205729610
     },
     "brooth/far.vim": {
       "star": 903,
@@ -1178375,11 +1178285,6 @@
       "created_at": "2014-10-02T03:31:09Z",
       "id": 24704799
     },
-    "adamwlarson/RooCodeMicroManager": {
-      "star": 403,
-      "created_at": "2025-04-15T03:36:29Z",
-      "id": 966516886
-    },
     "max-mapper/geojson-js-utils": {
       "star": 403,
       "created_at": "2010-07-28T05:22:36Z",
@@ -1219495,11 +1219400,6 @@
       "created_at": "2013-12-02T14:44:38Z",
       "id": 14864935
     },
-    "haskell-github/github": {
-      "star": 441,
-      "created_at": "2011-10-30T22:38:34Z",
-      "id": 2677437
-    },
     "pixijs/open-games": {
       "star": 441,
       "created_at": "2023-02-05T19:00:22Z",
@@ -1253306,11 +1253206,6 @@
       "desc": "项目定位与用途:\nBongoCat是一款开源的桌面虚拟宠物陪伴应用。该项目旨在通过提供一个可交互的虚拟猫咪形象，为用户的电脑桌面增添趣味性与活力。项目支持丰富的自定义模型资源，用户可通过官方渠道获取免费模型，从而打造个性化的桌面体验。其核心定位是作为一款轻量级、高互动性的桌面装饰与陪伴工具，让日常使用电脑的过程更加轻松愉快。\n\n解决的问题:\n该项目主要解决传统桌面环境单调乏味、缺乏互动反馈的痛点。现代用户在长时间面对静态桌面时容易产生视觉疲劳与枯燥感，BongoCat通过引入动态虚拟宠物，提供即时的视觉反馈与交互乐趣。同时，项目针对模型资源获取渠道分散的问题，官方整合并提供大量免费模型，降低了用户个性化定制桌面的门槛，有效提升了桌面使用的愉悦感。\n\n使用场景:\n该项目适用于各类桌面环境用户，尤其适合追求个性化桌面布置的开发者、游戏玩家及日常办公人群。典型场景包括作为编程或写作时的桌面陪伴伴侣，用于缓解长时间工作的疲劳感；也可作为展示个人审美的动态桌面装饰。此外，项目支持快捷键控制与窗口缩放，适合需要快速切换状态或调整显示大小的多任务处理环境。\n\n技术架构与特性:\n项目采用C语言结合SDL3与OpenGL进行底层渲染与窗口管理，架构轻量且性能高效。核心特性包括支持快捷键自定义控制、实时帧率调节以及按住鼠标右键自由缩放窗口。近期更新优化了资源占用，修复了模型显示模糊、隐藏位置固定及微软商店应用启动权限等问题。项目遵循AGPL-3.0协议开源，并提供多语言文档与社区支持。",
       "desc_updated_at": "2026-09-23"
     },
-    "gangz1o/clash4docker": {
-      "star": 401,
-      "created_at": "2026-01-21T14:43:57Z",
-      "id": 1139115516
-    },
     "jhljx/RecSys-Industrial-Book": {
       "star": 401,
       "created_at": "2026-06-07T06:47:03Z",
@@ -1255957,11 +1255852,6 @@
       "star": 400,
       "created_at": "2013-06-25T07:56:59Z",
       "id": 10932051
-    },
-    "aarthificial/pixelgraphics": {
-      "star": 400,
-      "created_at": "2021-06-14T20:56:15Z",
-      "id": 376954049
     },
     "Errorname/prisma-multi-tenant": {
       "star": 400,
@@ -1259228,11 +1259118,6 @@
       "star": 400,
       "created_at": "2026-01-14T01:27:15Z",
       "id": 1133906703
-    },
-    "HarbourMasters/Lighthouse": {
-      "star": 401,
-      "created_at": "2024-11-27T23:45:54Z",
-      "id": 895293282
     },
     "wareya/DIY-Gaming-Mouse": {
       "star": 401,
@@ -1275024,13 +1274909,6 @@
       "topics": [],
       "gh_desc": "Timeful (formerly Schej) is a scheduling platform helps you find the best time for a group to meet. It is a free availability poll that is easy to use and integrates with your calendar.",
       "id": 489849974
-    },
-    "thtbee/nectarlink": {
-      "star": 499,
-      "created_at": "2026-10-04T21:12:31Z",
-      "id": 1404840859,
-      "desc": "项目定位与用途:\nNectarLink是一款免费开源的跨平台互联应用，旨在将Android手机与Windows或Linux电脑无缝整合为统一工作流。它提供通知同步、消息收发、通话管理、剪贴板共享、文件与照片传输、屏幕镜像及手机应用投屏等核心功能。项目强调本地优先与端到端加密，无需注册账号或依赖云端服务，确保数据完全由用户自主掌控。\n\n解决的问题:\n该项目源于开发者日常使用中的痛点，即需要同时切换Phone Link、KDE Connect和LocalSend等多个独立应用来完成基础互联任务。NectarLink通过单一客户端整合上述分散功能，消除多应用切换的繁琐与配置冲突。同时，针对传统互联方案依赖云端或强制登录的问题，项目采用本地直连架构，有效解决隐私泄露风险与网络延迟，提供轻量且安全的设备协同体验。\n\n使用场景:\n典型应用场景包括办公环境下的多设备协同，如电脑端直接接收手机通知与消息、跨设备复制粘贴文本、快速传输照片与文档。移动办公或内容创作者可利用屏幕镜像与手机应用投屏功能在电脑上操控手机。此外，支持将手机模拟为摄像头、键盘和鼠标，适用于临时外接输入设备或演示场景。目标用户涵盖追求隐私安全、希望简化设备管理流程的个人用户与开发者。\n\n技术架构与特性:\n项目采用本地优先架构，通信全程端到端加密，不依赖第三方云服务。支持Windows（x64/ARM64）、Linux（x86_64）与Android（8.0+）平台，提供安装包与一键脚本部署。核心代码采用MPL-2.0协议，应用端遵循GPL-3.0-or-later。特性包含自动更新与SHA-256完整性校验、Linux环境下的防火墙自动配置、进程内音频编码处理，以及通过FFI实现跨平台底层交互。部分高级功能如手机摄像头与键鼠模拟仍在持续优化中。",
-      "desc_updated_at": "2026-11-04"
     },
     "windows-GPU-UNLOCK/Windows-GPU-UNLOCK": {
       "star": 437,
@@ -1290982,11 +1290860,6 @@
       "created_at": "2026-10-18T08:38:51Z",
       "id": 1424162608
     },
-    "0xfe-project/eta": {
-      "star": 411,
-      "created_at": "2026-10-06T12:55:08Z",
-      "id": 1407304675
-    },
     "Kianuni/Camlo": {
       "star": 404,
       "created_at": "2026-11-15T01:28:05Z",
@@ -1295064,11 +1294937,6 @@
       "created_at": "2024-01-29T20:31:44Z",
       "id": 750014418
     },
-    "huami1314/WCLab": {
-      "star": 470,
-      "created_at": "2026-12-06T09:03:55Z",
-      "id": 1485575531
-    },
     "FurrOS-linux/FurrOS": {
       "star": 480,
       "created_at": "2026-10-21T14:20:20Z",
@@ -1296948,11 +1296816,6 @@
       "created_at": "2026-12-08T08:20:41Z",
       "id": 1488161652
     },
-    "capacitor-community/electron": {
-      "star": 400,
-      "created_at": "2020-05-28T20:13:10Z",
-      "id": 267686772
-    },
     "aqua5230/usage": {
       "star": 402,
       "created_at": "2026-05-17T11:52:27Z",
@@ -1297331,11 +1297194,6 @@
       "created_at": "2021-02-03T08:45:23Z",
       "id": 335560506
     },
-    "CabbirdAP/Kibo": {
-      "star": 400,
-      "created_at": "2026-12-03T01:47:16Z",
-      "id": 1481516263
-    },
     "eunomia-bpf/ebpfos": {
       "star": 400,
       "created_at": "2026-12-01T12:22:42Z",
@@ -1297367,11 +1297225,6 @@
       "id": 1497050842,
       "desc": "项目定位与用途:\nFreefall是一款面向macOS的开源语音与屏幕智能体，旨在成为OpenAI Skydive的替代方案。该项目支持接入OpenAI、Anthropic、Google Gemini、OpenRouter及本地模型，能够实时流式传输用户的屏幕画面与语音指令。其核心定位是作为桌面端AI助手，在用户说话的同时即可开始执行操作，通过快速决策模型处理即时判断，并由大语言模型负责整体任务规划，实现语音驱动屏幕交互的自动化工作流。\n\n解决的问题:\n该项目主要解决传统桌面AI助手在实时交互与复杂界面操作上的痛点。现有工具往往需要用户完整说完指令后才开始响应，且对多模型兼容性与本地隐私控制支持不足。Freefall通过流式处理屏幕与语音数据，结合双模型协同架构，大幅降低了交互延迟。同时，它解决了API密钥本地安全存储问题，并允许用户自由选择模型供应商，满足了开发者与高级用户对隐私保护、低延迟响应及跨平台模型灵活调用的核心需求。\n\n使用场景:\n典型应用场景包括桌面端语音驱动屏幕操作、实时界面控制与自动化任务执行。目标用户主要为运行macOS 14及以上版本的Apple Silicon设备用户，以及正在体验Windows与Linux预览版的开发者。适用于希望借助自然语音快速触发屏幕点击与输入操作的用户，以及需要灵活接入各类大模型进行桌面交互的技术爱好者。\n\n技术架构与特性:\n项目采用Python构建核心逻辑，支持通过命令行一键安装或源码编译。架构上采用双模型协同设计，利用轻量决策模型处理即时反馈，大模型专注任务规划。核心特性包括实时流式屏幕与语音捕获、命令框常驻屏幕、安全加固机制、防重复点击与回退保护。数据方面，API密钥安全存储于系统登录钥匙串，并明确告知数据流向。目前原生支持macOS，Windows与Linux版本处于预览阶段，提供MSI与AppImage安装包。",
       "desc_updated_at": "2026-12-16"
-    },
-    "clipy-recorder/clipy-mcp": {
-      "star": 476,
-      "created_at": "2026-07-04T08:11:06Z",
-      "id": 1289004047
     },
     "GuqierMcl/MailX": {
       "star": 462,
@@ -1303370,22 +1303223,6 @@
       "created_at": "2026-08-07T03:48:19Z",
       "id": 1326175015
     },
-    "babysor/UniversalThroat": {
-      "star": 36913,
-      "created_at": "2021-08-07T03:53:39Z",
-      "desc": "",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "deep-learning",
-        "pytorch",
-        "speech",
-        "text-to-speech",
-        "tts"
-      ],
-      "gh_desc": "🚀Clone a voice in 5 seconds to generate arbitrary speech in real-time",
-      "id": 393571599
-    },
     "hawerjamon/freefall": {
       "star": 443,
       "created_at": "2026-12-17T03:58:29Z",
@@ -1304326,11 +1304163,6 @@
       "created_at": "2026-12-14T00:34:50Z",
       "id": 1495640938
     },
-    "lakerockleaf83/waves-api-550": {
-      "star": 439,
-      "created_at": "2026-12-14T00:16:29Z",
-      "id": 1495628519
-    },
     "Yourkaikai/Melos": {
       "star": 402,
       "created_at": "2026-12-04T09:00:00Z",
@@ -1305200,11 +1305032,6 @@
       "star": 425,
       "created_at": "2026-12-22T22:16:37Z",
       "id": 1507806349
-    },
-    "chukwudi-pan2000/fabfilter-pro-q-4": {
-      "star": 424,
-      "created_at": "2026-12-22T22:56:20Z",
-      "id": 1507840725
     },
     "kork1998/waves-renaissance-vox": {
       "star": 424,
@@ -1309740,11 +1309567,6 @@
       "created_at": "2026-10-28T05:14:28Z",
       "id": 1436631025
     },
-    "sam5epi0l/BotTuber": {
-      "star": 400,
-      "created_at": "2022-01-11T02:10:31Z",
-      "id": 446647062
-    },
     "Ajian-Motion/ajian-motion": {
       "star": 430,
       "created_at": "2026-12-24T12:24:24Z",
@@ -1309794,15 +1309616,6 @@
       "star": 410,
       "created_at": "2026-10-09T13:09:00Z",
       "id": 1411867049
-    },
-    "vasanthv/veenew": {
-      "star": 4193,
-      "created_at": "2020-03-10T05:59:00Z",
-      "desc": "",
-      "language": "JavaScript",
-      "topics": [],
-      "gh_desc": "Free group video call for the web. No signups. No downloads.",
-      "id": 246220204
     },
     "SamuraiServant/roblox-solara": {
       "star": 1034,
@@ -1309878,11 +1309691,6 @@
       "star": 694,
       "created_at": "2026-12-30T15:46:02Z",
       "id": 1518299922
-    },
-    "Spynovastaple/Lossless-Scaling-Desktop": {
-      "star": 1154,
-      "created_at": "2026-12-30T18:40:25Z",
-      "id": 1518505458
     },
     "kolbicz/Cyanide-terminus": {
       "star": 602,
@@ -1310518,21 +1310326,6 @@
       "created_at": "2026-12-20T01:55:02Z",
       "id": 1503882380
     },
-    "ChronomancerContact/Renz-Val-Menu": {
-      "star": 589,
-      "created_at": "2026-09-27T04:57:43Z",
-      "id": 1390145848
-    },
-    "villagegunnerremedy/Rob-Run-Renz-External": {
-      "star": 1185,
-      "created_at": "2026-09-27T04:57:38Z",
-      "id": 1390145739
-    },
-    "JadeTraderSlash/GTA-VI-PC-PORT": {
-      "star": 1425,
-      "created_at": "2026-06-10T18:32:10Z",
-      "id": 1265398633
-    },
     "aigamedev916/anime-body": {
       "star": 404,
       "created_at": "2026-12-27T13:19:08Z",
@@ -1310783,6 +1310576,548 @@
       "star": 401,
       "created_at": "2026-10-25T17:46:03Z",
       "id": 1433470657
+    },
+    "KinGao294/voicedive": {
+      "star": 479,
+      "created_at": "2026-12-31T04:28:19Z",
+      "id": 1518993762
+    },
+    "clipy-recorder/screen-recorder-mcp": {
+      "star": 476,
+      "created_at": "2026-07-04T08:11:06Z",
+      "id": 1289004047
+    },
+    "babysor/UniThroat": {
+      "star": 36913,
+      "created_at": "2021-08-07T03:53:39Z",
+      "desc": "",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "deep-learning",
+        "pytorch",
+        "speech",
+        "text-to-speech",
+        "tts"
+      ],
+      "gh_desc": "🚀Clone a voice in 5 seconds to generate arbitrary speech in real-time",
+      "id": 393571599
+    },
+    "Jamailar/Weave-Office": {
+      "star": 653,
+      "created_at": "2026-11-01T00:25:21Z",
+      "id": 1441362410
+    },
+    "rush-db/rushdb": {
+      "star": 402,
+      "created_at": "2024-12-15T09:12:00Z",
+      "id": 903680048
+    },
+    "microsoft/onnxruntime": {
+      "star": 400,
+      "created_at": "2018-11-10T02:22:53Z",
+      "id": 156939672
+    },
+    "AMAAI-Lab/mustango": {
+      "star": 400,
+      "created_at": "2023-11-14T23:29:31Z",
+      "id": 718853934
+    },
+    "ursishant/airbridge": {
+      "star": 416,
+      "created_at": "2026-11-14T12:58:04Z",
+      "id": 1457754861
+    },
+    "offhive/nectarlink": {
+      "star": 499,
+      "created_at": "2026-10-04T21:12:31Z",
+      "id": 1404840859,
+      "desc": "项目定位与用途:\nNectarLink是一款免费开源的跨平台互联应用，旨在将Android手机与Windows或Linux电脑无缝整合为统一工作流。它提供通知同步、消息收发、通话管理、剪贴板共享、文件与照片传输、屏幕镜像及手机应用投屏等核心功能。项目强调本地优先与端到端加密，无需注册账号或依赖云端服务，确保数据完全由用户自主掌控。\n\n解决的问题:\n该项目源于开发者日常使用中的痛点，即需要同时切换Phone Link、KDE Connect和LocalSend等多个独立应用来完成基础互联任务。NectarLink通过单一客户端整合上述分散功能，消除多应用切换的繁琐与配置冲突。同时，针对传统互联方案依赖云端或强制登录的问题，项目采用本地直连架构，有效解决隐私泄露风险与网络延迟，提供轻量且安全的设备协同体验。\n\n使用场景:\n典型应用场景包括办公环境下的多设备协同，如电脑端直接接收手机通知与消息、跨设备复制粘贴文本、快速传输照片与文档。移动办公或内容创作者可利用屏幕镜像与手机应用投屏功能在电脑上操控手机。此外，支持将手机模拟为摄像头、键盘和鼠标，适用于临时外接输入设备或演示场景。目标用户涵盖追求隐私安全、希望简化设备管理流程的个人用户与开发者。\n\n技术架构与特性:\n项目采用本地优先架构，通信全程端到端加密，不依赖第三方云服务。支持Windows（x64/ARM64）、Linux（x86_64）与Android（8.0+）平台，提供安装包与一键脚本部署。核心代码采用MPL-2.0协议，应用端遵循GPL-3.0-or-later。特性包含自动更新与SHA-256完整性校验、Linux环境下的防火墙自动配置、进程内音频编码处理，以及通过FFI实现跨平台底层交互。部分高级功能如手机摄像头与键鼠模拟仍在持续优化中。",
+      "desc_updated_at": "2026-11-04"
+    },
+    "thingino/firmware": {
+      "star": 1831,
+      "created_at": "2022-06-08T19:33:26Z",
+      "desc": "",
+      "language": "Shell",
+      "topics": [
+        "buildroot-external-tree",
+        "firmware",
+        "ingenic",
+        "ip-camera",
+        "ipc",
+        "ipcamera"
+      ],
+      "gh_desc": "Open-source firmware for Ingenic SoC IP cameras",
+      "id": 501385974
+    },
+    "Accio-org/SkyCUA": {
+      "star": 1288,
+      "created_at": "2026-12-30T15:14:54Z",
+      "id": 1518261808
+    },
+    "zeitlings/alfred-workflows": {
+      "star": 400,
+      "created_at": "2023-02-05T12:52:41Z",
+      "id": 597722357
+    },
+    "sunmodza/picgrep": {
+      "star": 446,
+      "created_at": "2026-12-29T18:36:56Z",
+      "id": 1517050653
+    },
+    "Fanglei-Liu/Sash": {
+      "star": 523,
+      "created_at": "2026-12-13T12:39:13Z",
+      "id": 1495009867
+    },
+    "zach0028/oxil": {
+      "star": 403,
+      "created_at": "2026-12-12T19:01:30Z",
+      "id": 1494263296
+    },
+    "vllm-project/agentic-api": {
+      "star": 402,
+      "created_at": "2026-03-23T12:48:34Z",
+      "id": 1189556625
+    },
+    "pypsa-meets-earth/pypsa-earth": {
+      "star": 400,
+      "created_at": "2021-02-28T19:26:35Z",
+      "id": 343194588
+    },
+    "chayanforyou/OpenScanner": {
+      "star": 639,
+      "created_at": "2026-12-31T10:15:46Z",
+      "id": 1519318164
+    },
+    "NEORUAA/Glasmio": {
+      "star": 406,
+      "created_at": "2026-10-26T17:55:28Z",
+      "id": 1434742774
+    },
+    "aerium-browser/aerium-browser-core": {
+      "star": 402,
+      "created_at": "2026-07-11T09:26:28Z",
+      "id": 1297304324
+    },
+    "ERRRC/kaogong-shuati": {
+      "star": 401,
+      "created_at": "2026-08-29T15:51:03Z",
+      "id": 1350711950
+    },
+    "iagoesteevezz/toysRust": {
+      "star": 1290,
+      "created_at": "2026-12-27T13:01:40Z",
+      "id": 1513759930
+    },
+    "marcohildebrandmh-ops/booca-all-sports": {
+      "star": 581,
+      "created_at": "2026-12-28T16:14:44Z",
+      "id": 1515379517
+    },
+    "maravillalabs/mazat": {
+      "star": 412,
+      "created_at": "2026-12-17T19:47:13Z",
+      "id": 1501148489
+    },
+    "yasirnoori/unslop-dashboard": {
+      "star": 1420,
+      "created_at": "2026-12-31T07:01:02Z",
+      "id": 1519128102
+    },
+    "wiresage/mikrotik-mcp": {
+      "star": 401,
+      "created_at": "2025-05-12T13:33:31Z",
+      "id": 982172059
+    },
+    "Fluxdeskk/FluxDesk": {
+      "star": 416,
+      "created_at": "2026-12-23T04:54:36Z",
+      "id": 1508134540
+    },
+    "typicode/kachi": {
+      "star": 1628,
+      "created_at": "2024-02-25T17:52:23Z",
+      "desc": "",
+      "language": "JavaScript",
+      "topics": [
+        "css",
+        "css-in-js",
+        "next",
+        "nextjs",
+        "react",
+        "remix",
+        "remix-run",
+        "styling"
+      ],
+      "gh_desc": "Create visual components for React without JavaScript or TypeScript.  Leverage native HTML and CSS. It's an alternative to CSS-in-JS and CSS modules.",
+      "id": 763157777
+    },
+    "gosuda/portal-tunnel": {
+      "star": 401,
+      "created_at": "2025-10-20T09:14:19Z",
+      "id": 1079713761
+    },
+    "0xfe-project/ETA": {
+      "star": 411,
+      "created_at": "2026-10-06T12:55:08Z",
+      "id": 1407304675
+    },
+    "alecharmon/smear": {
+      "star": 538,
+      "created_at": "2026-12-30T00:53:30Z",
+      "id": 1517398149
+    },
+    "liusheng22/wxkit": {
+      "star": 404,
+      "created_at": "2026-12-02T15:27:54Z",
+      "id": 1480923271
+    },
+    "kbeckmann/esp32-multiband-sdr": {
+      "star": 476,
+      "created_at": "2026-12-29T18:18:40Z",
+      "id": 1517028804
+    },
+    "ghostayame/data-broker-opt-out-skill": {
+      "star": 427,
+      "created_at": "2026-12-29T23:06:48Z",
+      "id": 1517316953
+    },
+    "manyuegong33/r0crawl_skills": {
+      "star": 401,
+      "created_at": "2026-08-06T02:00:04Z",
+      "id": 1324636939
+    },
+    "PS5Dev/Byepervisor": {
+      "star": 400,
+      "created_at": "2024-09-29T19:13:37Z",
+      "id": 865018766
+    },
+    "zzzgydi/verge": {
+      "star": 2670,
+      "created_at": "2023-12-05T16:21:21Z",
+      "id": 727814741
+    },
+    "TheBadFella/Pinchflat-NGX": {
+      "star": 400,
+      "created_at": "2026-06-16T21:28:51Z",
+      "id": 1271631377
+    },
+    "boraiks/illustrate": {
+      "star": 421,
+      "created_at": "2026-12-23T07:22:47Z",
+      "id": 1508278792
+    },
+    "vasanthv/hello": {
+      "star": 4193,
+      "created_at": "2020-03-10T05:59:00Z",
+      "desc": "",
+      "language": "JavaScript",
+      "topics": [],
+      "gh_desc": "Free group video call for the web. No signups. No downloads.",
+      "id": 246220204
+    },
+    "barracudagouda/San-Francisco-Pro-Fonts": {
+      "star": 2239,
+      "created_at": "2017-11-14T18:37:15Z",
+      "desc": "",
+      "language": "",
+      "topics": [
+        "fonts"
+      ],
+      "gh_desc": "The entire collection of San Francisco Pro Fonts",
+      "id": 110729559
+    },
+    "aklomp/akbase64": {
+      "star": 1013,
+      "created_at": "2013-09-24T07:46:42Z",
+      "id": 13057937
+    },
+    "achimala/superdream": {
+      "star": 988,
+      "created_at": "2027-01-01T05:02:37Z",
+      "id": 1520190928
+    },
+    "microsoft/TRELLIS.3": {
+      "star": 1069,
+      "created_at": "2026-11-24T07:06:31Z",
+      "id": 1469782568
+    },
+    "harshabuddala/bloodytube": {
+      "star": 667,
+      "created_at": "2026-12-31T06:25:34Z",
+      "id": 1519095028
+    },
+    "ReBIOS-Project/ReBIOS": {
+      "star": 404,
+      "created_at": "2026-10-16T06:39:41Z",
+      "id": 1421757263
+    },
+    "tencent-connect/botgo": {
+      "star": 401,
+      "created_at": "2021-09-09T09:02:42Z",
+      "id": 404654388
+    },
+    "TngSHoO/agentcase-lab": {
+      "star": 401,
+      "created_at": "2026-11-04T08:58:31Z",
+      "id": 1445389884
+    },
+    "SprocketLab/slop-code-bench": {
+      "star": 401,
+      "created_at": "2025-12-17T18:45:40Z",
+      "id": 1118434028
+    },
+    "Zefan-Cai/LastKV": {
+      "star": 951,
+      "created_at": "2026-12-30T04:50:30Z",
+      "id": 1517592779
+    },
+    "georgevibing/raysynapse": {
+      "star": 453,
+      "created_at": "2026-12-17T17:26:32Z",
+      "id": 1500997839
+    },
+    "LucasLuchetta/GeoMeshy": {
+      "star": 407,
+      "created_at": "2026-12-06T11:59:50Z",
+      "id": 1485719998
+    },
+    "CelestialSayuki/refract": {
+      "star": 411,
+      "created_at": "2026-11-02T13:42:27Z",
+      "id": 1443016625
+    },
+    "Momentumicompact/Lossless-Scaling-Desktop": {
+      "star": 1150,
+      "created_at": "2027-01-01T22:44:30Z",
+      "id": 1521075088
+    },
+    "watersheikhslide/GTA-6-KytyPS5-GTA6-GTAVI": {
+      "star": 521,
+      "created_at": "2026-08-10T04:38:06Z",
+      "id": 1329424553
+    },
+    "firecrawl/firecrawl-blood": {
+      "star": 431,
+      "created_at": "2026-12-28T17:38:35Z",
+      "id": 1515481861
+    },
+    "theSchizz92/Fallout4-RT": {
+      "star": 416,
+      "created_at": "2026-12-26T14:32:53Z",
+      "id": 1512638699
+    },
+    "ycwdjb599-hub/anime-character-studio": {
+      "star": 404,
+      "created_at": "2026-12-17T03:06:22Z",
+      "id": 1500085414
+    },
+    "di404/lvdou-tts": {
+      "star": 575,
+      "created_at": "2026-12-31T07:13:12Z",
+      "id": 1519139744
+    },
+    "tianyupaipai-cmd/xinchao-nian": {
+      "star": 401,
+      "created_at": "2026-08-09T05:29:33Z",
+      "id": 1328468175
+    },
+    "ArdenButterfield/Maim": {
+      "star": 400,
+      "created_at": "2023-04-04T04:33:49Z",
+      "id": 623289982
+    },
+    "StinkyPeach/clash-moon": {
+      "star": 400,
+      "created_at": "2026-12-19T19:04:28Z",
+      "id": 1503601611
+    },
+    "VincentGan260/GlassForSlabs": {
+      "star": 404,
+      "created_at": "2026-12-16T11:04:01Z",
+      "id": 1499113639
+    },
+    "pstpn/bloody": {
+      "star": 442,
+      "created_at": "2026-12-31T18:14:40Z",
+      "id": 1519797895
+    },
+    "gangz1o/glash": {
+      "star": 401,
+      "created_at": "2026-01-21T14:43:57Z",
+      "id": 1139115516
+    },
+    "ogentoai/bloodstat": {
+      "star": 456,
+      "created_at": "2026-12-31T01:14:06Z",
+      "id": 1518844339
+    },
+    "st1ng/nbtevo-carplay-advanced": {
+      "star": 405,
+      "created_at": "2026-11-13T17:24:25Z",
+      "id": 1456894151
+    },
+    "openwisp/openwisp-config": {
+      "star": 400,
+      "created_at": "2015-12-28T18:52:51Z",
+      "id": 48707332
+    },
+    "id577/FS25_AdvancedDamageSystem": {
+      "star": 400,
+      "created_at": "2025-07-16T17:22:30Z",
+      "id": 1020976186
+    },
+    "FamilySearch/gedcomx": {
+      "star": 400,
+      "created_at": "2011-04-27T18:56:16Z",
+      "id": 1672188
+    },
+    "freebsd/freebsd-doc": {
+      "star": 400,
+      "created_at": "2012-01-22T10:29:02Z",
+      "id": 3239063
+    },
+    "muftiarfan/noop": {
+      "star": 403,
+      "created_at": "2026-06-07T18:51:42Z",
+      "id": 1262244463
+    },
+    "aza-ali/awesome-ai-product-management": {
+      "star": 413,
+      "created_at": "2026-05-15T18:19:25Z",
+      "id": 1240062561
+    },
+    "ksjhk/kashijie-xianyu-tool": {
+      "star": 501,
+      "created_at": "2026-12-23T04:00:11Z",
+      "id": 1508087604
+    },
+    "JiggyIndustries/Lighthouse": {
+      "star": 401,
+      "created_at": "2024-11-27T23:45:54Z",
+      "id": 895293282
+    },
+    "WhiteDNS/WhiteAestherMobile": {
+      "star": 406,
+      "created_at": "2026-08-12T03:54:30Z",
+      "id": 1331587278
+    },
+    "jborean93/pypsrp": {
+      "star": 400,
+      "created_at": "2018-03-24T05:30:09Z",
+      "id": 126569028
+    },
+    "kvanbiesen/bmw-cardata-ha": {
+      "star": 400,
+      "created_at": "2025-10-30T22:12:11Z",
+      "id": 1086773408
+    },
+    "djeada/Bash-Scripts": {
+      "star": 400,
+      "created_at": "2019-03-19T18:56:56Z",
+      "id": 176579624
+    },
+    "laishulu/macism": {
+      "star": 400,
+      "created_at": "2020-03-30T02:55:18Z",
+      "id": 251185957
+    },
+    "omjadas/hudsucker": {
+      "star": 400,
+      "created_at": "2021-08-22T03:02:48Z",
+      "id": 398701688
+    },
+    "bangumi/Archive": {
+      "star": 400,
+      "created_at": "2022-01-06T10:05:04Z",
+      "id": 445122986
+    },
+    "GoldenglowMeow/GGGateway": {
+      "star": 403,
+      "created_at": "2026-12-04T19:17:41Z",
+      "id": 1483916444
+    },
+    "emo-xiaoyu/Phasor": {
+      "star": 409,
+      "created_at": "2026-12-05T06:38:41Z",
+      "id": 1484383874
+    },
+    "haskell-github-trust/github": {
+      "star": 441,
+      "created_at": "2011-10-30T22:38:34Z",
+      "id": 2677437
+    },
+    "deepseek-ai/DeepEP-Ascend": {
+      "star": 400,
+      "created_at": "2026-09-30T00:44:59Z",
+      "id": 1396765235
+    },
+    "mini-yifan/dsh-orb-cordis": {
+      "star": 400,
+      "created_at": "2026-09-28T10:43:35Z",
+      "id": 1392448292
+    },
+    "FershAni/VelaMirel": {
+      "star": 400,
+      "created_at": "2026-12-05T13:36:46Z",
+      "id": 1484715737
+    },
+    "anomalyco/blood-sound": {
+      "star": 400,
+      "created_at": "2027-01-01T02:54:34Z",
+      "id": 1520121383
+    },
+    "openmcdf/openmcdf": {
+      "star": 400,
+      "created_at": "2016-12-30T14:37:02Z",
+      "id": 77691370
+    },
+    "aurora-silicon/linux": {
+      "star": 403,
+      "created_at": "2026-09-15T18:14:59Z",
+      "id": 1371926467
+    },
+    "lowbit/leonida-enhanced-edition": {
+      "star": 418,
+      "created_at": "2026-12-16T11:11:44Z",
+      "id": 1499122314
+    },
+    "gokayfem/conceptual-smooth-rigging": {
+      "star": 415,
+      "created_at": "2026-12-25T21:45:04Z",
+      "id": 1511841289
+    },
+    "maranbox/phpfastcache": {
+      "star": 2407,
+      "created_at": "2013-04-27T19:07:21Z",
+      "desc": "",
+      "language": "PHP",
+      "topics": [
+        "arangodb",
+        "cache",
+        "cassandra",
+        "couchbase",
+        "couchdb",
+        "driver",
+        "dynamodb",
+        "firestore",
+        "memcached",
+        "mongodb",
+        "php",
+        "php7",
+        "php8",
+        "phpfastcache",
+        "predis",
+        "redis",
+        "solr",
+        "speed",
+        "ssdb",
+        "website"
+      ],
+      "gh_desc": "A high-performance backend cache system.  It is intended for use in speeding up dynamic web applications by alleviating database load.  Well implemented, it can drops the database load to almost nothing, yielding faster page load times for users, better resource utilization.  It is simple yet powerful. ",
+      "id": 9719670
     }
   }
 }
